@@ -322,6 +322,111 @@ export const mcqPapers: Paper[] = [
         explanation:
           "**compartir** (infinitive) is required after the preposition *antes de*. English uses '-ing' ('before sharing'), which tempts learners into the trap *compartiendo*, but Spanish strictly requires the infinitive after prepositions.",
       },
+      {
+        id: "world-around-us-m1-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "climate-and-pollution",
+        question:
+          "Choose the grammatically accurate plural phrase to complete the sentence: *«Por culpa de los residuos industriales, _______ dañan gravemente la fauna marina.»*",
+        options: [
+          "los aguas contaminados",
+          "el aguas contaminadas",
+          "los aguas contaminadas",
+          "las aguas contaminadas",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember the true grammatical gender of *agua*: singular *el* only appears directly before stressed *a-* to avoid the double-*a* sound.",
+          "In the plural, *las* ends in *-s*, so there is no vowel clash — both the article and the adjective show feminine plural agreement!",
+        ],
+        explanation:
+          "**las aguas contaminadas** is correct because *agua* is a feminine noun: in the plural, the *-s* of *las* prevents a vowel clash, so both article (*las*) and adjective (*contaminadas*) stay feminine plural. Students often fall into the trap of writing *los aguas contaminados* by assuming singular *el agua* makes the noun masculine.",
+      },
+      {
+        id: "world-around-us-m1-q17",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "sustainability-and-action",
+        question:
+          "In Spain, what should you place inside **el contenedor azul**?",
+        options: [
+          "Las botellas y los tarros de vidrio",
+          "El papel, los periódicos y las cajas de cartón",
+          "Las latas de refresco y los envases de plástico",
+          "Las pilas gastadas y los aparatos electrónicos",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Recall Spain's colour-coded recycling bins: green (*verde*) is glass, yellow (*amarillo*) is plastic packaging and cans, and blue (*azul*) is…?",
+          "Look for the materials made from trees (*papel* and *cartón*).",
+        ],
+        explanation:
+          "**El papel, los periódicos y las cajas de cartón** belong in *el contenedor azul*. A common exam trap is confusing *el contenedor azul* with *el contenedor verde* (glass bottles and jars) or *el contenedor amarillo* (plastic packaging and tin cans).",
+      },
+      {
+        id: "world-around-us-m1-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "global-and-social-issues",
+        question:
+          "Complete the Grade-9 opinion opener accurately: *«_______ de mi ciudad es el aumento del coste de la vida para las familias jóvenes.»*",
+        options: [
+          "Lo más preocupante",
+          "La más preocupante",
+          "Lo más preocupantes",
+          "El más preocupantes",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Use the neuter article for abstract ideas ('The most worrying thing').",
+          "After neuter *lo*, the adjective always remains in the singular form (*-e* or *-o*), never plural!",
+        ],
+        explanation:
+          "**Lo más preocupante** uses neuter *lo* + singular adjective to express 'the most worrying thing'. Learners often mistakenly write feminine *La más preocupante* (trying to match an implied 'thing' / *cosa*) or add a plural *-s* (*preocupantes*), which clashes with neuter *lo*.",
+      },
+      {
+        id: "world-around-us-m1-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Which volunteering sentence uses the **personal *a*** accurately — inserting it before people while omitting it before inanimate objects?",
+        options: [
+          "Donamos a ropa de segunda mano y apoyamos los refugiados.",
+          "Donamos ropa de segunda mano y apoyamos los refugiados.",
+          "Donamos a ropa de segunda mano y apoyamos a los refugiados.",
+          "Donamos ropa de segunda mano y apoyamos a los refugiados.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check each direct object separately: is *ropa de segunda mano* (clothes) a person or a thing? What about *los refugiados* (refugees)?",
+          "Only human direct objects take the personal *a*; inanimate objects like *ropa* or *fondos* take zero *a*.",
+        ],
+        explanation:
+          "**Donamos ropa de segunda mano y apoyamos a los refugiados.** correctly omits *a* before the inanimate object *ropa* and inserts personal *a* before the human group *los refugiados*. Common student traps are either forgetting personal *a* (*apoyamos los refugiados*) or overusing it before things (*donamos a ropa*).",
+      },
+      {
+        id: "world-around-us-m1-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Complete the balanced opinion with accurate gender and number agreement: *«En mi opinión, las redes sociales _______ pero también pueden _______ .»*",
+        options: [
+          "son útil … ser peligroso",
+          "es útil … ser peligrosas",
+          "son útiles … ser peligrosas",
+          "son útiles … ser peligrosos",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check the gender and number of the subject *las redes sociales* (*las* = feminine plural!).",
+          "Both the verb *ser* and both adjectives (*útil → útiles*, *peligroso → peligrosas*) must match feminine plural *las redes sociales*.",
+        ],
+        explanation:
+          "**son útiles … ser peligrosas** matches feminine plural *las redes sociales* in both number and gender. A frequent error is leaving the second adjective in masculine plural (*peligrosos*) or forgetting to pluralise *útil* to *útiles*.",
+      },
     ],
   },
   {
@@ -645,6 +750,111 @@ export const mcqPapers: Paper[] = [
         explanation:
           "**Mis padres me aconsejan que configure mi perfil en privado.** correctly triggers the *yo* present subjunctive **configure** after *aconsejar que* (*configuro* is indicative and *configuraré* is future).",
       },
+      {
+        id: "world-around-us-m2-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "climate-and-pollution",
+        question:
+          "Which Spanish noun phrase means **'the ozone layer'**?",
+        options: [
+          "la lluvia ácida",
+          "la marea negra",
+          "la capa de ozono",
+          "la selva tropical",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*Una capa* means 'a layer' (or cloak).",
+          "Eliminate *la lluvia ácida* (acid rain), *la marea negra* (oil spill), and *la selva tropical* (tropical rainforest).",
+        ],
+        explanation:
+          "**la capa de ozono** means 'the ozone layer' (e.g. *dañar la capa de ozono*). Students sometimes confuse environmental feminine phrases like *la marea negra* ('oil spill') or *la lluvia ácida* ('acid rain') with the ozone layer.",
+      },
+      {
+        id: "world-around-us-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sustainability-and-action",
+        question:
+          "Complete the impersonal conditional policy recommendation: *«En las grandes ciudades, habría que _______ el uso del transporte público.»*",
+        options: [
+          "fomentar",
+          "fomentamos",
+          "fomentando",
+          "fomentaría",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*Habría que* ('one/people ought to') is the conditional equivalent of *hay que*.",
+          "Because there is no new subject clause after *habría que*, what non-conjugated verb form must follow directly?",
+        ],
+        explanation:
+          "**fomentar** (infinitive) must follow *habría que* directly ('one ought to promote'). Conjugating a second verb (*fomentamos* or *fomentaría*) or using a gerund (*fomentando*) after an impersonal modal frame is a classic accuracy trap.",
+      },
+      {
+        id: "world-around-us-m2-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "global-and-social-issues",
+        question:
+          "Complete the social-concern sentence accurately: *«En los países en vías de desarrollo, me _______ que muchas aldeas todavía no tengan agua potable.»*",
+        options: [
+          "preocupan",
+          "preocupo",
+          "preocupas",
+          "preocupa",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look carefully at what directly follows the gap: is it a plural noun, or an entire *que*-clause (*que muchas aldeas no tengan…*)?",
+          "With *gustar*-type verbs like *preocupar*, any *que*-clause or infinitive counts as a **singular** grammatical subject!",
+        ],
+        explanation:
+          "**preocupa** (3rd-person singular) is required because the grammatical subject is the entire clause *que muchas aldeas todavía no tengan agua potable*. Many learners fall into the trap of writing plural *preocupan* just because the plural noun *muchas aldeas* appears inside the clause.",
+      },
+      {
+        id: "world-around-us-m2-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Complete the *yo* **preterite** volunteering sentence (verb: *entregar*): *«El domingo pasado _______ tres cajas de alimentos no perecederos en el banco de alimentos.»*",
+        options: [
+          "entregé",
+          "entrego",
+          "entregué",
+          "entregó",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*El domingo pasado* + 1st person singular (*yo*) requires the *yo* preterite of *entregar*.",
+          "Verbs ending in *-gar* (*entregar, apagar, descargar*) insert a silent **u** before *-é* to preserve the hard /g/ sound!",
+        ],
+        explanation:
+          "**entregué** is the *yo* preterite of *entregar*, applying the mandatory *-gar → -gué* orthographic shift. The most frequent student trap is writing *entregé* without the *u* (which would sound like a soft /x/), while *entregó* is 3rd-person singular (*él/ella*).",
+      },
+      {
+        id: "world-around-us-m2-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Complete the healthy screen-habit sentence: *«Para dormir mejor por la noche, intento evitar _______ la pantalla del móvil en la cama.»*",
+        options: [
+          "mirando",
+          "mirar",
+          "miro",
+          "mirado",
+        ],
+        answerIndex: 1,
+        hints: [
+          "In English we say 'avoid looking at', which tempts learners into a *-ndo* gerund.",
+          "In Spanish, *evitar* ('to avoid -ing') is always followed directly by the **infinitive**!",
+        ],
+        explanation:
+          "**mirar** (infinitive) is required directly after *evitar* (*evitar pasar / evitar mirar*). English speakers frequently fall into the trap of writing the gerund *mirando* by translating 'avoid looking' word-for-word.",
+      },
     ],
   },
   {
@@ -965,6 +1175,1389 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "**para que** ('so that / in order that') introduces a purpose clause with a new subject (*los alumnos*) and ALWAYS triggers the present subjunctive (*sepan*). Bare *para* can only precede an infinitive or noun.",
+      },
+      {
+        id: "world-around-us-m3-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "climate-and-pollution",
+        question:
+          "Which verb accurately translates **'to save'** in the sentence *'We must save endangered species in the tropical rainforest'*?",
+        options: [
+          "salvar",
+          "ahorrar",
+          "guardar",
+          "quemar",
+        ],
+        answerIndex: 0,
+        hints: [
+          "English 'to save' splits three ways in Spanish: resources/money (*ahorrar*), files/secrets (*guardar*), and rescuing lives or nature from danger (?).",
+          "Think of 'salvage / saviour' — rescuing wildlife from extinction.",
+        ],
+        explanation:
+          "**salvar** means to rescue from danger (*salvar especies en peligro de extinción / salvar el planeta*). A classic IGCSE trap is using *ahorrar* (only for saving water, energy, or money) or *guardar* (saving a computer file or keeping something safe).",
+      },
+      {
+        id: "world-around-us-m3-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sustainability-and-action",
+        question:
+          "Complete the **preterite** report with the accurate 3rd-person plural form of **reducir**: *«El año pasado, las nuevas medidas de tráfico _______ las emisiones tóxicas en el centro.»*",
+        options: [
+          "reducieron",
+          "redujieron",
+          "redujimos",
+          "redujeron",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Verbs ending in *-ducir* (*reducir, producir, conducir*) use the strong preterite stem **-duj-**.",
+          "After a preterite stem ending in **-j-**, the 3rd-person plural ending drops the *i* (*-eron*, NEVER *-ieron*)!",
+        ],
+        explanation:
+          "**redujeron** is the 3rd-person plural preterite of *reducir* (strong stem *reduj-* + *-eron*). Common traps are regularising to *reducieron* or keeping the *i* to write *redujieron*, while *redujimos* is the *nosotros* form.",
+      },
+      {
+        id: "world-around-us-m3-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "global-and-social-issues",
+        question:
+          "Read the news extract: *«En esta región, muchas familias viven por debajo del umbral de la pobreza debido a la subida de los precios y la falta de empleo estable.»* What situation are these families facing?",
+        options: [
+          "They have recently relocated to major cities to attend university",
+          "They live below the poverty line because of rising prices and unstable work",
+          "They receive generous municipal grants to launch small family shops",
+          "They have seen their living costs fall thanks to new local factories",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Decode *por debajo del umbral de la pobreza* ('below the poverty threshold/line').",
+          "Match *la subida de los precios* ('rising prices') and *la falta de empleo estable* ('lack of stable employment').",
+        ],
+        explanation:
+          "**They live below the poverty line because of rising prices and unstable work** accurately translates *viven por debajo del umbral de la pobreza debido a la subida de los precios y la falta de empleo estable*. Learners who misread *subida* ('rise') as 'fall' or miss *falta de* ('lack of') are easily misled by positive-sounding distractors.",
+      },
+      {
+        id: "world-around-us-m3-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Complete the future volunteering time clause accurately: *«Cuando _______ mis exámenes en junio, trabajaré en un comedor social para ayudar a los necesitados.»*",
+        options: [
+          "termine",
+          "terminaré",
+          "termino",
+          "terminaría",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check the tense of the main clause (*trabajaré* = future) — the event after *cuando* has not happened yet!",
+          "In Spanish, *cuando* referring to a **future** action NEVER takes the future tense; it triggers the **present subjunctive** (*-ar* verb *terminar* → *-e*).",
+        ],
+        explanation:
+          "**termine** (present subjunctive) is mandatory after *cuando* pointing to a future event (*trabajaré*). Writing future *terminaré* or indicative *termino* directly after future *cuando* is one of the highest-frequency Grade-9 grammar traps.",
+      },
+      {
+        id: "world-around-us-m3-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Read the Latin American news report: *«En varias aldeas andinas de Perú y Colombia, una ONG instala puntos de conexión inalámbrica con energía solar y reparte computadoras portátiles para que los escolares estudien en línea.»* Which Area D issue does this project directly tackle?",
+        options: [
+          "La deforestación ilegal en la selva amazónica",
+          "La brecha digital en las comunidades rurales",
+          "Los atascos de tráfico en las grandes capitales",
+          "El ciberacoso laboral en las oficinas urbanas",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look at the two things being supplied: *conexión inalámbrica* (wireless internet) and *computadoras portátiles* (laptops) in rural Andean villages.",
+          "Which Spanish phrase refers to unequal access to the internet and digital devices?",
+        ],
+        explanation:
+          "**La brecha digital en las comunidades rurales** ('the digital divide in rural communities') matches providing solar Wi-Fi hubs and laptops so rural pupils can study online. Mentioning *energía solar* tempts careless readers toward purely environmental answers like *la deforestación*, missing the core educational-access focus.",
+      },
+    ],
+  },
+  {
+    id: "world-around-us-m4",
+    title: "Area D MCQ Paper 4 — Climate Chains, Renewables & Community Action",
+    questions: [
+      {
+        id: "world-around-us-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "climate-and-pollution",
+        question:
+          "Complete the climate definition: *«Quemar petróleo, gas natural y carbón para generar electricidad supone depender de _______ .»*",
+        options: [
+          "las energías renovables",
+          "los combustibles fósiles",
+          "las placas solares",
+          "los contenedores verdes",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*Petróleo* (oil), *gas*, and *carbón* (coal) are all non-renewable fuels formed underground over millions of years.",
+          "Look for the masculine plural term meaning 'fossil fuels'.",
+        ],
+        explanation:
+          "**los combustibles fósiles** ('fossil fuels') covers oil (*petróleo*), gas, and coal (*carbón*). Confusing non-renewable fossil fuels with *las energías renovables* ('renewable energies') or *las placas solares* ('solar panels') reverses the environmental meaning.",
+      },
+      {
+        id: "world-around-us-m4-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "climate-and-pollution",
+        question:
+          "Choose the grammatically accurate phrase to complete the sentence: *«En clase de geografía analizamos _______ sobre la tala de árboles en la selva tropical.»*",
+        options: [
+          "una tema muy compleja",
+          "un tema muy compleja",
+          "una tema muy complejo",
+          "un tema muy complejo",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*Tema* ('topic/theme') belongs to the Greek-origin *-ma* group alongside *el problema*, *el clima*, and *el sistema*.",
+          "Because *el tema* is masculine, both the article (*un*) and the adjective (*complejo*) must be masculine singular.",
+        ],
+        explanation:
+          "**un tema muy complejo** is accurate because *tema* is a Greek-origin masculine *-ma* noun requiring masculine *un* and *complejo*. Learners routinely fall for the *-a* ending trap and write feminine *una tema* or *compleja*.",
+      },
+      {
+        id: "world-around-us-m4-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "climate-and-pollution",
+        question:
+          "Watch the near-identical nouns! Complete the sentence accurately: *«Para frenar el calentamiento global, debemos quemar menos _______ y reducir nuestra huella de _______ .»*",
+        options: [
+          "carbón … carbono",
+          "carbono … carbón",
+          "carbón … carbón",
+          "carbono … carbono",
+        ],
+        answerIndex: 0,
+        hints: [
+          "One noun (with a written accent on *-ón*) means the fossil fuel **coal**; the other (ending in *-o*) is the chemical element **carbon**.",
+          "You burn *coal* in power stations, and you shrink your *carbon* footprint!",
+        ],
+        explanation:
+          "**carbón … carbono** correctly distinguishes **el carbón** ('coal', burned as a fossil fuel) from **el carbono** ('carbon', in *la huella de carbono* and *dióxido de carbono*). Swapping them (*la huella de carbón*) is a classic vocabulary trap in Edexcel writing.",
+      },
+      {
+        id: "world-around-us-m4-q04",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "climate-and-pollution",
+        question:
+          "Read the scientific summary: *«El calentamiento global acelera el deshielo de los polos, lo que hace subir el nivel del mar y amenaza directamente a muchas ciudades costeras.»* According to the text, what directly threatens coastal cities?",
+        options: [
+          "The rapid expansion of offshore wind farms along the coast",
+          "A nationwide ban on diesel lorries during summer heatwaves",
+          "Rising sea levels triggered by the melting of polar ice caps",
+          "A shortage of glass recycling bins on popular tourist beaches",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Trace the cause-and-effect chain: *el deshielo de los polos* (polar ice melt) → *hace subir el nivel del mar* (makes sea level rise) → *amenaza…* (threatens…).",
+          "*Lo que* ('which') links the polar ice melt directly to the rising sea level.",
+        ],
+        explanation:
+          "**Rising sea levels triggered by the melting of polar ice caps** matches *el deshielo de los polos, lo que hace subir el nivel del mar y amenaza directamente a muchas ciudades costeras*. Students who guess without decoding *deshielo* ('melting of ice') and *nivel del mar* ('sea level') get caught by unrelated coastal distractors.",
+      },
+      {
+        id: "world-around-us-m4-q05",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "sustainability-and-action",
+        question:
+          "In Spain, what type of household waste belongs in **el contenedor amarillo**?",
+        options: [
+          "Los periódicos, las revistas y las cajas de cartón",
+          "Las botellas de vidrio y los frascos de mermelada",
+          "Los muebles viejos, los libros usados y la ropa rota",
+          "Los envases de plástico, las latas y los briks",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Match the three iconic Spanish street bins: blue (*azul*) = paper/cardboard, green (*verde*) = glass, yellow (*amarillo*) = ?",
+          "Look for plastic packaging (*envases de plástico*) and metal cans (*latas*).",
+        ],
+        explanation:
+          "**Los envases de plástico, las latas y los briks** belong in *el contenedor amarillo*. Mixing up *amarillo* (plastic packaging & cans) with *azul* (paper/cardboard) or *verde* (glass) is a common cultural-context mistake in Listening and Reading papers.",
+      },
+      {
+        id: "world-around-us-m4-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sustainability-and-action",
+        question:
+          "Complete the daily eco-rule: *«En el supermercado, hay que _______ las bolsas de tela y evitar los plásticos de un solo uso.»*",
+        options: [
+          "reutilizamos",
+          "reutilizar",
+          "reutilicemos",
+          "reutilizando",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look at the obligation frame *hay que* ('one must / it is necessary to').",
+          "Does *hay que* have a personal subject after *que*, or does it function as a fixed impersonal phrase taking an **infinitive**?",
+        ],
+        explanation:
+          "**reutilizar** (infinitive) must follow *hay que* directly. A frequent student trap is seeing the word *que* inside *hay que* and mistakenly inserting the present subjunctive (*reutilicemos*) or a conjugated verb (*reutilizamos*), even though *hay que* is an impersonal infinitive trigger.",
+      },
+      {
+        id: "world-around-us-m4-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sustainability-and-action",
+        question:
+          "Complete the WEIRDO subjunctive sentence with the accurate spelling of **reutilizar** (*nosotros*): *«Es necesario que todos _______ los tarros de vidrio siempre que sea posible.»*",
+        options: [
+          "reutilizamos",
+          "reutilizemos",
+          "reutilicemos",
+          "reutilizaremos",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*Es necesario que* triggers the present subjunctive for *nosotros* (*-ar* verb → *-emos*).",
+          "In Spanish spelling, **z** NEVER appears before **e**: apply the *-zar → -c-* shift!",
+        ],
+        explanation:
+          "**reutilicemos** is the *nosotros* present subjunctive of *reutilizar*, changing *z → c* before *-emos*. Students commonly lose accuracy marks by writing indicative *reutilizamos* or keeping the *z* to spell *reutilizemos*.",
+      },
+      {
+        id: "world-around-us-m4-q08",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sustainability-and-action",
+        question:
+          "Read the sustainability case study: *«Gracias al pago por servicios ambientales, Costa Rica frenó la deforestación y hoy genera alrededor del noventa y ocho por ciento de su electricidad con energías renovables como la hidráulica, la geotérmica, la eólica y la solar.»* What has Costa Rica achieved according to the passage?",
+        options: [
+          "It reversed deforestation and produces around 98% of its electricity from renewables",
+          "It replaced all wind and solar farms with imported coal and natural gas stations",
+          "It banned hydroelectric power in order to expand timber exports abroad",
+          "It cut its renewable electricity share down to 8% over the past decade",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Decode *frenó la deforestación* ('halted/slowed deforestation') and *alrededor del noventa y ocho por ciento* ('around 98%').",
+          "Check the list of sources: *hidráulica, geotérmica, eólica y solar* — all clean renewable sources!",
+        ],
+        explanation:
+          "**It reversed deforestation and produces around 98% of its electricity from renewables** matches *frenó la deforestación* and *genera alrededor del noventa y ocho por ciento de su electricidad con energías renovables*. Misreading *noventa y ocho* (98) as *ocho* (8) or missing *frenó* causes number and polarity traps.",
+      },
+      {
+        id: "world-around-us-m4-q09",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "global-and-social-issues",
+        question:
+          "Which Spanish phrase translates **'human rights'**?",
+        options: [
+          "los derechos humanos",
+          "los gastos domésticos",
+          "los servicios locales",
+          "los impuestos públicos",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*Un derecho* means 'a right' (as well as 'law'), so plural 'rights' is *los derechos*.",
+          "Pair *los derechos* with masculine plural *humanos*.",
+        ],
+        explanation:
+          "**los derechos humanos** means 'human rights' (e.g. *luchar por los derechos humanos*). Distractors such as *los gastos domésticos* ('household expenses') and *los impuestos públicos* ('public taxes') test whether you know the exact Area D social-justice noun *derechos*.",
+      },
+      {
+        id: "world-around-us-m4-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "global-and-social-issues",
+        question:
+          "Read Diego's comment: *«Desde que cerró la fábrica local hace seis meses, mi hermano mayor está en el paro y envía currículums todas las mañanas.»* What is Diego's older brother's current situation?",
+        options: [
+          "He recently opened a new family factory in his hometown",
+          "He works part-time shifts at the factory every morning",
+          "He has been unemployed since the local factory shut down",
+          "He retired six months ago to travel around South America",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recognise the key Area D idiom *estar en el paro* ('to be unemployed / out of work').",
+          "Confirm with the context clue *envía currículums todas las mañanas* ('he sends out CVs every morning').",
+        ],
+        explanation:
+          "**He has been unemployed since the local factory shut down** translates *Desde que cerró la fábrica local… está en el paro*. Learners who confuse *el paro* ('unemployment') with the verb *parar* ('to stop' / 'take a short break') often misinterpret his employment status.",
+      },
+      {
+        id: "world-around-us-m4-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "global-and-social-issues",
+        question:
+          "Complete the social-issue opinion with accurate *gustar*-type agreement: *«En nuestra sociedad, me _______ muchísimo el racismo y la discriminación.»*",
+        options: [
+          "molesto",
+          "molestas",
+          "molesta",
+          "molestan",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*Molestar* ('to bother/annoy') behaves exactly like *gustar* and *preocupar*: the verb agrees with the things causing annoyance.",
+          "Count the items in the subject: *el racismo* **y** *la discriminación* — two singular nouns joined by *y* form a **plural** subject!",
+        ],
+        explanation:
+          "**molestan** (3rd-person plural) agrees with the compound subject *el racismo y la discriminación*. Writing singular *molesta* (focusing only on the first noun *el racismo*) or *yo* form *molesto* ('I annoy someone else') are the two classic exam errors.",
+      },
+      {
+        id: "world-around-us-m4-q12",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "global-and-social-issues",
+        question:
+          "Complete the past social comparison accurately: *«Hace veinte años _______ menos bancos de alimentos en mi región, pero también los alquileres eran más asequibles.»*",
+        options: [
+          "habían",
+          "había",
+          "haya",
+          "hubieron",
+        ],
+        answerIndex: 1,
+        hints: [
+          "You need the **imperfect** of existential *haber* ('there used to be / there were') to match background description *eran más asequibles*.",
+          "Remember the golden rule of existential *haber*: just like *hay* and *haya*, imperfect existential *haber* NEVER adds *-n* before plural nouns!",
+        ],
+        explanation:
+          "**había** is the invariable 3rd-person singular imperfect of existential *haber* ('there were / there used to be'). Even before plural *menos bancos de alimentos*, adding *-n* (*habían* or *hubieron*) is a common error, and *haya* is present subjunctive.",
+      },
+      {
+        id: "world-around-us-m4-q13",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Where can you donate second-hand clothes and buy affordable used books to raise money for a charity?",
+        options: [
+          "En un vertedero municipal",
+          "En un atasco de tráfico",
+          "En una tienda solidaria",
+          "En una central nuclear",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*Una tienda* is a shop, and *solidario/a* means 'charitable / community-minded'.",
+          "Eliminate *vertedero* (landfill), *atasco* (traffic jam), and *central nuclear* (nuclear power plant).",
+        ],
+        explanation:
+          "**En una tienda solidaria** means 'in a charity shop'. Learning the exact places in the charity toolkit (*tienda solidaria*, *comedor social*, *banco de alimentos*, *residencia de ancianos*) prevents confusion with environmental nouns like *vertedero* ('landfill').",
+      },
+      {
+        id: "world-around-us-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Complete the habitual present volunteering sentence: *«Todos los domingos por la mañana _______ comida caliente en el comedor social del barrio.»*",
+        options: [
+          "suelo repartir",
+          "suelo reparto",
+          "suelo repartiendo",
+          "suelo repartido",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*Soler* (*suelo, sueles, suele…*) means 'to usually do something'.",
+          "Like *poder* or *deber*, *suelo* is a modal verb and must be followed directly by an **infinitive**!",
+        ],
+        explanation:
+          "**suelo repartir** ('I usually hand out') pairs conjugated *suelo* with the infinitive *repartir*. Conjugating both verbs (*suelo reparto*) or attaching a gerund (*suelo repartiendo*) breaks the Spanish modal-plus-infinitive rule.",
+      },
+      {
+        id: "world-around-us-m4-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Complete the idiomatic volunteering opinion: *«Aunque madrugar el sábado cuesta un poco, _______ en la campaña solidaria del colegio.»*",
+        options: [
+          "vale la pena participando",
+          "vale la pena participar",
+          "vale la pena participamos",
+          "vale la pena participado",
+        ],
+        answerIndex: 1,
+        hints: [
+          "The idiom *vale la pena* means 'it is worth (-ing)'.",
+          "English says 'worth participating', which tempts learners into a gerund, whereas Spanish follows *vale la pena* directly with an **infinitive**!",
+        ],
+        explanation:
+          "**vale la pena participar** ('it is worth taking part') follows *vale la pena* directly with the infinitive *participar*. English '-ing' phrasing tricks many candidates into the gerund trap *vale la pena participando*.",
+      },
+      {
+        id: "world-around-us-m4-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Complete the community-action sentence with the exact contraction of personal *a*: *«Nuestra campaña escolar anima a los jóvenes a ayudar _______ y a acompañar a las personas mayores.»*",
+        options: [
+          "a el prójimo",
+          "el prójimo",
+          "para el prójimo",
+          "al prójimo",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*El prójimo* ('one's fellow human being / neighbour') is a human direct object after *ayudar*, so it requires personal **a**.",
+          "What mandatory contraction happens whenever **a** meets masculine singular definite article **el**?",
+        ],
+        explanation:
+          "**al prójimo** combines the mandatory personal *a* (before a human direct object) with masculine singular *el* into the obligatory contraction **al** (*a + el = al*). Writing uncontracted *a el prójimo* or omitting personal *a* (*el prójimo*) both lose accuracy marks.",
+      },
+      {
+        id: "world-around-us-m4-q17",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "digital-media-and-tech",
+        question:
+          "A teenager in Madrid says *«He olvidado mi móvil en casa»*, while a teenager in Mexico expresses the exact same thing as *«He olvidado mi _______ en casa»*. Which noun completes the Mexican sentence?",
+        options: [
+          "celular",
+          "ordenador",
+          "archivo",
+          "enlace",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Both Spain and Latin America have their own everyday word for 'mobile phone', and both are valid in Edexcel 4SP0.",
+          "Eliminate *ordenador* (Castilian for computer), *archivo* (file), and *enlace* (link).",
+        ],
+        explanation:
+          "**celular** (*el celular*) is the standard Latin American synonym for Castilian *el móvil* ('mobile phone'), and both are 100% accepted in Edexcel 4SP0. Confusing *el celular* with *el ordenador* ('computer' in Spain) or *el archivo* ('file') is a common regional-vocabulary slip in Paper 1 Listening.",
+      },
+      {
+        id: "world-around-us-m4-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Complete the sentence describing phone addiction with accurate verb and agreement: *«Por desgracia, muchos adolescentes _______ a sus teléfonos y duermen menos horas.»*",
+        options: [
+          "son enganchados",
+          "están enganchadas",
+          "están enganchados",
+          "están enganchado",
+        ],
+        answerIndex: 2,
+        hints: [
+          "The expression 'to be hooked/addicted to' uses **estar** (acquired state with past participle), not *ser*.",
+          "Match the past participle ending to masculine plural *muchos adolescentes*!",
+        ],
+        explanation:
+          "**están enganchados** uses *estar* for an acquired state and masculine plural *-os* to agree with *muchos adolescentes*. Common traps are choosing *ser* (*son enganchados*) or failing to match gender/number (*están enganchado* / *están enganchadas*).",
+      },
+      {
+        id: "world-around-us-m4-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Complete the online-literacy rule accurately: *«Nunca reenvíes una noticia alarmante en tus redes sin _______ primero si la fuente es fiable.»*",
+        options: [
+          "comprobando",
+          "comprobar",
+          "compruebas",
+          "comprobado",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look directly before the gap: the Spanish preposition *sin* ('without -ing').",
+          "Every Spanish preposition (*sin, para, antes de, después de, en vez de*) must be followed directly by the **infinitive**!",
+        ],
+        explanation:
+          "**comprobar** (infinitive) is required directly after the preposition *sin* ('without checking'). English 'without checking' misleads many students into the gerund trap *sin comprobando*.",
+      },
+      {
+        id: "world-around-us-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Read Raúl's opinion: *«Las redes sociales son utilísimas para concienciar sobre causas ecológicas; no obstante, desconfío de los perfiles anónimos porque difunden mucha desinformación.»* Which connector marks his contrast pivot, and what is his criticism?",
+        options: [
+          "*para* — he argues that environmental campaigns cost too much money",
+          "*porque* — he complains that social networks spread news too slowly",
+          "*utilísimas* — he criticises schools for banning online learning apps",
+          "*no obstante* — he distrusts anonymous accounts that spread misinformation",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*No obstante* is a high-register synonym for *sin embargo* ('however / nevertheless').",
+          "Translate *desconfío de los perfiles anónimos* ('I distrust anonymous profiles') and *difunden mucha desinformación* ('they spread a lot of misinformation').",
+        ],
+        explanation:
+          "***no obstante* — he distrusts anonymous accounts that spread misinformation** identifies both the high-register contrast marker (*no obstante* = 'however') and his negative point (*desconfío de los perfiles anónimos porque difunden mucha desinformación*). Readers who stop after *utilísimas* miss the crucial Paper 1/2 attitude pivot.",
+      },
+    ],
+  },
+  {
+    id: "world-around-us-m5",
+    title: "Area D MCQ Paper 5 — Subjunctive Shifts, Pivot Traps & Social Justice",
+    questions: [
+      {
+        id: "world-around-us-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "climate-and-pollution",
+        question:
+          "Complete the environmental cause-and-effect statement: *«En la selva tropical, la tala masiva de árboles provoca directamente _______ .»*",
+        options: [
+          "el comercio justo",
+          "la conexión inalámbrica",
+          "la deforestación",
+          "el trabajo voluntario",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*La tala de árboles* means 'the felling / cutting down of trees'.",
+          "Choose the cognate noun describing the clearing of forests.",
+        ],
+        explanation:
+          "**la deforestación** ('deforestation') is the direct result of *la tala de árboles en la selva tropical*. Learners unfamiliar with *la tala* ('felling/logging') sometimes miss the link to *la deforestación*.",
+      },
+      {
+        id: "world-around-us-m5-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "climate-and-pollution",
+        question:
+          "Choose the ONLY grammatically accurate phrase to complete the conservation report: *«El gobierno ha declarado este bosque _______ para salvar la fauna local.»*",
+        options: [
+          "un área protegida",
+          "una área protegida",
+          "un área protegido",
+          "el área protegido",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Like *agua* and *hambre*, *área* is a **feminine** noun beginning with a stressed initial *á-* sound!",
+          "Directly before stressed *á-*, singular *una* shortens to *un*, while the adjective after *área* MUST stay feminine singular (*-a*)!",
+        ],
+        explanation:
+          "**un área protegida** is correct because *área* is feminine (requiring feminine *protegida*), while singular *una* shortens to *un* directly before stressed *á-* for smooth pronunciation. Writing *una área* creates the forbidden double-*a* clash, and *protegido* wrongly treats *área* as masculine.",
+      },
+      {
+        id: "world-around-us-m5-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "climate-and-pollution",
+        question:
+          "Read Clara's household update: *«Antes mi familia tiraba toda la basura al mismo cubo, pero ahora mis padres y yo separamos el vidrio y el cartón; en cambio, mi primo Marcos sigue usando botellas de plástico desechables.»* Who has **NOT** improved their recycling habits?",
+        options: [
+          "Clara",
+          "Clara's parents",
+          "Clara's whole household",
+          "Clara's cousin Marcos",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Track the time and contrast pivots: *Antes…* (past) → *pero ahora mis padres y yo…* (changed now) → *en cambio… sigue usando…* ('on the other hand… keeps using…').",
+          "Verify **who** is the subject of *sigue usando botellas de plástico desechables*!",
+        ],
+        explanation:
+          "**Clara's cousin Marcos** is the subject of *en cambio, mi primo Marcos sigue usando botellas de plástico desechables* ('keeps using disposable plastic bottles'). A classic Paper 1/2 Listening & Reading pivot trap is picking *Clara's whole household* from the past-tense opener *Antes mi familia tiraba…* without checking who actually changed.",
+      },
+      {
+        id: "world-around-us-m5-q04",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "climate-and-pollution",
+        question:
+          "Complete the WEIRDO subjunctive sentence with the accurate form of **destruir** (*ellos*): *«Es fundamental que los residuos tóxicos no _______ la biodiversidad marina.»*",
+        options: [
+          "destruyen",
+          "destruyan",
+          "destruían",
+          "destruyeron",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*Es fundamental que* triggers the **present subjunctive** for plural *los residuos tóxicos*.",
+          "Start from present *yo* of *destruir* (*destruyo* — with **y**!), drop *-o*, and add the *-ir* subjunctive ending *-an*.",
+        ],
+        explanation:
+          "**destruyan** is the 3rd-person plural present subjunctive of *destruir* (built from *yo destruyo*, keeping the *y*). Learners often forget the subjunctive trigger and pick present indicative *destruyen*, or confuse the *y* with preterite *destruyeron*.",
+      },
+      {
+        id: "world-around-us-m5-q05",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "sustainability-and-action",
+        question:
+          "Choose the grammatically accurate way to finish this water-saving habit: *«Para ahorrar agua cada mañana, _______ .»*",
+        options: [
+          "me ducho en cinco minutos en vez de bañarme",
+          "me ducho en cinco minutos en vez de bañándome",
+          "me ducho en cinco minutos en vez que bañarme",
+          "me ducho en cinco minutos en vez de me baño",
+        ],
+        answerIndex: 0,
+        hints: [
+          "The substitution phrase 'instead of -ing' is **en vez de** (never *en vez que*).",
+          "After the preposition *de*, Spanish requires an **infinitive** (*bañarme*), never a gerund (*-ndo*) or conjugated verb!",
+        ],
+        explanation:
+          "**me ducho en cinco minutos en vez de bañarme** correctly pairs the preposition phrase *en vez de* with the reflexive infinitive *bañarme*. English 'instead of having a bath' tempts many candidates into the gerund trap *en vez de bañándome* or conjugated *en vez de me baño*.",
+      },
+      {
+        id: "world-around-us-m5-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sustainability-and-action",
+        question:
+          "Complete the Grade-9 WEIRDO call to action with the **present subjunctive** of **reducir** (*nosotros*): *«Es imprescindible que _______ nuestra huella de carbono usando más el tren.»*",
+        options: [
+          "reducimos",
+          "reducamos",
+          "reduzcamos",
+          "redujimos",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*Es imprescindible que* requires the *nosotros* present subjunctive of *reducir*.",
+          "Start from the irregular present *yo* form (**reduzco**), drop *-o*, and add *-amos* — keep the **-zc-** stem!",
+        ],
+        explanation:
+          "**reduzcamos** is the *nosotros* present subjunctive of *reducir*, built from *yo reduzco* (*-zc-* carries through all six subjunctive forms). Classic traps are omitting the *z* (*reducamos*), staying in indicative (*reducimos*), or writing preterite (*redujimos*).",
+      },
+      {
+        id: "world-around-us-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sustainability-and-action",
+        question:
+          "Read the Spanish city-transport report: *«Tanto Madrid como Barcelona han creado Zonas de Bajas Emisiones que limitan la entrada de los coches más contaminantes al centro, al mismo tiempo que amplían los autobuses eléctricos y las bicicletas públicas.»* What two-part strategy are these cities using?",
+        options: [
+          "Building extra central motorways while closing municipal cycle lanes",
+          "Restricting high-polluting cars while expanding electric buses and public bikes",
+          "Banning all public buses in favour of private diesel commuter taxis",
+          "Expanding city-centre car parks while cutting electric rail services",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look at the two actions linked by *al mismo tiempo que* ('at the same time as'): *limitan la entrada de los coches más contaminantes* + *amplían los autobuses eléctricos y las bicicletas públicas*.",
+          "*Ampliar* means 'to expand / enlarge', NOT 'to reduce'!",
+        ],
+        explanation:
+          "**Restricting high-polluting cars while expanding electric buses and public bikes** accurately translates *limitan la entrada de los coches más contaminantes… al mismo tiempo que amplían los autobuses eléctricos y las bicicletas públicas*. Distractors reverse *limitar* and *ampliar* to catch hasty skimming.",
+      },
+      {
+        id: "world-around-us-m5-q08",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sustainability-and-action",
+        question:
+          "Complete the purpose clause with a **change of subject**: *«El ayuntamiento instala contenedores nuevos en cada barrio _______ los vecinos _______ reciclar mejor.»*",
+        options: [
+          "para … puedan",
+          "para que … poder",
+          "por que … puedan",
+          "para que … puedan",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Notice that the subject changes from *el ayuntamiento* ('the council') to *los vecinos* ('the residents').",
+          "Purpose with a new subject ('so that / in order that') requires **para que** + **present subjunctive** (never bare *para* or an infinitive after *para que*!).",
+        ],
+        explanation:
+          "**para que … puedan** accurately pairs the two-word purpose conjunction *para que* with the *ellos* present subjunctive *puedan* because the subject switches from the council to the residents. Bare *para* only works before an infinitive with the same subject, and *para que poder* mismatches conjunction and verb form.",
+      },
+      {
+        id: "world-around-us-m5-q09",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "global-and-social-issues",
+        question:
+          "In debates about urban safety, **el vandalismo y la violencia callejera** are direct examples of which Area D social issue?",
+        options: [
+          "la sequía",
+          "la biodiversidad",
+          "la delincuencia",
+          "la privacidad",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*El vandalismo* (vandalism) and *la violencia callejera* (street violence) are both forms of crime.",
+          "Match this to the Spanish noun for 'crime / delinquency'.",
+        ],
+        explanation:
+          "**la delincuencia** means 'crime' (encompassing *el vandalismo y la violencia callejera*). Distractors come from other Area D sub-topics: *la sequía* ('drought'), *la biodiversidad* ('biodiversity'), and *la privacidad* ('privacy').",
+      },
+      {
+        id: "world-around-us-m5-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "global-and-social-issues",
+        question:
+          "Choose the grammatically accurate phrase to complete the housing report: *«El estudio advierte que este invierno hay _______ durmiendo en las calles de la capital.»*",
+        options: [
+          "muchos sin techos",
+          "muchos sin techo",
+          "muchas sin techos",
+          "mucho sin techo",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*Los sin techo* literally means 'those without a roof' — does *techo* ever take a plural *-s*?",
+          "Match the quantifier *muchos* (masculine plural for people) with invariable **sin techo**!",
+        ],
+        explanation:
+          "**muchos sin techo** keeps *sin techo* strictly invariable (singular *techo*, never *techos*) while agreeing plural *muchos* with the people described. Adding *-s* to write *muchos sin techos* is explicitly flagged as a high-frequency Edexcel accuracy mistake.",
+      },
+      {
+        id: "world-around-us-m5-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "global-and-social-issues",
+        question:
+          "Complete the social-justice judgement with the accurate verb form: *«Es injusto que millones de personas _______ todavía sin acceso a una vivienda digna.»*",
+        options: [
+          "vivan",
+          "viven",
+          "vivirán",
+          "vivían",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*Es injusto que* ('It is unfair that') is an impersonal value judgement triggering the **present subjunctive**.",
+          "*Vivir* is a regular *-ir* verb: swap *-en* to the opposite subjunctive ending **-an**!",
+        ],
+        explanation:
+          "**vivan** is the 3rd-person plural present subjunctive of *vivir*, triggered by *Es injusto que*. Leaving the verb in present indicative (*viven*) or switching to future (*vivirán*) misses the mandatory WEIRDO subjunctive trigger.",
+      },
+      {
+        id: "world-around-us-m5-q12",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "global-and-social-issues",
+        question:
+          "Double feminine agreement check! Complete the flood report: *«Tras las lluvias torrenciales, las inundaciones dejaron _______ en las calles del pueblo.»*",
+        options: [
+          "mucho agua sucio",
+          "mucho agua sucia",
+          "mucha agua sucio",
+          "mucha agua sucia",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember: *agua* is **feminine**, and ONLY the singular articles *el / un* switch immediately before stressed *a-*.",
+          "Does the quantifier *mucha* ever change to *mucho* before *agua*, or do BOTH *mucha* and the adjective *sucia* stay feminine?",
+        ],
+        explanation:
+          "**mucha agua sucia** is accurate because *agua* is 100% feminine: adjectives and quantifiers like *mucha* never switch to masculine (unlike singular articles *el/un*), so both *mucha* and *sucia* stay feminine. Writing *mucho agua* by false analogy with *el agua* is one of the sneakiest gender traps.",
+      },
+      {
+        id: "world-around-us-m5-q13",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Every November across Spain, thousands of volunteers stand outside supermarkets during **La Gran Recogida** to collect what?",
+        options: [
+          "Old laptops and used phone batteries for recycling plants",
+          "Non-perishable food for families in need via food banks",
+          "Discount train tickets for teenagers studying abroad",
+          "Second-hand bicycles to build new municipal bike lanes",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*La Gran Recogida de Alimentos* is run by *los Bancos de Alimentos* ('food banks').",
+          "*Alimentos no perecederos* = non-perishable food (tins, rice, pasta, oil).",
+        ],
+        explanation:
+          "**Non-perishable food for families in need via food banks** describes *La Gran Recogida de Alimentos* organised by Spanish *Bancos de Alimentos* each November. Knowing *recogida* ('collection drive') and *alimentos* ('food') prevents confusion with e-waste or transport schemes.",
+      },
+      {
+        id: "world-around-us-m5-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Which Spanish sentence accurately translates **'My family sponsors a girl in Colombia'**?",
+        options: [
+          "Mi familia apadrina una niña en Colombia.",
+          "Mi familia apadrina para una niña en Colombia.",
+          "Mi familia recauda a una niña en Colombia.",
+          "Mi familia apadrina a una niña en Colombia.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "First check the exact charity verb: *apadrinar* = 'to sponsor (a child)', whereas *recaudar* = 'to raise (funds)'.",
+          "Second check the direct object *una niña*: because she is a specific person, *apadrinar* MUST be followed by the **personal *a***!",
+        ],
+        explanation:
+          "**Mi familia apadrina a una niña en Colombia.** combines the exact verb *apadrinar* ('to sponsor') with the mandatory personal *a* before a human direct object (*a una niña*). Dropping *a* (*apadrina una niña*) or inserting *para* (*apadrina para*) are common translation errors, while *recaudar* is for raising money, not sponsoring a child.",
+      },
+      {
+        id: "world-around-us-m5-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Complete the present-tense volunteering sentence with the accurate spelling of **contribuir** (*él*): *«Hoy en día, mi hermano _______ al banco de alimentos donando arroz y pasta cada semana.»*",
+        options: [
+          "contribuie",
+          "contribue",
+          "contribuye",
+          "contribuge",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Verbs ending in *-uir* (*contribuir, destruir, construir*) insert a **y** before the ending in all present-tense forms except *nosotros/vosotros*!",
+          "Pattern: *yo contribuyo, tú contribuyes, él/ella…*",
+        ],
+        explanation:
+          "**contribuye** inserts **y** into the present-tense stem of *-uir* verb *contribuir* (*contribuyo, contribuyes, contribuye*). Omitting the *y* (*contribue*) or spelling it with *i* (*contribuie*) violates Spanish *-uir* conjugation rules.",
+      },
+      {
+        id: "world-around-us-m5-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Complete the Grade-9 past volunteering narrative blending **Imperfect** (background) and **Preterite** (completed result): *«El sábado pasado _______ mucho frío, pero todo el mundo _______ entusiasmado y _______ novecientos euros.»*",
+        options: [
+          "hacía … estaba … recaudamos",
+          "hizo … estuve … recaudábamos",
+          "hacía … estuvo … recaudábamos",
+          "hace … estaba … recaudaremos",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Weather (*mucho frío*) and ongoing crowd mood (*todo el mundo… entusiasmado*) are background descriptions → **Imperfect** (*hacía*, *estaba*).",
+          "Raising an exact completed total (*novecientos euros*) on *el sábado pasado* is a single finished achievement → **Preterite** (*recaudamos*)!",
+        ],
+        explanation:
+          "**hacía … estaba … recaudamos** blends Imperfect scene-setting (weather *hacía frío* and mood *estaba entusiasmado*) with a Preterite completed fundraising total (*recaudamos novecientos euros*). Putting the final total into Imperfect (*recaudábamos*) or mismatching person (*estuve* with *todo el mundo*) breaks tense and agreement accuracy.",
+      },
+      {
+        id: "world-around-us-m5-q17",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Which educational benefit of digital technology is expressed by **facilitar el aprendizaje en línea**?",
+        options: [
+          "Blocking unknown users on messaging applications",
+          "Sharing private passwords safely among classmates",
+          "Replacing school classrooms completely with robots",
+          "Making online learning easier and more accessible",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*Facilitar* is related to *fácil* ('easy') → 'to facilitate / make easier'.",
+          "*El aprendizaje* comes from *aprender* ('to learn'), and *en línea* = 'online'.",
+        ],
+        explanation:
+          "**Making online learning easier and more accessible** translates *facilitar el aprendizaje en línea*. Candidates who do not link *aprendizaje* to the verb *aprender* often miss this high-scoring Area D advantage phrase.",
+      },
+      {
+        id: "world-around-us-m5-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Complete the online-safety advice with the accurate present subjunctive of **bloquear** (*ellos*): *«Ante el ciberacoso, es aconsejable que los jóvenes _______ inmediatamente a los desconocidos.»*",
+        options: [
+          "bloquean",
+          "bloqueen",
+          "bloquearán",
+          "bloqueando",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*Es aconsejable que* ('It is advisable that') is a WEIRDO recommendation trigger → **present subjunctive**.",
+          "Watch the double *e*! The stem of *bloquear* ends in *-e-* (*bloque-*), and the *-ar* subjunctive *ellos* ending is *-en* → *bloque + en*!",
+        ],
+        explanation:
+          "**bloqueen** is the 3rd-person plural present subjunctive of *bloquear* (stem *bloque-* + subjunctive *-en*), triggered by *es aconsejable que*. Staying in present indicative (*bloquean*) or using future (*bloquearán*) misses the mandatory subjunctive.",
+      },
+      {
+        id: "world-around-us-m5-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Read Nuria's message: *«El ordenador me resulta imprescindible para buscar información y practicar idiomas; sin embargo, cuando estudio con el móvil al lado, las notificaciones me distraen cada cinco minutos.»* Why does Nuria get distracted while studying?",
+        options: [
+          "Because notifications from her nearby phone interrupt her every five minutes",
+          "Because her home computer lacks a wireless connection for language apps",
+          "Because her younger brother refuses to share the family laptop in the evening",
+          "Because online language websites are full of fake news and pop-up scams",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look right after the pivot *sin embargo* ('however'): *cuando estudio con el móvil al lado…*.",
+          "Translate *las notificaciones me distraen cada cinco minutos*.",
+        ],
+        explanation:
+          "**Because notifications from her nearby phone interrupt her every five minutes** matches *cuando estudio con el móvil al lado, las notificaciones me distraen cada cinco minutos*. Notice the classic Edexcel structure: she praises *el ordenador* first, then introduces her phone distraction after *sin embargo*.",
+      },
+      {
+        id: "world-around-us-m5-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Complete the computer-safety instruction accurately: *«En la biblioteca pública, cierra siempre tu sesión después de _______ tu trabajo.»*",
+        options: [
+          "guardando",
+          "guardas",
+          "guardar",
+          "guardaste",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at the preposition phrase *después de* ('after -ing') right before the gap.",
+          "Spanish prepositions (*antes de, después de, sin, para*) ALWAYS take the **infinitive** — and remember *guardar* means 'to save a computer file'!",
+        ],
+        explanation:
+          "**guardar** (infinitive) is required directly after the preposition *después de* ('after saving'). English 'after saving' leads many learners into the gerund trap *después de guardando* or conjugated past *después de guardaste*.",
+      },
+    ],
+  },
+  {
+    id: "world-around-us-m6",
+    title: "Area D MCQ Paper 6 — Grade-9 Synthesis, Idioms & Higher Reading",
+    questions: [
+      {
+        id: "world-around-us-m6-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "climate-and-pollution",
+        question:
+          "Which Spanish environmental disaster occurs when an oil tanker leaks crude oil and severely pollutes the sea?",
+        options: [
+          "la lluvia ácida",
+          "la sequía extrema",
+          "la capa de ozono",
+          "la marea negra",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*La marea* means 'tide' and *negra* means 'black' — literally 'the black tide'.",
+          "Eliminate *la lluvia ácida* (acid rain), *la sequía* (drought), and *la capa de ozono* (ozone layer).",
+        ],
+        explanation:
+          "**la marea negra** literally means 'black tide' and is the standard Edexcel Spanish term for an oil spill at sea. Students often guess *la lluvia ácida* ('acid rain') when they forget the literal image behind *marea negra*.",
+      },
+      {
+        id: "world-around-us-m6-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "climate-and-pollution",
+        question:
+          "Complete the municipal announcement with accurate Greek *-ma* gender agreement: *«El ayuntamiento ha lanzado _______ para modernizar _______ de transporte público.»*",
+        options: [
+          "una programa ambiciosa … la sistema",
+          "un programa ambicioso … el sistema",
+          "un programa ambiciosa … el sistema",
+          "una programa ambicioso … la sistema",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check BOTH nouns: *programa* and *sistema* both belong to the Greek-origin *-ma* group!",
+          "Because both *el programa* and *el sistema* are masculine, every article and adjective pairing with them must be masculine singular.",
+        ],
+        explanation:
+          "**un programa ambicioso … el sistema** treats both Greek-origin *-ma* nouns (*el programa*, *el sistema*) as masculine with masculine *un/el* and *ambicioso*. Treating either noun as feminine (*una programa* or *la sistema*) because of its *-a* ending is a top-frequency Paper 2 trap.",
+      },
+      {
+        id: "world-around-us-m6-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "climate-and-pollution",
+        question:
+          "Which verb accurately translates **'to save'** in the water-conservation advice *«Cerrar el grifo al cepillarte los dientes ayuda a _______ agua»*?",
+        options: [
+          "guardar",
+          "salvar",
+          "ahorrar",
+          "tirar",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Recall how English 'to save' divides three ways in Spanish: files/secrets (*guardar*), rescuing lives (*salvar*), and conserving resources/money (?).",
+          "Which verb pairs with *agua*, *electricidad*, *energía*, and *dinero*?",
+        ],
+        explanation:
+          "**ahorrar** is the exact verb for saving/conserving resources such as water, electricity, energy, or money (*ahorrar agua*). Using *guardar* (saving computer files) or *salvar* (rescuing lives or wildlife) is a classic false-equivalent error for English speakers.",
+      },
+      {
+        id: "world-around-us-m6-q04",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "climate-and-pollution",
+        question:
+          "Read the Spanish news bulletin: *«Tras tres inviernos casi sin precipitaciones en Andalucía, los embalses están bajo mínimos; por ello, las autoridades han restringido el riego agrícola y piden a los ciudadanos ducharse más rápido.»* What two immediate measures have authorities introduced?",
+        options: [
+          "Restricting farm irrigation and asking citizens to take shorter showers",
+          "Closing regional wind farms and banning electric buses during summer",
+          "Opening new coal power stations and lowering household water prices",
+          "Evacuating coastal villages due to severe winter floods and storms",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Decode the crisis first: *casi sin precipitaciones* ('almost without rainfall') + *los embalses están bajo mínimos* ('reservoirs are at record lows').",
+          "Look right after *por ello* ('therefore'): *han restringido el riego agrícola* + *piden… ducharse más rápido*.",
+        ],
+        explanation:
+          "**Restricting farm irrigation and asking citizens to take shorter showers** translates *han restringido el riego agrícola y piden a los ciudadanos ducharse más rápido*. Learners who overlook *casi sin precipitaciones* ('almost no rainfall') get caught by the opposite-weather distractor about winter floods.",
+      },
+      {
+        id: "world-around-us-m6-q05",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "sustainability-and-action",
+        question:
+          "Which Spanish noun phrase means **'sustainable development'**?",
+        options: [
+          "el cambio climático",
+          "el comercio justo",
+          "el desarrollo sostenible",
+          "el efecto invernadero",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*El desarrollo* = development (as in *países en vías de desarrollo*).",
+          "Pair *el desarrollo* with the cognate adjective *sostenible* ('sustainable').",
+        ],
+        explanation:
+          "**el desarrollo sostenible** means 'sustainable development'. Students sometimes confuse *el desarrollo sostenible* with *el comercio justo* ('fair trade') because both appear in positive global-solutions discussions.",
+      },
+      {
+        id: "world-around-us-m6-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sustainability-and-action",
+        question:
+          "Complete BOTH gaps with accurate *g → j* spelling forms of **proteger**: *«Yo siempre _______ los parques naturales, pero es esencial que el gobierno también los _______ .»*",
+        options: [
+          "protejo … proteja",
+          "protego … protega",
+          "protejo … protega",
+          "protego … proteja",
+        ],
+        answerIndex: 0,
+        hints: [
+          "In Spanish, *g* before *o* or *a* sounds hard (like 'go'), so *-ger* verbs change **g → j** before *o* (present *yo*) and before *a* (all present subjunctive forms)!",
+          "Apply the *g → j* shift to BOTH *yo* present indicative and *él* present subjunctive after *es esencial que*.",
+        ],
+        explanation:
+          "**protejo … proteja** preserves the soft /x/ sound of *proteger* before *-o* and *-a* by shifting *g → j* in both verbs. Writing *protego* or *protega* drops the consonant shift and loses easy Paper 2 Q3c grammar marks.",
+      },
+      {
+        id: "world-around-us-m6-q07",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sustainability-and-action",
+        question:
+          "Complete the sentence with the **preterite** (*yo*) form of **reducir**: *«El año pasado _______ mi consumo eléctrico instalando bombillas de bajo consumo.»*",
+        options: [
+          "reducí",
+          "redujé",
+          "reduzco",
+          "reduje",
+        ],
+        answerIndex: 3,
+        hints: [
+          "All *-ducir* verbs (*reducir, producir, conducir*) form irregular strong preterites with the stem **-duj-**.",
+          "Remember the golden rule for strong preterite stems (*tuve, hice, pude, reduje*): the *yo* ending is **-e** with **NO written accent**!",
+        ],
+        explanation:
+          "**reduje** is the *yo* preterite of *reducir* (strong stem *reduj-* + unaccented *-e*). Two classic traps are regularising to *reducí* or putting an incorrect accent on *redujé* (strong preterites never carry accents on *-e / -o*).",
+      },
+      {
+        id: "world-around-us-m6-q08",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sustainability-and-action",
+        question:
+          "Complete the Grade-9 Type-2 hypothetical *si*-clause accurately (verb: *invertir*, *ellos*): *«Si los líderes mundiales _______ más en energías renovables, viviríamos en un planeta mucho más limpio.»*",
+        options: [
+          "invertirían",
+          "invirtieran",
+          "invierten",
+          "invirtieron",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look at the conditional main clause *viviríamos* ('we would live'): a hypothetical *si*-clause requires the **imperfect subjunctive** (*-ra / -se*), NEVER the conditional!",
+          "Build from 3rd-person plural preterite of stem-changing *invertir* (*invirtieron*) → drop *-ron* → add *-ran*!",
+        ],
+        explanation:
+          "**invirtieran** is the 3rd-person plural imperfect subjunctive of *invertir* (derived from preterite *invirtieron*), accurately paired with conditional *viviríamos*. Putting conditional *invertirían* right after *si* or keeping indicative preterite *invirtieron* are the top Grade-9 *si*-clause traps.",
+      },
+      {
+        id: "world-around-us-m6-q09",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "global-and-social-issues",
+        question:
+          "In Area D essays on social inequality, what does the phrase **la brecha entre los ricos y los pobres** mean?",
+        options: [
+          "A guaranteed fair wage for agricultural workers",
+          "The gap between the rich and the poor",
+          "A municipal shelter providing winter accommodation",
+          "A charity campaign organised by local students",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Remember *la brecha* from *la brecha digital* — it means 'gap' or 'divide'.",
+          "Combine *la brecha* with *entre los ricos y los pobres* ('between the rich and the poor').",
+        ],
+        explanation:
+          "**The gap between the rich and the poor** translates *la brecha entre los ricos y los pobres*, a high-impact Grade-9 collocation for *la desigualdad social*. Knowing *la brecha* ('gap/divide') unlocks both social inequality and *la brecha digital*.",
+      },
+      {
+        id: "world-around-us-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "global-and-social-issues",
+        question:
+          "Complete the emotional social-justice statement with the accurate form of **sufrir**: *«Es una vergüenza que tantos niños todavía _______ el hambre y la pobreza extrema.»*",
+        options: [
+          "sufren",
+          "sufrirán",
+          "sufrieron",
+          "sufran",
+        ],
+        answerIndex: 3,
+        hints: [
+          "*Es una vergüenza que* ('It is a disgrace that') is a WEIRDO emotional judgement triggering the **present subjunctive**.",
+          "*Sufrir* is a regular *-ir* verb: drop *-o* from *sufro* and add opposite 3rd-person plural ending **-an**!",
+        ],
+        explanation:
+          "**sufran** is the 3rd-person plural present subjunctive of *sufrir*, triggered by *Es una vergüenza que*. Candidates frequently slip back into present indicative (*sufren*) or future (*sufrirán*) after an emotional trigger.",
+      },
+      {
+        id: "world-around-us-m6-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "global-and-social-issues",
+        question:
+          "Read Elena's commentary: *«A pesar de los avances económicos recientes, en muchas regiones en vías de desarrollo las niñas siguen teniendo menos oportunidades escolares que los niños, lo que perpetúa la desigualdad.»* What problem persists despite economic progress?",
+        options: [
+          "Girls now receive far more university scholarships than boys",
+          "Economic growth has completely wiped out rural illiteracy",
+          "Girls still have fewer school opportunities than boys, prolonging inequality",
+          "Rural primary schools have replaced all paper textbooks with free tablets",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look past the concession *A pesar de los avances económicos recientes* ('Despite recent economic advances').",
+          "Focus on *siguen teniendo menos oportunidades escolares* ('continue having fewer school opportunities') + *lo que perpetúa la desigualdad*.",
+        ],
+        explanation:
+          "**Girls still have fewer school opportunities than boys, prolonging inequality** matches *las niñas siguen teniendo menos oportunidades escolares que los niños, lo que perpetúa la desigualdad*. Distractors invert *menos* ('fewer') into 'more' or overstate *avances económicos*.",
+      },
+      {
+        id: "world-around-us-m6-q12",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "global-and-social-issues",
+        question:
+          "Complete BOTH gaps with accurate neuter *lo* and existential subjunctive: *«_______ es que todavía _______ tanta discriminación contra los refugiados.»*",
+        options: [
+          "Lo más triste … haya",
+          "La más triste … haya",
+          "Lo más triste … hay",
+          "El más triste … hayan",
+        ],
+        answerIndex: 0,
+        hints: [
+          "'The saddest thing' uses neuter **lo** + singular adjective (*Lo más triste*).",
+          "After *Lo más triste es que* (an emotional evaluation), indicative *hay* flips to singular existential present subjunctive **haya**!",
+        ],
+        explanation:
+          "**Lo más triste … haya** pairs neuter *lo* ('the saddest thing') with the invariable existential subjunctive *haya* ('that there is'). Classic traps are leaving *hay* in the indicative, using *La más triste* instead of neuter *Lo*, or pluralising existential *haber* to *hayan*.",
+      },
+      {
+        id: "world-around-us-m6-q13",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "charity-and-volunteering",
+        question:
+          "In essays about charity and volunteering, what does the idiom **marcar la diferencia** mean?",
+        options: [
+          "To calculate a charity's annual budget",
+          "To organise a competitive sports tournament",
+          "To complain about local social problems",
+          "To make a difference",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Literally 'to mark the difference' — an authentic high-scoring cognate idiom paired with *aportar mi granito de arena*.",
+          "Think of how volunteers feel their efforts positively impact their community.",
+        ],
+        explanation:
+          "**To make a difference** translates *marcar la diferencia* (e.g. *el voluntariado nos permite marcar la diferencia*). Translating English 'make a difference' literally as *hacer una diferencia* sounds unnatural compared to authentic *marcar la diferencia*.",
+      },
+      {
+        id: "world-around-us-m6-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Complete the school-charity suggestion with the accurate **present subjunctive** of **organizar** (*nosotros*): *«Nuestra profesora sugiere que _______ una venta de pasteles para apoyar al comedor social.»*",
+        options: [
+          "organizamos",
+          "organizemos",
+          "organicemos",
+          "organizaríamos",
+        ],
+        answerIndex: 2,
+        hints: [
+          "*Sugiere que* ('suggests that') is a WEIRDO recommendation trigger → *nosotros* present subjunctive (*-emos*).",
+          "Remember the *-zar → -c-* spelling rule before **e** (*organizar* → *organic-* + *-emos*)!",
+        ],
+        explanation:
+          "**organicemos** is the *nosotros* present subjunctive of *organizar*, shifting *z → c* before *-emos*. Students frequently drop easy accuracy marks by spelling *organizemos* with *z* before *e*, or staying in present indicative *organizamos*.",
+      },
+      {
+        id: "world-around-us-m6-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Read the school newsletter: *«El trimestre pasado cincuenta alumnos corrieron cinco kilómetros en nuestra carrera benéfica; aunque esperábamos reunir seiscientos euros, al final recaudamos novecientos cincuenta para la residencia de ancianos.»* How much money did they **actually** raise?",
+        options: [
+          "950 euros",
+          "600 euros",
+          "500 euros",
+          "550 euros",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Watch the classic Edexcel number trap: distinguish what they **expected** (*esperábamos reunir seiscientos euros*) from what they **actually raised** (*al final recaudamos…*)!",
+          "Decode *novecientos cincuenta* (*novecientos* = 900 + *cincuenta* = 50).",
+        ],
+        explanation:
+          "**950 euros** translates *al final recaudamos novecientos cincuenta*. Examiners deliberately place the expected target (*seiscientos* = 600) right before the real total to catch listeners and readers who stop at the first euro figure they see.",
+      },
+      {
+        id: "world-around-us-m6-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "charity-and-volunteering",
+        question:
+          "Which Paper 3 Speaking response on volunteering successfully combines **all three time frames** (Past, Present, and Future)?",
+        options: [
+          "Todos los sábados colaboro en una tienda solidaria, dono ropa usada y apoyo a los necesitados.",
+          "El mes pasado recaudamos fondos, ahora colaboro en un banco de alimentos y el año próximo trabajaré en una ONG.",
+          "El verano pasado organicé una carrera benéfica, doné juguetes y repartí comida caliente en el barrio.",
+          "En el futuro haré trabajo voluntario, ayudaré a los refugiados y aportaré mi granito de arena.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Scan the verbs in each response to verify **three distinct time frames**: Preterite (past), Present, AND Future!",
+          "Look for *El mes pasado + preterite*, *ahora + present*, and *el año próximo + future* in a single answer.",
+        ],
+        explanation:
+          "**El mes pasado recaudamos fondos, ahora colaboro en un banco de alimentos y el año próximo trabajaré en una ONG.** hits all three time frames (Past *recaudamos*, Present *colaboro*, Future *trabajaré*). Each distractor stays locked inside a single time frame (all present, all past, or all future), which caps Linguistic Knowledge marks in Paper 2 Q7 and Paper 3.",
+      },
+      {
+        id: "world-around-us-m6-q17",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Before logging out of a school computer, your teacher says: *«Asegúrate de guardar el archivo antes de apagar el ordenador.»* What does **el archivo** mean?",
+        options: [
+          "the password",
+          "the web link",
+          "the file / document",
+          "the wireless router",
+        ],
+        answerIndex: 2,
+        hints: [
+          "On a Spanish computer menu, 'Save file' is *Guardar archivo*.",
+          "Eliminate *la contraseña* (password), *el enlace* (web link), and *la conexión inalámbrica* (wireless connection).",
+        ],
+        explanation:
+          "**the file / document** is the meaning of *el archivo* (paired with *guardar* = 'to save a file'). Learners sometimes confuse *el archivo* with *el enlace* ('link') or *la contraseña* ('password') in tech instructions.",
+      },
+      {
+        id: "world-around-us-m6-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Choose the connector that accurately precedes a **noun phrase** to introduce a balanced contrast: *«_______ sus indudables ventajas educativas, las redes sociales pueden provocar adicción si no ponemos límites.»*",
+        options: [
+          "Sin embargo",
+          "No obstante",
+          "Por lo tanto",
+          "A pesar de",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look right after the gap: *sus indudables ventajas educativas* is a **noun phrase**, NOT a full clause with a verb!",
+          "Which Spanish expression means 'Despite / In spite of' and goes directly before a noun or infinitive?",
+        ],
+        explanation:
+          "**A pesar de** ('Despite / In spite of') directly precedes a noun phrase (*A pesar de sus indudables ventajas*). *Sin embargo* and *No obstante* ('however') introduce a full clause rather than a bare noun phrase, and *Por lo tanto* means 'therefore' (consequence, not contrast).",
+      },
+      {
+        id: "world-around-us-m6-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Complete the family screen-time sentence with the accurate structure after **seguir**: *«Aunque mis padres pusieron un límite de una hora al día, mi hermano menor _______ demasiado tiempo frente a la pantalla.»*",
+        options: [
+          "sigue pasar",
+          "sigue pasando",
+          "sigue pasado",
+          "sigue pasa",
+        ],
+        answerIndex: 1,
+        hints: [
+          "To say someone 'keeps / carries on doing something', Spanish uses **seguir + gerund (-ando / -iendo)**!",
+          "Form the gerund of *-ar* verb *pasar* (*-ando*).",
+        ],
+        explanation:
+          "**sigue pasando** ('keeps spending') uses the Grade-9 idiom *seguir + gerund (-ando / -iendo)* to express a continuing action. Unlike *soler* or *evitar*, *seguir* ('to keep on -ing') takes the gerund rather than the infinitive (*sigue pasar*) or past participle (*sigue pasado*).",
+      },
+      {
+        id: "world-around-us-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "digital-media-and-tech",
+        question:
+          "Complete the Grade-9 online-privacy rule with BOTH accurate *nosotros* present subjunctive forms (*compartir* and *cambiar*): *«Para proteger nuestra privacidad, es aconsejable que no _______ datos personales y que _______ nuestras contraseñas con frecuencia.»*",
+        options: [
+          "compartamos … cambiemos",
+          "compartimos … cambiamos",
+          "compartemos … cambiamos",
+          "compartamos … cambiamos",
+        ],
+        answerIndex: 0,
+        hints: [
+          "*Es aconsejable que* triggers the **present subjunctive** in BOTH clauses joined by *y que*!",
+          "Swap the theme vowels for *nosotros*: *-ir* verb *compartir* → **-amos** (*compartamos*); *-ar* verb *cambiar* → **-emos** (*cambiemos*)!",
+        ],
+        explanation:
+          "**compartamos … cambiemos** puts BOTH verbs into the *nosotros* present subjunctive after *es aconsejable que… y que…*. A very common Grade-9 pitfall is putting the first verb into the subjunctive (*compartamos*) and forgetting to keep the second verb in the subjunctive (*cambiamos* instead of *cambiemos*).",
       },
     ],
   },

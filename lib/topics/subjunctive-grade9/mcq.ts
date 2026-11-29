@@ -245,6 +245,85 @@ export const mcqPapers: Paper[] = [
         explanation:
           "**durmamos** reflects the *-ir* stem-change rule in *nosotros/vosotros* present subjunctive (*o → u*: *duerma, duermas, duerma, durmamos, durmáis, duerman*). *dormimos* is indicative.",
       },
+      {
+        id: "subjunctive-grade9-m1-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Watch the **-gar** spelling shift! Complete with the **present subjunctive** of **pagar** (*yo*): *Mi padre espera que yo _______ mi propia entrada.*",
+        options: ["pago", "page", "pagaré", "pague"],
+        answerIndex: 3,
+        hints: [
+          "*-gar* verbs must preserve the hard /g/ sound before the *-e* subjunctive ending.",
+          "Insert **u** after *g* (*g → gu*) before adding *-e*!",
+        ],
+        explanation:
+          "**pague** applies the mandatory *-gar → -gu* spelling shift before *-e* (*pago → pague*). A common trap is writing *page*, which changes the pronunciation to a soft /x/ sound, or keeping indicative *pago*.",
+      },
+      {
+        id: "subjunctive-grade9-m1-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Complete with the **DISHES** present subjunctive of **saber** (*tú*): *Dudo que tú _______ la dirección exacta del albergue.*",
+        options: ["sabes", "sepas", "sabas", "sabrás"],
+        answerIndex: 1,
+        hints: [
+          "*Dudo que* triggers the present subjunctive, and **saber** is a DISHES irregular (*yo sé* does not end in *-o*).",
+          "Build all six present subjunctive persons of *saber* from the irregular stem **sep-**.",
+        ],
+        explanation:
+          "**sepas** is the *tú* present subjunctive of *saber* (*sepa, sepas, sepa, sepamos, sepáis, sepan*). Students often fall into the trap of trying to regularise the stem as *sabas* or leaving indicative *sabes* after *dudo que*.",
+      },
+      {
+        id: "subjunctive-grade9-m1-q18",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "weirdo-and-impersonal",
+        question:
+          "Complete this WEIRDO emotion clause with **venir** (*tú*): *¡Me alegra muchísimo que tú _______ a nuestra fiesta este sábado!*",
+        options: ["vengas", "vienes", "vendrás", "venías"],
+        answerIndex: 0,
+        hints: [
+          "*Me alegra que* is an emotion trigger, so start from *yo-go* present indicative **vengo** and add the opposite *-as* ending.",
+        ],
+        explanation:
+          "**vengas** is built from *yo vengo* minus *-o* + *-as*, triggered by the emotion phrase *me alegra que*. A frequent mistake is writing future *vendrás* because of *este sábado* or keeping present indicative *vienes*.",
+      },
+      {
+        id: "subjunctive-grade9-m1-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "weirdo-and-impersonal",
+        question:
+          "Check certainty versus doubt! Which form of **abrir** accurately completes *Está claro que aprender idiomas _______ muchas puertas profesionales*?",
+        options: ["abra", "abriera", "abrir", "abre"],
+        answerIndex: 3,
+        hints: [
+          "Does **está claro que** ('it is clear that') express doubt/wish or declared certainty?",
+          "Expressions of certainty take the **indicative**, not the subjunctive!",
+        ],
+        explanation:
+          "**abre** (present indicative) is required because *está claro que* states an obvious, declared fact. Over-applying the subjunctive (*abra*) after every impersonal *que* expression is a classic Paper 2 trap.",
+      },
+      {
+        id: "subjunctive-grade9-m1-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Watch **-ar** boot verbs in *nosotros*! Complete with the **present subjunctive** of **pensar** (*nosotros*): *Es lógico que nosotros _______ en el futuro antes de elegir asignaturas.*",
+        options: ["piensemos", "pensamos", "pensemos", "pensaremos"],
+        answerIndex: 2,
+        hints: [
+          "*-ar* and *-er* stem-changing boot verbs ONLY diphthongise inside the boot (*yo, tú, él, ellos*).",
+          "In *nosotros* and *vosotros*, revert to the plain infinitive vowel **e** and add the opposite *-ar* subjunctive ending **-emos**!",
+        ],
+        explanation:
+          "**pensemos** drops the *e→ie* boot change in *nosotros* while still flipping the ending to *-emos* (*piense, pienses, piense, pensemos, penséis, piensen*). Writing *piensemos* wrongly drags the boot vowel into *nosotros*, while *pensamos* is indicative.",
+      },
     ],
   },
   {
@@ -507,6 +586,90 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "**Voy a comprármelas** joins *comprar + me + las* in ID order and adds the required written accent on *á* so the spoken stress does not shift.",
+      },
+      {
+        id: "subjunctive-grade9-m2-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Complete this ESCAPA conjunction clause with **llover**: *Llevo un chubasquero en la mochila en caso de que _______ durante la excursión.*",
+        options: ["llueve", "lloverá", "llueva", "llovió"],
+        answerIndex: 2,
+        hints: [
+          "**En caso de que** ('in case') is the **E** in the ESCAPA acronym.",
+          "ESCAPA conjunctions ALWAYS trigger the subjunctive — watch the *o→ue* boot change in *llover*!",
+        ],
+        explanation:
+          "**llueva** (present subjunctive of *llover*) is mandatory after *en caso de que*, which always triggers the subjunctive. Students often mistakenly pick indicative *llueve* or future *lloverá* by translating English 'in case it rains / will rain' literally.",
+      },
+      {
+        id: "subjunctive-grade9-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Complete with the accurate form of **ayudar** (*tú*): *Te prestaré mi bicicleta mañana con tal de que me _______ con los deberes.*",
+        options: ["ayudes", "ayudas", "ayudarás", "ayudaste"],
+        answerIndex: 0,
+        hints: [
+          "**Con tal de que** ('provided that') is the **C** in ESCAPA.",
+          "Flip the *-ar* vowel to *-es* for *tú* in the present subjunctive.",
+        ],
+        explanation:
+          "**ayudes** is required because *con tal de que* ('provided that') always triggers the subjunctive. Writing indicative *ayudas* or future *ayudarás* misses the ESCAPA rule.",
+      },
+      {
+        id: "subjunctive-grade9-m2-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Complete this high-value Grade-9 advice frame with **estar** (*yo*): *Si yo _______ en tu lugar, hablaría con el tutor hoy mismo.*",
+        options: ["estaría", "esté", "estaba", "estuviera"],
+        answerIndex: 3,
+        hints: [
+          "Conditional *hablaría* ('I would speak') signals a Type 2 hypothetical *si* clause.",
+          "Build the imperfect subjunctive from *ellos* preterite **estuvieron** minus *-ron* + *-ra*!",
+        ],
+        explanation:
+          "**estuviera** comes from *ellos estuvieron* and pairs with conditional *hablaría* (*Si estuviera en tu lugar…*). Writing *estaría* right after conditional *si* or using present subjunctive *esté* are the two deadliest *si*-clause traps.",
+      },
+      {
+        id: "subjunctive-grade9-m2-q19",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Watch zero-preposition verbs! Which sentence translates *'We are waiting for the bus in front of the station'* with **100% accuracy**?",
+        options: [
+          "Esperamos por el autobús delante de la estación.",
+          "Esperamos para el autobús delante de la estación.",
+          "Esperamos el autobús delante de la estación.",
+          "Esperamos al autobús delante de la estación.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "**Esperar** ('to wait for') already contains 'for' inside the verb, and *el autobús* is an inanimate object (no personal *a*).",
+        ],
+        explanation:
+          "**Esperamos el autobús delante de la estación** is accurate because *esperar* takes a direct object with NO *por* or *para*, and inanimate objects do not take personal *a* (*al*). Adding *por* or *para* is direct English interference.",
+      },
+      {
+        id: "subjunctive-grade9-m2-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Watch the direct-object gender trap! Replace *la fotografía* and *a mi abuelo* with double object pronouns: *Imprimí la fotografía y _______ mandé por correo.*",
+        options: ["se lo", "se la", "le la", "la se"],
+        answerIndex: 1,
+        hints: [
+          "Indirect *a mi abuelo* (*le*) mutates to **se** before a 3rd-person direct pronoun.",
+          "Check the gender of the **thing being sent** (*la fotografía*), NOT the gender of the recipient (*mi abuelo*)!",
+        ],
+        explanation:
+          "**se la** mutates indirect *le* (*a mi abuelo*) to **se** and matches direct **la** to feminine singular *la fotografía*. A classic exam slip is writing *se lo* by accidentally agreeing with masculine *mi abuelo*, or failing to mutate *le la*.",
       },
     ],
   },
@@ -783,6 +946,1138 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "**Cuando termine el colegio, viajaré por Chile; además, si tuviera tiempo, haría voluntariado para que los niños aprendan inglés** nails future *cuando + termine*, *por* for travelling around a country, *si tuviera + haría*, and *para que + aprendan*.",
+      },
+      {
+        id: "subjunctive-grade9-m3-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Apply TWO rules at once on **jugar** (*nosotros*): *Es saludable que nosotros _______ al baloncesto dos veces por semana.*",
+        options: ["jueguemos", "juguemos", "jugemos", "jugamos"],
+        answerIndex: 1,
+        hints: [
+          "Check BOTH rules: *-ar* boot verbs drop the *u→ue* change in *nosotros*, AND *-gar* verbs change **g → gu** before *e*!",
+          "Keep plain **u** in the stem, then insert **u** after *g* before *-emos*.",
+        ],
+        explanation:
+          "**juguemos** drops the *u→ue* boot change in *nosotros* while keeping the mandatory *-gar → -gu* shift before *-emos*. Tempting traps are writing *jueguemos* (keeping the boot change) or *jugemos* (forgetting the hard /g/ spelling shift).",
+      },
+      {
+        id: "subjunctive-grade9-m3-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Complete this future time clause with **terminar** (*yo*): *No saldré con mis amigos hasta que _______ el ensayo de historia.*",
+        options: ["termino", "terminaré", "terminé", "termine"],
+        answerIndex: 3,
+        hints: [
+          "Future *No saldré* shows that finishing the essay has not happened yet!",
+          "Future **hasta que** ('until') works just like future *cuando*: use the **present subjunctive** (never future tense or preterite!).",
+        ],
+        explanation:
+          "**termine** (present subjunctive) is required after *hasta que* when waiting for an unrealised future event. Writing future *terminaré* copies English word-for-word, while accented *terminé* is the completed preterite.",
+      },
+      {
+        id: "subjunctive-grade9-m3-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Watch the reversed clause order! Complete with **saber** (*yo*): *Te ayudaría con ese problema de matemáticas si _______ la fórmula.*",
+        options: ["supiera", "sabría", "sepa", "sabía"],
+        answerIndex: 0,
+        hints: [
+          "Even when conditional *Te ayudaría* comes FIRST, the clause starting with **si** still takes the **imperfect subjunctive**!",
+          "Build the imperfect subjunctive of *saber* from *ellos* preterite **supieron**.",
+        ],
+        explanation:
+          "**supiera** (imperfect subjunctive from *ellos supieron*) stays locked to the *si* clause regardless of clause order. Writing conditional *sabría* or present subjunctive *sepa* directly after conditional *si* is always wrong.",
+      },
+      {
+        id: "subjunctive-grade9-m3-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Which fixed Spanish idiom accurately means **'Unfortunately'** in *_______, cada año desaparecen miles de hectáreas de bosque tropical*?",
+        options: [
+          "Para desgracia",
+          "Por supuesto",
+          "Por desgracia",
+          "Por fin",
+        ],
+        answerIndex: 2,
+        hints: [
+          "This high-tariff Paper 2 idiom uses **por** (never *para*) plus the noun meaning 'misfortune'.",
+          "Check the meanings: *por supuesto* = 'of course', and *por fin* = 'at last'.",
+        ],
+        explanation:
+          "**Por desgracia** is the fixed *por* idiom meaning 'unfortunately'. Using *para desgracia* mixes up the fixed preposition, while *por supuesto* ('of course') and *por fin* ('finally') have completely different meanings.",
+      },
+      {
+        id: "subjunctive-grade9-m3-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "What does the high-tariff idiomatic subjunctive phrase **pase lo que pase** mean in *Seguiré practicando español todos los días, pase lo que pase*?",
+        options: [
+          "whenever it finishes",
+          "whatever happens",
+          "even though it happened",
+          "as soon as I pass",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*Pasar* here means 'to happen', and Spanish repeats the present subjunctive around *lo que* ('that which') for indefinite outcomes.",
+          "Think of an idiomatic English phrase meaning 'come what may'!",
+        ],
+        explanation:
+          "**whatever happens** (or 'come what may') is the exact meaning of *pase lo que pase* (using reduplicated subjunctive of *pasar*, 'to happen'). A common reading trap is confusing *pasar* ('to happen') with *aprobar* ('to pass an exam') or thinking it refers to a past event.",
+      },
+    ],
+  },
+  {
+    id: "subjunctive-grade9-m4",
+    title: "MCQ Paper 4 — Present Subjunctive Mechanics, DISHES Accents & WEIRDO Triggers",
+    questions: [
+      {
+        id: "subjunctive-grade9-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Complete with the **present subjunctive** of **vivir** (*ellos*): *Espero que mis abuelos _______ muchos años más con buena salud.*",
+        options: ["viven", "vivirán", "vivan", "vivieron"],
+        answerIndex: 2,
+        hints: [
+          "*-er* and *-ir* verbs swap to **-a** endings in the present subjunctive (*yo vivo → viv- + -an*).",
+        ],
+        explanation:
+          "**vivan** adds the opposite *-an* ending to the *yo*-stem *viv-* after the wish trigger *espero que*. Students often slip into future *vivirán* because of *muchos años más* or leave present indicative *viven*.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Choose the accurate **present subjunctive** of **poner** (*tú*): *Aconsejo que _______ el móvil en modo avión durante el estudio.*",
+        options: ["pongas", "pones", "pondrás", "ponas"],
+        answerIndex: 0,
+        hints: [
+          "Start from the *yo-go* present indicative **pongo**, drop *-o*, and add *-as*.",
+        ],
+        explanation:
+          "**pongas** preserves the irregular *-g-* from *yo pongo* (*pong- + -as*). Building straight from the infinitive *pon-* produces the non-existent trap form *ponas*, while *pones* is indicative.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Complete with the **present subjunctive** of **traer** (*ellos*): *El profesor pide que todos los alumnos _______ un diccionario bilingüe mañana.*",
+        options: ["traen", "traien", "traerán", "traigan"],
+        answerIndex: 3,
+        hints: [
+          "First find the irregular present indicative *yo* form of *traer*: **traigo**.",
+          "Drop *-o* from *traigo* and add the *-er* opposite ending **-an**!",
+        ],
+        explanation:
+          "**traigan** derives directly from *yo traigo* minus *-o* + *-an*. Learners who skip the *yo*-flip rule often invent *traien* or write future *traerán* because of *mañana*.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Complete with the **present subjunctive** of **ofrecer** (*él/ella*): *Es imprescindible que el colegio _______ más actividades deportivas gratuitas.*",
+        options: ["ofrece", "ofrezca", "ofreca", "ofrecerá"],
+        answerIndex: 1,
+        hints: [
+          "Verbs ending in *-cer* after a vowel take **-zco** in present *yo*: **ofrezco**.",
+          "Drop *-o* (*ofrezc-*) and add the *-er* opposite ending **-a**.",
+        ],
+        explanation:
+          "**ofrezca** carries the *-zc-* stem from *yo ofrezco* into the present subjunctive after *es imprescindible que*. Dropping the *z* (*ofreca*) or leaving indicative *ofrece* loses accuracy marks in Paper 2 Q3c.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Apply the **-zar** spelling shift! Complete with **organizar** (*nosotros*): *Sugiero que _______ una campaña benéfica para recoger alimentos.*",
+        options: ["organicemos", "organizemos", "organizamos", "organizaremos"],
+        answerIndex: 0,
+        hints: [
+          "*Sugiero que* is a WEIRDO recommendation trigger → present subjunctive.",
+          "In Spanish spelling, **z** always turns into **c** before *e* across all six subjunctive persons!",
+        ],
+        explanation:
+          "**organicemos** applies *z → c* before the *-emos* subjunctive ending. Writing *organizemos* breaks Spanish orthography (never *ze* in conjugated verb endings), and *organizamos* is indicative.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Watch the **-ger** consonant shift! Complete with **recoger** (*tú*): *Tu madre prefiere que _______ tu habitación antes de cenar.*",
+        options: ["recoges", "recogas", "recojas", "recogerás"],
+        answerIndex: 2,
+        hints: [
+          "Start from present *yo* of *recoger*: **recojo** (with **j** to keep the /x/ sound before *o*).",
+          "Keep that *j* stem before the *-er* subjunctive ending **-as**!",
+        ],
+        explanation:
+          "**recojas** comes straight from *yo recojo* (*recoj- + -as*), preserving the /x/ sound before *a*. Writing *recogas* turns the consonant into a hard /g/, while *recoges* is indicative.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Watch **-er** boot verbs in *nosotros*! Complete with **volver** (*nosotros*): *Mis padres quieren que _______ a casa antes de medianoche.*",
+        options: ["vuelvamos", "volvamos", "volvemos", "volveremos"],
+        answerIndex: 1,
+        hints: [
+          "Remember the boot-verb split: *-ar* and *-er* stem-changers revert to the plain infinitive vowel in *nosotros* and *vosotros*!",
+          "Keep plain **o** in the stem and add the *-er* opposite ending **-amos**.",
+        ],
+        explanation:
+          "**volvamos** reverts to plain *o* in *nosotros* (*vuelva, vuelvas, vuelva, volvamos, volváis, vuelvan*). Writing *vuelvamos* wrongly pushes the boot diphthong outside the boot, whereas *volvemos* is indicative.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q08",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Watch **-ir** stem-changers in *nosotros*! Complete with **sentirse** (*nosotros*): *Es importante que todos nos _______ seguros en el instituto.*",
+        options: ["sentamos", "sientamos", "sentimos", "sintamos"],
+        answerIndex: 3,
+        hints: [
+          "*Sentirse* is an **-ir** boot verb (*e→ie* inside the boot: *me sienta*).",
+          "In *nosotros/vosotros* present subjunctive, **-ir** stem-changers keep a reduced single-vowel shift (**e → i**)!",
+        ],
+        explanation:
+          "**sintamos** applies the special *-ir* stem-changer rule (*e → i* in *nosotros/vosotros*: *sienta, sientas, sienta, sintamos*). Writing *sentamos* treats it like an *-er* verb (and actually means 'we sit'), while *sientamos* keeps the full diphthong by mistake.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q09",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Combine *e→i* stem change AND *g→j* spelling shift on **elegir** (*ellos*): *Espero que los jóvenes _______ una carrera que les apasione.*",
+        options: ["elejan", "eligen", "elijan", "eligan"],
+        answerIndex: 2,
+        hints: [
+          "The *yo*-flip machine solves BOTH changes at once: what is present indicative *yo* of *elegir*?",
+          "*Yo* **elijo** → drop *-o* (*elij-*) → add *-an*!",
+        ],
+        explanation:
+          "**elijan** flows effortlessly from *yo elijo* (*elij- + -an*), capturing both the *e→i* shift and the *g→j* spelling change. Tempting distractors *elejan* (misses *e→i*) and *eligan* (misses *g→j*) fail one of the two shifts.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Check written accents on **DISHES**! Complete with **estar** (*nosotros*): *Temo que nosotros no _______ listos para la prueba oral de mañana.*",
+        options: ["estemos", "estémos", "estamos", "estaremos"],
+        answerIndex: 0,
+        hints: [
+          "*Temo que* (emotion/fear) triggers the DISHES present subjunctive of *estar*.",
+          "Remember the accent watchpoint: *esté, estés, esté, estéis, estén* carry an accent — which ONE person of *estar* does NOT?",
+        ],
+        explanation:
+          "**estemos** is the ONLY present subjunctive form of *estar* with NO written accent, because words ending in *-s* naturally stress the penultimate syllable (*es-TE-mos*). Adding an accent (*estémos*) is an over-correction trap.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Check accents on **dar**! Complete with the **present subjunctive** of **dar** (*tú*): *Te pido que no le _______ demasiados dulces al perro.*",
+        options: ["das", "dés", "darás", "des"],
+        answerIndex: 3,
+        hints: [
+          "*Te pido que* triggers the DISHES subjunctive of *dar* (*dé, des, dé, demos, deis, den*).",
+          "Only *dé* (*yo / él*) carries a diacritical accent to separate it from preposition *de* — *tú* has no twin word to confuse it with!",
+        ],
+        explanation:
+          "**des** needs NO written accent because it is a one-syllable word with no homonym to distinguish (*dé* needs an accent only because of preposition *de*). Writing *dés* over-extends the accent rule from *dé*, while *das* is indicative.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "forming-present-subjunctive",
+        question:
+          "Complete with the **DISHES** present subjunctive of **ser** (*nosotros*): *Es fundamental que _______ puntuales en las entrevistas de trabajo.*",
+        options: ["somos", "seamos", "seremos", "siamos"],
+        answerIndex: 1,
+        hints: [
+          "*Es fundamental que* is an impersonal WEIRDO trigger.",
+          "Recall the *ser* subjunctive set: *sea, seas, sea, …, seáis, sean*.",
+        ],
+        explanation:
+          "**seamos** is the *nosotros* DISHES present subjunctive of *ser*. Leaving indicative *somos* misses the WEIRDO trigger, while *siamos* is an invented cross-language interference form.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q13",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "weirdo-and-impersonal",
+        question:
+          "Check certainty versus doubt! Complete with the accurate form of **ganar**: *Estoy seguro de que mi equipo _______ el torneo escolar el próximo sábado.*",
+        options: ["ganará", "gane", "ganara", "ganar"],
+        answerIndex: 0,
+        hints: [
+          "Affirmative **estoy seguro de que** ('I am sure that') declares certainty → use the **indicative** (simple future for *el próximo sábado*), NOT the subjunctive!",
+        ],
+        explanation:
+          "**ganará** (future indicative) is required because affirmative *estoy seguro de que* expresses certainty. Students often mistakenly pick present subjunctive *gane* by treating every *que* clause as a subjunctive trigger.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "weirdo-and-impersonal",
+        question:
+          "Now negate certainty! Complete with **abrir** (*él/ella*): *No estoy segura de que el museo de arte moderno _______ los lunes.*",
+        options: ["abre", "abrirá", "abrió", "abra"],
+        answerIndex: 3,
+        hints: [
+          "Negating *estoy segura de que* turns certainty into **doubt**!",
+          "Doubt flips the subordinate verb to the **present subjunctive** (*yo abro → abra*).",
+        ],
+        explanation:
+          "**abra** (present subjunctive) is triggered by negated certainty (*no estoy segura de que*). Indicative *abre* would only be accurate after affirmative *estoy segura de que*.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "weirdo-and-impersonal",
+        question:
+          "Complete this negated denial clause with **usar** (*ellos*): *No es verdad que los adolescentes solo _______ el móvil para jugar.*",
+        options: ["usan", "usarán", "usen", "usaron"],
+        answerIndex: 2,
+        hints: [
+          "Compare affirmative *es verdad que* (indicative) with negated **no es verdad que** (denial).",
+          "Denial belongs to the **D** of WEIRDO → present subjunctive!",
+        ],
+        explanation:
+          "**usen** (present subjunctive of *usar*) is mandatory after negated *no es verdad que*. Writing *usan* forgets that adding *no* flips *es verdad que* from declared reality into denial.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "weirdo-and-impersonal",
+        question:
+          "There is **no specific new subject**! Which sentence accurately translates the general statement *'It is necessary to protect the oceans'*?",
+        options: [
+          "Es necesario que proteger los océanos.",
+          "Es necesario proteger los océanos.",
+          "Es necesario que protegen los océanos.",
+          "Es necesario protegiendo los océanos.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "When an impersonal expression states a general truth with NO named subject, drop *que* completely!",
+          "Pair *es necesario* directly with the **infinitive**.",
+        ],
+        explanation:
+          "**Es necesario proteger los océanos** drops *que* and uses the infinitive because no specific person or group is named as subject. Writing *es necesario que proteger* is a classic Grade-7 structural slip (mixing *que* with an infinitive).",
+      },
+      {
+        id: "subjunctive-grade9-m4-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "weirdo-and-impersonal",
+        question:
+          "Complete this emotion expression with **haber**: *Es una lástima que no _______ un polideportivo público en nuestro pueblo.*",
+        options: ["hay", "había", "habrá", "haya"],
+        answerIndex: 3,
+        hints: [
+          "**Es una lástima que** ('It is a shame that') expresses an emotional value judgement (WEIRDO).",
+          "Replace indicative *hay* ('there is') with its DISHES present subjunctive form!",
+        ],
+        explanation:
+          "**haya** is the impersonal present subjunctive of *haber* triggered by *es una lástima que*. Keeping indicative *hay* after an emotional impersonal expression is one of the most frequent Paper 2 accuracy losses.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q18",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "weirdo-and-impersonal",
+        question:
+          "Complete with the accurate mood of **ser**: *Opino que las lenguas extranjeras _______ esenciales en el mercado laboral.*",
+        options: ["son", "sean", "estén", "fueran"],
+        answerIndex: 0,
+        hints: [
+          "Affirmative **opino que** works exactly like *creo que* and *pienso que* — declared opinion takes the **indicative**!",
+        ],
+        explanation:
+          "**son** (present indicative of *ser*) is required after affirmative *opino que*, which states the speaker's belief as reality. Choosing *sean* wrongly treats affirmative opinion verbs as subjunctive triggers.",
+      },
+      {
+        id: "subjunctive-grade9-m4-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "weirdo-and-impersonal",
+        question:
+          "Watch non-existent antecedents! Complete with **hablar** (*él/ella*): *En esta aldea remota no hay nadie que _______ alemán con fluidez.*",
+        options: ["habla", "hable", "hablará", "habló"],
+        answerIndex: 1,
+        hints: [
+          "Look at **no hay nadie que…** ('there is nobody who…') — the person described does NOT exist!",
+          "Relative clauses referring to a non-existent or negative antecedent ALWAYS trigger the **subjunctive**.",
+        ],
+        explanation:
+          "**hable** (present subjunctive) is required after *no hay nadie que* because the antecedent does not exist in reality. Indicative *habla* would only work for a known, existing person (*Hay un vecino que habla alemán*).",
+      },
+      {
+        id: "subjunctive-grade9-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "weirdo-and-impersonal",
+        question:
+          "Which sentence accurately expresses the wistful wish *'If only there were fewer exams in June!'* using **ojalá**?",
+        options: [
+          "¡Ojalá habría menos exámenes en junio!",
+          "¡Ojalá hay menos exámenes en junio!",
+          "¡Ojalá hubiera menos exámenes en junio!",
+          "¡Ojalá había menos exámenes en junio!",
+        ],
+        answerIndex: 2,
+        hints: [
+          "**Ojalá** ALWAYS triggers the subjunctive — NEVER indicative (*hay, había*) and NEVER conditional (*habría*)!",
+          "For an unlikely or wistful 'if only there were', pair *ojalá* with the impersonal **imperfect subjunctive** of *haber*.",
+        ],
+        explanation:
+          "**¡Ojalá hubiera menos exámenes en junio!** pairs *ojalá* with the imperfect subjunctive *hubiera* ('if only there were'). A very common trap is writing conditional *habría* or imperfect indicative *había* after *ojalá*.",
+      },
+    ],
+  },
+  {
+    id: "subjunctive-grade9-m5",
+    title: "MCQ Paper 5 — Time Clauses, ESCAPA Conjunctions & Hypothetical 'Si' Clauses",
+    questions: [
+      {
+        id: "subjunctive-grade9-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Complete this future time clause with **terminar** (*nosotros*): *Cuando _______ el partido, vamos a cenar pizza juntos.*",
+        options: ["terminamos", "terminemos", "terminaremos", "terminábamos"],
+        answerIndex: 1,
+        hints: [
+          "Near-future *vamos a cenar* proves the match has NOT finished yet — future *cuando* takes the **present subjunctive**!",
+        ],
+        explanation:
+          "**terminemos** (present subjunctive) is mandatory after *cuando* paired with a near-future main clause (*vamos a cenar*). Students frequently write future *terminaremos* or indicative *terminamos* by translating English 'when we finish' directly.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q02",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Complete this *cuando* + imperative sentence with **llegar** (*tú*): *Cuando _______ al aeropuerto de Barajas, mándame un mensaje.*",
+        options: ["llegas", "llegarás", "lleges", "llegues"],
+        answerIndex: 3,
+        hints: [
+          "An imperative main verb (*mándame*) refers to a future arrival → present subjunctive after *cuando*!",
+          "Apply the *-gar → -gu* spelling shift before *-es*.",
+        ],
+        explanation:
+          "**llegues** combines the future-time subjunctive after *cuando* (paired with imperative *mándame*) and the *g → gu* spelling shift. Writing *lleges* omits the *u* and ruins the hard /g/ sound, while *llegarás* misuses the future tense.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Complete with **poder** (*yo*): *Tan pronto como _______ ahorrar suficiente dinero, compraré una guitarra eléctrica.*",
+        options: ["pueda", "puedo", "podré", "podía"],
+        answerIndex: 0,
+        hints: [
+          "**Tan pronto como** ('just as soon as') behaves identically to *cuando* and *en cuanto*.",
+          "Future *compraré* places the saving in the future → present subjunctive of *poder*!",
+        ],
+        explanation:
+          "**pueda** (present subjunctive of *poder*) is required after future *tan pronto como* (*compraré*). Using future *podré* directly after a future time conjunction is the #1 Paper 2 tense-mood trap.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Watch the **completed past** time frame! Complete with **sonar** (*él/ella*): *Ayer, en cuanto _______ el despertador, me levanté para ir a correr.*",
+        options: ["suene", "sonará", "sonó", "sonara"],
+        answerIndex: 2,
+        hints: [
+          "Check the time clues: *Ayer* ('yesterday') and *me levanté* (completed preterite)!",
+          "Time conjunctions (*cuando, en cuanto*) only take the subjunctive for **future** actions — completed past events take the **preterite indicative**.",
+        ],
+        explanation:
+          "**sonó** (preterite indicative) is required because *ayer… me levanté* describes a completed past event. Blindly putting the subjunctive (*suene* or *sonara*) after every *en cuanto* ignores the time-frame test.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Watch **past habits** after *cuando*! Complete with **ser** (*yo*): *Cuando yo _______ niño, siempre pasaba agosto en el pueblo de mis abuelos.*",
+        options: ["sea", "seré", "fuera", "era"],
+        answerIndex: 3,
+        hints: [
+          "*Siempre pasaba* describes a repeated childhood memory in the past — NOT an unrealised future!",
+          "Use the **imperfect indicative** of *ser*.",
+        ],
+        explanation:
+          "**era** (imperfect indicative of *ser*) matches the habitual past background (*siempre pasaba*). Writing subjunctive *sea* or *fuera* after *cuando* here mistakenly applies the future-time rule to a past fact.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Complete this future sequence with **acabar** (*él/ella*): *Saldremos a celebrar después de que _______ la ceremonia de entrega de premios.*",
+        options: ["acaba", "acabe", "acabará", "acabó"],
+        answerIndex: 1,
+        hints: [
+          "Future *Saldremos* shows the ceremony has not finished yet.",
+          "Future **después de que** ('after') requires the **present subjunctive**!",
+        ],
+        explanation:
+          "**acabe** (present subjunctive) follows *después de que* because *saldremos* places the action in the pending future. Students often mistakenly pick indicative *acaba* or future *acabará*.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Check the **same-subject** rule! Which sentence accurately translates *'I always warm up before running'*?",
+        options: [
+          "Siempre caliento antes de correr.",
+          "Siempre caliento antes de que corra.",
+          "Siempre caliento antes de que corro.",
+          "Siempre caliento antes corriendo.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "The exact same person (*yo*) both warms up and runs — there is NO change of subject!",
+          "Drop *que* and use the shortcut **antes de + infinitive**.",
+        ],
+        explanation:
+          "**Siempre caliento antes de correr** uses *antes de + infinitive* because the subject does not change. Adding *que* (*antes de que corra*) implies a different person running, and *antes de que corro* also breaks the ESCAPA mood rule.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Same subject again! Choose the accurate ending for *Entreno cuatro días a la semana _______ mi resistencia física* ('in order to improve my stamina').",
+        options: [
+          "para que mejore",
+          "para que mejoro",
+          "para mejorar",
+          "por mejorar",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Who trains (*yo*) and who wants to improve stamina (*yo*)? Same subject!",
+          "Purpose ('in order to') with the same subject uses **para + infinitive** (never *para que* and never *por + inf*!).",
+        ],
+        explanation:
+          "**para mejorar** expresses same-subject purpose ('in order to improve'). Using *para que mejore* wrongly inserts *que* when there is no subject change, while *por mejorar* confuses *por* with forward-purpose *para*.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Complete this formal ESCAPA clause with **conocer** (*ellos*): *El ayuntamiento organiza talleres gratuitos a fin de que los vecinos _______ las normas de reciclaje.*",
+        options: ["conozcan", "conocen", "conocerán", "conocieron"],
+        answerIndex: 0,
+        hints: [
+          "**A fin de que** is the formal Band-5 equivalent of *para que* ('so that / in order that') and ALWAYS triggers the subjunctive!",
+          "Start from present *yo* **conozco** and add *-an* for *los vecinos*.",
+        ],
+        explanation:
+          "**conozcan** (from *yo conozco → conozc- + -an*) is mandatory after *a fin de que*, which belongs to ESCAPA. Failing to recognise *a fin de que* as a purpose trigger leads students into indicative *conocen* or future *conocerán*.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q10",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "Watch **aunque** with a **known present fact**! Which sentence accurately translates *'Although it is freezing cold today, we are going out for a walk'*?",
+        options: [
+          "Aunque haga muchísimo frío hoy, salimos a pasear.",
+          "Aunque hará muchísimo frío hoy, salimos a pasear.",
+          "Aunque hiciera muchísimo frío hoy, salimos a pasear.",
+          "Aunque hace muchísimo frío hoy, salimos a pasear.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "It IS freezing cold right now (*hoy*) — this is an established fact ('although'), NOT a hypothetical 'even if'!",
+          "Factual *aunque* ('although') takes the **indicative**!",
+        ],
+        explanation:
+          "**Aunque hace muchísimo frío hoy, salimos a pasear** uses indicative *hace* because the freezing cold today is a known fact ('although'). Using subjunctive *haga* changes the meaning to uncertain 'even if it should be cold'.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q11",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Complete this Type 1 **real/likely** *si* clause with **estudiar** (*tú*): *Si _______ un poco cada tarde, aprobarás todos los exámenes sin estrés.*",
+        options: ["estudies", "estudias", "estudiarás", "estudiarías"],
+        answerIndex: 1,
+        hints: [
+          "Future *aprobarás* signals a Type 1 likely condition: **Si + Present Indicative** (NEVER present subjunctive or future after conditional *si*!).",
+        ],
+        explanation:
+          "**estudias** (present indicative) completes the Type 1 formula *Si + present indicative, + future*. Conditional *si* NEVER takes present subjunctive *estudies* or future *estudiarás*.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q12",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Complete this Type 2 hypothetical sentence with **vivir** (*yo*): *Si yo _______ en Andalucía, aprendería a bailar flamenco.*",
+        options: ["viviría", "viva", "viviera", "vivo"],
+        answerIndex: 2,
+        hints: [
+          "Conditional *aprendería* ('I would learn') requires **si + imperfect subjunctive** (*ellos vivieron* − *-ron* + *-ra*).",
+        ],
+        explanation:
+          "**viviera** (imperfect subjunctive from *ellos vivieron*) pairs with conditional *aprendería*. Putting conditional *viviría* right after *si* is one of the deadliest IGCSE grammar traps.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Build from the irregular *ellos* preterite! Complete with **querer** (*tú*): *Si tú _______ mejorar tu pronunciación, escucharías pódcasts en español todos los días.*",
+        options: ["querrías", "quieras", "querieras", "quisieras"],
+        answerIndex: 3,
+        hints: [
+          "Conditional *escucharías* signals Type 2 *si* + **imperfect subjunctive**.",
+          "Check the irregular *ellos* preterite of *querer* (**quisieron**), drop *-ron*, and add *-ras*!",
+        ],
+        explanation:
+          "**quisieras** derives mechanically from *ellos quisieron* minus *-ron* + *-ras*. Students who forget the irregular preterite stem invent *querieras*, while *querrías* illegally puts conditional after *si*.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Complete with the **imperfect subjunctive** of **venir** (*ellos*): *Si tus primos _______ en julio, los llevaríamos a conocer Toledo.*",
+        options: ["vinieran", "vendrían", "vengan", "venieran"],
+        answerIndex: 0,
+        hints: [
+          "Main clause *llevaríamos* is conditional → Type 2 *si* clause!",
+          "What is the irregular *ellos* preterite of *venir*? **vinieron** → drop *-ron* + *-ran*!",
+        ],
+        explanation:
+          "**vinieran** comes from *ellos vinieron* minus *-ron* + *-ran*. Learners who build from the infinitive write non-existent *venieran*, and *vendrían* breaks the rule banning conditional after *si*.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Watch *-ir* sandal preterites! Complete with **dormir** (*tú*): *Si _______ más horas entre semana, te concentrarías mejor en clase.*",
+        options: ["dormirías", "durmieras", "dormieras", "duermas"],
+        answerIndex: 1,
+        hints: [
+          "Remember the zero-exception rule: ALWAYS build the imperfect subjunctive from **ellos preterite**!",
+          "*Ellos* preterite of *dormir* has the *o→u* sandal shift: **durmieron** → drop *-ron* + *-ras*!",
+        ],
+        explanation:
+          "**durmieras** inherits the *o→u* vowel from *ellos durmieron* across ALL six persons of the imperfect subjunctive. Writing *dormieras* misses the 3rd-person preterite shift, and *dormirías* misuses the conditional after *si*.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Which verb form is a **100% accepted Edexcel alternative** to *tuviera* in *Si tuviera un coche eléctrico, contaminaría menos*?",
+        options: ["tendría", "tenga", "tuviese", "tenía"],
+        answerIndex: 2,
+        hints: [
+          "Every imperfect subjunctive in Spanish has a valid **-se** twin alongside the **-ra** set!",
+          "Replace *-ra* on *tuviera* with its twin imperfect subjunctive ending.",
+        ],
+        explanation:
+          "**tuviese** is the valid *-se* imperfect subjunctive twin of *tuviera* (both are 100% accepted in Edexcel 4SP0). *tendría* (conditional), *tenga* (present subjunctive), and *tenía* (imperfect indicative) are all ungrammatical here.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Check the *nosotros* accent in the imperfect subjunctive! Complete with **hablar** (*nosotros*): *Si nosotros _______ tres idiomas, encontraríamos trabajo en el extranjero fácilmente.*",
+        options: ["habláramos", "hablaramos", "hablaríamos", "hablemos"],
+        answerIndex: 0,
+        hints: [
+          "*Ellos hablaron* minus *-ron* + *-ramos* gives the *nosotros* imperfect subjunctive.",
+          "Every *nosotros* imperfect subjunctive requires a written accent on the vowel right before *-ramos*!",
+        ],
+        explanation:
+          "**habláramos** carries the mandatory written accent on the *á* before *-ramos*. Omitting the accent (*hablaramos*) loses accuracy marks, while *hablaríamos* wrongly places a conditional after *si*.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Complete this counterfactual **como si** ('as if') idiom with **ser**: *Aquel turista gasta dinero como si _______ millonario.*",
+        options: ["es", "sea", "sería", "fuera"],
+        answerIndex: 3,
+        hints: [
+          "**Como si** ('as if') ALWAYS describes an unreal comparison — even when the first verb (*gasta*) is in the present tense!",
+          "**Como si** invariably takes the **imperfect subjunctive**.",
+        ],
+        explanation:
+          "**fuera** (imperfect subjunctive of *ser*) is mandatory after *como si*. Students frequently fall into the trap of matching present *gasta* with present subjunctive *sea* or present indicative *es*.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Watch **past sequence of tenses**! Complete with **entrenar** (*yo*): *El año pasado mis entrenadores querían que yo _______ seis días a la semana.*",
+        options: ["entreno", "entrenaría", "entrenara", "entrené"],
+        answerIndex: 2,
+        hints: [
+          "*Querían que* is a WEIRDO wish trigger already set in the **past** (*El año pasado*).",
+          "When a WEIRDO trigger is in the past, the subordinate clause shifts to the **imperfect subjunctive**!",
+        ],
+        explanation:
+          "**entrenara** (imperfect subjunctive) matches the past WEIRDO trigger *querían que*. Choosing preterite indicative *entrené* ignores the WEIRDO subjunctive rule, and *entrenaría* confuses conditional with subjunctive.",
+      },
+      {
+        id: "subjunctive-grade9-m5-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "What does the polite imperfect subjunctive **quisiera** mean in *«Buenas tardes, quisiera reservar una habitación doble para dos noches»*?",
+        options: [
+          "Good afternoon, I wanted to cancel a double room for two nights.",
+          "Good afternoon, I would like to book a double room for two nights.",
+          "Good afternoon, I tried to reserve a double room for two nights.",
+          "Good afternoon, I will ask to share a double room for two nights.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "*Quisiera* is the imperfect subjunctive of *querer*, used in Spanish as an extra-polite alternative to *quiero* in shops, hotels, and restaurants!",
+          "Translate *reservar una habitación doble* carefully.",
+        ],
+        explanation:
+          "**Good afternoon, I would like to book a double room for two nights** captures the polite softening function of **quisiera** (used like 'I would like' in Edexcel Paper 3 role-plays). Translating *quisiera* as past 'I wanted' or 'I tried' misreads this polite idiom.",
+      },
+    ],
+  },
+  {
+    id: "subjunctive-grade9-m6",
+    title: "MCQ Paper 6 — Por vs Para, Confusable Verbs, Double Pronouns & Grade-9 Synthesis",
+    questions: [
+      {
+        id: "subjunctive-grade9-m6-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Choose the accurate pair of prepositions: *_______ mí, comprar un regalo artesanal _______ mi abuela fue una gran idea.*",
+        options: ["Para … para", "Por … para", "Para … por", "Por … por"],
+        answerIndex: 0,
+        hints: [
+          "BOTH personal opinion ('in my opinion') and recipient ('for my grandmother') are forward-target uses of **para**!",
+        ],
+        explanation:
+          "**Para … para** is right because personal viewpoint (*para mí*) and recipient (*para mi abuela*) both take **para**. Students often wrongly use *por* in one half thinking they cannot repeat the same preposition twice.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Choose the accurate pair of prepositions: *Nos encanta pasear _______ el casco antiguo de Salamanca _______ la tarde.*",
+        options: ["para … por", "por … para", "por … por", "para … para"],
+        answerIndex: 2,
+        hints: [
+          "Movement **through/around** an area (*el casco antiguo*) and **time of day** (*la tarde*) both belong to **por**!",
+        ],
+        explanation:
+          "**por … por** is accurate because strolling *through/around* a neighbourhood (*pasear por*) and general time of day (*por la tarde*) both require **por**. Using *para* before *la tarde* would mean a strict deadline rather than 'in the afternoon'.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q03",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Contrast backward **cause** with forward **purpose**: *Cancelaron el concierto al aire libre _______ la tormenta y entramos en un café _______ secarnos.*",
+        options: ["para … por", "por … para", "por … por", "para … para"],
+        answerIndex: 1,
+        hints: [
+          "The storm was the **cause/reason** behind the cancellation.",
+          "Drying off (*secarnos*) was the forward **purpose** ('in order to dry off') for entering the café.",
+        ],
+        explanation:
+          "**por … para**: *por la tormenta* names the backward cause ('because of the storm'), whereas *para secarnos* expresses forward purpose (*para + infinitive* = 'in order to'). Swapping them reverses cause and goal.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q04",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Complete BOTH idioms accurately ('At last… by email'): *_______ me llegó la confirmación de la beca _______ correo electrónico.*",
+        options: [
+          "Para fin … para",
+          "Por fin … para",
+          "Para siempre … por",
+          "Por fin … por",
+        ],
+        answerIndex: 3,
+        hints: [
+          "'At last / finally' is the fixed idiom **por fin** (never *para fin*!).",
+          "Means of communication ('by email / by phone') also uses **por**.",
+        ],
+        explanation:
+          "**Por fin … por** combines the fixed idiom *por fin* ('at last') with *por correo electrónico* (means of communication). Writing *para fin* or *para correo* misapplies *para* to fixed *por* expressions, while *para siempre* means 'forever'.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q05",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Watch zero-preposition verbs! Which sentence accurately translates *'I asked for help and then I paid for the dinner'*?",
+        options: [
+          "Pedí por ayuda y luego pagué para la cena.",
+          "Pedí para ayuda y luego pagué por la cena.",
+          "Pedí ayuda y luego pagué la cena.",
+          "Pregunté ayuda y luego pagué la cena.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "**Pedir** ('to ask for') and **pagar + direct item** ('to pay for the bill/dinner') already contain 'for' inside the verb!",
+          "Remember also the contrast between *pedir* (requesting something) and *preguntar* (asking a question).",
+        ],
+        explanation:
+          "**Pedí ayuda y luego pagué la cena** omits *por/para* after both *pedir* and *pagar* + direct item (*por* only appears with a sum of money: *pagué 20 € por la cena*). Adding *por/para* translates English 'for' literally, and *preguntar* cannot mean 'to request'.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q06",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Contrast **ser** (DOCTOR) and **estar** (PLACE): *Granada _______ en el sur de España y la Alhambra _______ famosa en todo el mundo.*",
+        options: ["está … es", "es … está", "está … está", "es … es"],
+        answerIndex: 0,
+        hints: [
+          "Geographical location of cities/buildings ALWAYS uses **estar** (even though a city never moves!), while a defining characteristic (*famosa*) uses **ser**.",
+        ],
+        explanation:
+          "**está … es**: physical/geographical location always takes **estar** (*Granada está en el sur*), whereas an inherent description/characteristic takes **ser** (*es famosa*). Many students mistakenly write *es en el sur* thinking cities are 'permanent'.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Choose the accurate pair of **ser / estar**: *El gazpacho _______ muy sano, pero esta sopa de verduras _______ demasiado fría hoy.*",
+        options: ["está … es", "es … es", "está … está", "es … está"],
+        answerIndex: 3,
+        hints: [
+          "Being healthy (*sano*) is an inherent characteristic of gazpacho → DOCTOR (**ser**).",
+          "This particular bowl of soup being cold today (*fría hoy*) is a temporary physical condition → PLACE (**estar**).",
+        ],
+        explanation:
+          "**es … está** contrasts a defining characteristic (*el gazpacho es sano*) with a temporary state/condition (*esta sopa está fría hoy*). Using *es fría* would describe an inherently cold food rather than soup that has cooled down.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Watch adjectives that change meaning with **ser** vs **estar**! What does *Mi compañero **está** malo hoy y se quedó en casa, pero su madre le hizo una sopa que **está** riquísima* mean?",
+        options: [
+          "My classmate is badly behaved today and stayed at home, but his mother made him a very expensive soup.",
+          "My classmate is ill today and stayed at home, but his mother made him a soup that tastes delicious.",
+          "My classmate is ill today and stayed at home, but his mother made him a soup that is cold and salty.",
+          "My classmate is badly behaved today and stayed at home, but his mother made him a soup that tastes delicious.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Contrast *ser malo* ('to be bad/naughty') with **estar malo** ('to be ill/unwell').",
+          "Contrast *ser rico* ('to be wealthy') with **estar rico / riquísimo** with food ('to taste delicious')!",
+        ],
+        explanation:
+          "**My classmate is ill today and stayed at home, but his mother made him a soup that tastes delicious**: *estar malo* means 'to be ill' (not naughty, which is *ser malo*) and *estar rico/riquísimo* for food means 'to taste delicious' (not wealthy/expensive).",
+      },
+      {
+        id: "subjunctive-grade9-m6-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Check **saber vs conocer** AND **personal a**! Which question accurately translates *'Do you know my Spanish teacher?'* (*tú*)?",
+        options: [
+          "¿Sabes mi profesora de español?",
+          "¿Sabes a mi profesora de español?",
+          "¿Conoces mi profesora de español?",
+          "¿Conoces a mi profesora de español?",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Being acquainted with a **person** ALWAYS uses **conocer** (never *saber*!).",
+          "Whenever the direct object is a specific person, Spanish requires **personal a** right before them.",
+        ],
+        explanation:
+          "**¿Conoces a mi profesora de español?** uses *conocer* for knowing people AND includes mandatory personal *a*. Dropping personal *a* (*¿Conoces mi profesora?*) is a very common accuracy error, while *saber* is only for facts or skills.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Complete this polite station enquiry with **saber** or **conocer** (*usted*): *Perdone, ¿_______ usted a qué hora sale el último autobús para Segovia?*",
+        options: ["conoce", "conozca", "sabe", "sepa"],
+        answerIndex: 2,
+        hints: [
+          "Asking for a piece of **factual information** (*a qué hora sale…*) uses **saber**, NOT *conocer*!",
+          "This is a straightforward direct question (indicative mood, *usted*).",
+        ],
+        explanation:
+          "**sabe** (present indicative of *saber* for *usted*) is required for knowing facts or information (*a qué hora sale…*). Using *conoce* confuses familiarity with places/people with factual knowledge, and there is no subjunctive trigger here.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Choose the accurate verb: *El turista se acercó a la recepcionista y le _______ dónde estaba la farmacia más cercana.*",
+        options: ["preguntó", "pidió", "buscó", "supo"],
+        answerIndex: 0,
+        hints: [
+          "Did the tourist request a physical object or ask a **question** (*dónde estaba…*)?",
+          "Asking a question ALWAYS uses **preguntar**!",
+        ],
+        explanation:
+          "**preguntó** (preterite of *preguntar*) is required for asking a question (*dónde estaba…*). Students frequently confuse *preguntar* ('to ask a question') with *pedir* ('to ask for / request an item').",
+      },
+      {
+        id: "subjunctive-grade9-m6-q12",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Apply **ID order**! Replace *el ejercicio* and *a mí* with double object pronouns: *La profesora explicó el ejercicio a mí → La profesora _______ explicó.*",
+        options: ["lo me", "me lo", "se lo", "me la"],
+        answerIndex: 1,
+        hints: [
+          "Indirect (**me**) ALWAYS comes BEFORE direct (**lo** for masculine singular *el ejercicio*) — and *me* never mutates to *se*!",
+        ],
+        explanation:
+          "**me lo** follows ID order (Indirect *me* + masculine singular Direct *lo*). Reversing them to *lo me* copies English word order ('it to me'), and *se lo* is only for 3rd-person indirect *le/les*.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Replace *los billetes de tren* and *para nosotros* with double object pronouns: *Nuestro tío compró los billetes de tren para nosotros y _______ entregó en la estación.*",
+        options: ["los nos", "se los", "nos los", "nos las"],
+        answerIndex: 2,
+        hints: [
+          "Put indirect *a/para nosotros* (**nos**) before direct *los billetes* (**los**, masculine plural).",
+          "Does **nos** mutate to *se*? NO — only *le* and *les* mutate to *se*!",
+        ],
+        explanation:
+          "**nos los** places indirect *nos* before masculine plural direct *los* (*los billetes*). Writing *se los* wrongly mutates *nos* (only *le/les* change to *se*), while *los nos* breaks ID order.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Apply BOTH the Double-L mutation AND gender agreement! Replace *la verdad* and *a sus padres*: *Carlos no quería ocultar la verdad a sus padres, así que _______ dijo inmediatamente.*",
+        options: ["les la", "se lo", "la se", "se la"],
+        answerIndex: 3,
+        hints: [
+          "Indirect *a sus padres* (*les*) mutates to **se** before a 3rd-person direct pronoun.",
+          "Match the direct pronoun to feminine singular **la verdad** (**la**)!",
+        ],
+        explanation:
+          "**se la** turns *les* into **se** before feminine singular **la** (*la verdad*). Leaving *les la* breaks the Double-L rule, and writing *se lo* mistakenly agrees with masculine *padres* instead of feminine *la verdad*.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Watch affirmative commands + double pronouns + accents! Which single word accurately translates *'Tell it (el secreto) to her!'* (*tú* affirmative command of *decir*: *di + le + lo*)?",
+        options: ["¡Díselo!", "¡Diselo!", "¡Dílelo!", "¡Selo di!"],
+        answerIndex: 0,
+        hints: [
+          "With an **affirmative** command, attach both pronouns to the end in ID order and mutate *le + lo → se lo*!",
+          "Count back three syllables (*DÍ-se-lo*): add a written accent on **í** so the stress stays on *di*!",
+        ],
+        explanation:
+          "**¡Díselo!** attaches mutated *se + lo* to affirmative *tú* command *di* and adds the written accent on *í* to keep stress on the command stem. *¡Diselo!* misses the required accent, *¡Dílelo!* forgets *le → se*, and placing pronouns before an affirmative command (*¡Selo di!*) is ungrammatical.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Attach BOTH pronouns (*a ti* + *la carta*) onto the gerund in *Estoy _______ ahora mismo* (*escribiendo + te + la*):",
+        options: [
+          "escribiendotela",
+          "escribiéndotela",
+          "escribiéndolate",
+          "escribiéndosela",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Attach Indirect (**te**) then feminine singular Direct (**la**) onto *escribiendo*.",
+          "Place a written accent on the originally stressed vowel **é** (*es-cri-BIÉN-do-te-la*)!",
+        ],
+        explanation:
+          "**escribiéndotela** combines *escribiendo + te + la* in ID order with the mandatory written accent on *é* to preserve the original stress of *escribiendo*. Omitting the accent (*escribiendotela*) or reversing the pronouns (*escribiéndolate*) loses marks.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Choose the accurate high-tariff connector before a noun phrase: *_______ las fuertes lluvias de ayer, celebramos el partido benéfico en el pabellón cubierto.*",
+        options: [
+          "Por consiguiente",
+          "Por lo tanto",
+          "Dado que",
+          "A pesar de",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Holding the match indoors happened **in spite of** the heavy rain — AND notice it is followed directly by a noun (*las fuertes lluvias*), not a conjugated verb!",
+          "Pick the concession connector meaning **'Despite / In spite of'**.",
+        ],
+        explanation:
+          "**A pesar de** ('Despite / In spite of') links directly to a noun phrase (*las fuertes lluvias*) to express concession. *Por consiguiente* and *por lo tanto* mean 'therefore', while *dado que* ('since/given that') requires a full conjugated clause.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "pronouns-por-para-ser-estar",
+        question:
+          "Complete BOTH high-value Paper 2 idioms ('I realised that it is worth…'): *Me _______ de que _______ la pena dedicar veinte minutos diarios a repasar el vocabulario.*",
+        options: [
+          "di cuenta … vale",
+          "hice cuenta … cuesta",
+          "tuve cuenta … vale",
+          "di cuenta … valga",
+        ],
+        answerIndex: 0,
+        hints: [
+          "'To realise' is the reflexive idiom **darse cuenta de** (preterite *yo*: *me di cuenta de*).",
+          "Affirmative *me di cuenta de que* declares a discovered fact → **indicative** (*vale la pena*, 'it is worth it')!",
+        ],
+        explanation:
+          "**di cuenta … vale** nails both idioms: *darse cuenta de* ('to realise', using *dar*, never *hacer* or *tener*) + indicative *vale la pena* ('it is worth it') because realising a truth declares certainty rather than doubt (*valga*).",
+      },
+      {
+        id: "subjunctive-grade9-m6-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "si-clauses-and-imperfect-subj",
+        question:
+          "Proof-read like an Edexcel senior examiner! Which sentence is the **ONLY 100% grammatically accurate** Grade-9 Area D statement?",
+        options: [
+          "Si habría menos contaminación, las ciudades serían más saludables y la gente viviría mejor.",
+          "Es imprescindible que el gobierno invierte en trenes rápidos para que viajamos por toda España.",
+          "Es imprescindible que el gobierno invierta en trenes rápidos para que viajemos por toda España.",
+          "Es imprescindible que el gobierno invierta en trenes rápidos para viajaríamos por toda España.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Test EVERY clause for fatal Grade-9 traps: conditional after *si* (*si habría*), indicative after *es imprescindible que* / *para que*, or conjugated verbs after bare *para*!",
+          "Check BOTH *invertir* (*invierta*) and *viajar* (*viajemos*) in the present subjunctive.",
+        ],
+        explanation:
+          "**Es imprescindible que el gobierno invierta en trenes rápidos para que viajemos por toda España** accurately applies the present subjunctive after BOTH *es imprescindible que* (*invierta*) and *para que* (*viajemos*), plus *por* for travelling around Spain. *Si habría* breaks the *si*-clause rule, *invierte / viajamos* are indicative, and *para viajaríamos* mixes *para* with a conditional.",
+      },
+      {
+        id: "subjunctive-grade9-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "cuando-and-time-clauses",
+        question:
+          "**Reading & Grammar Inference (Area E — Sport & Wellbeing):**\n\n> *«A pesar de que antes entrenaba poco, ahora corro cuatro veces por semana para mantenerme en forma. En cuanto cumpla dieciocho años participaré en una media maratón, a menos que tenga alguna lesión. Si pudiera entrenar con un club profesional, lo haría sin dudarlo.»* — **Sofía**\n\nWhich statement is **accurately supported** by Sofía's comment?",
+        options: [
+          "She has already completed a half-marathon with a professional club since turning eighteen earlier this year.",
+          "She intends to run a half-marathon once she turns eighteen unless injured, and would train with a professional club if she could.",
+          "She still trains very little each week because she fears that running regularly causes serious sports injuries.",
+          "She is currently training four times a week with a professional club even though she is recovering from an injury.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Decode the three Grade-9 structures: *En cuanto cumpla dieciocho años participaré* (future plan!), *a menos que tenga alguna lesión* ('unless I have an injury'), and *Si pudiera… lo haría* (hypothetical!).",
+          "Check whether she has already turned eighteen or currently belongs to a professional club.",
+        ],
+        explanation:
+          "**She intends to run a half-marathon once she turns eighteen unless injured, and would train with a professional club if she could** accurately decodes future *en cuanto cumpla… participaré*, *a menos que tenga* ('unless'), and hypothetical *si pudiera… lo haría*. Distractors misread future subjunctive as completed past or ignore *a menos que* and *si pudiera*.",
       },
     ],
   },
