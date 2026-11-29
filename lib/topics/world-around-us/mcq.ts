@@ -193,7 +193,7 @@ export const mcqPapers: Paper[] = [
           "Look at the compound subject *el paro juvenil y la falta de vivienda* — two things together make a plural subject!",
         ],
         explanation:
-          "**preocupan** agrees with the plural compound subject (*el paro juvenil y la falta de vivienda*). *Preocupa* is only for a single noun or clause, and *preocupo* would mean 'I worry someone else'.",
+          "**preocupan** agrees with the plural compound subject (*el paro juvenil y la falta de vivienda*). *Preocupa* is only for a single noun or clause, and *preocupo* would make *yo* the subject (*me preocupo* = 'I get worried', which needs *por*).",
       },
       {
         id: "world-around-us-m1-q10",
@@ -1442,7 +1442,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Read the sustainability case study: *«Gracias al pago por servicios ambientales, Costa Rica frenó la deforestación y hoy genera alrededor del noventa y ocho por ciento de su electricidad con energías renovables como la hidráulica, la geotérmica, la eólica y la solar.»* What has Costa Rica achieved according to the passage?",
         options: [
-          "It reversed deforestation and produces around 98% of its electricity from renewables",
+          "It halted deforestation and produces around 98% of its electricity from renewables",
           "It replaced all wind and solar farms with imported coal and natural gas stations",
           "It banned hydroelectric power in order to expand timber exports abroad",
           "It cut its renewable electricity share down to 8% over the past decade",
@@ -1453,7 +1453,7 @@ export const mcqPapers: Paper[] = [
           "Check the list of sources: *hidráulica, geotérmica, eólica y solar* — all clean renewable sources!",
         ],
         explanation:
-          "**It reversed deforestation and produces around 98% of its electricity from renewables** matches *frenó la deforestación* and *genera alrededor del noventa y ocho por ciento de su electricidad con energías renovables*. Misreading *noventa y ocho* (98) as *ocho* (8) or missing *frenó* causes number and polarity traps.",
+          "**It halted deforestation and produces around 98% of its electricity from renewables** matches *frenó la deforestación* and *genera alrededor del noventa y ocho por ciento de su electricidad con energías renovables*. Misreading *noventa y ocho* (98) as *ocho* (8) or missing *frenó* causes number and polarity traps.",
       },
       {
         id: "world-around-us-m4-q09",
@@ -1516,7 +1516,7 @@ export const mcqPapers: Paper[] = [
           "Count the items in the subject: *el racismo* **y** *la discriminación* — two singular nouns joined by *y* form a **plural** subject!",
         ],
         explanation:
-          "**molestan** (3rd-person plural) agrees with the compound subject *el racismo y la discriminación*. Writing singular *molesta* (focusing only on the first noun *el racismo*) or *yo* form *molesto* ('I annoy someone else') are the two classic exam errors.",
+          "**molestan** (3rd-person plural) agrees with the compound subject *el racismo y la discriminación*. Writing singular *molesta* (focusing only on the first noun *el racismo*) or *yo* form *molesto* (which would make *yo* the subject: 'I annoy') are the two classic exam errors.",
       },
       {
         id: "world-around-us-m4-q12",
@@ -1743,7 +1743,7 @@ export const mcqPapers: Paper[] = [
           "Choose the ONLY grammatically accurate phrase to complete the conservation report: *«El gobierno ha declarado este bosque _______ para salvar la fauna local.»*",
         options: [
           "un área protegida",
-          "una área protegida",
+          "una área protegido",
           "un área protegido",
           "el área protegido",
         ],
@@ -1753,7 +1753,7 @@ export const mcqPapers: Paper[] = [
           "Directly before stressed *á-*, singular *una* shortens to *un*, while the adjective after *área* MUST stay feminine singular (*-a*)!",
         ],
         explanation:
-          "**un área protegida** is correct because *área* is feminine (requiring feminine *protegida*), while singular *una* shortens to *un* directly before stressed *á-* for smooth pronunciation. Writing *una área* creates the forbidden double-*a* clash, and *protegido* wrongly treats *área* as masculine.",
+          "**un área protegida** is correct because *área* is feminine (requiring feminine *protegida*), while singular *una* shortens to *un* directly before stressed *á-* for smooth pronunciation. Standard usage shortens *una* to *un* before stressed *á-* (*un área*), and *protegido* wrongly treats *área* as masculine.",
       },
       {
         id: "world-around-us-m5-q03",
@@ -1921,7 +1921,7 @@ export const mcqPapers: Paper[] = [
           "Match the quantifier *muchos* (masculine plural for people) with invariable **sin techo**!",
         ],
         explanation:
-          "**muchos sin techo** keeps *sin techo* strictly invariable (singular *techo*, never *techos*) while agreeing plural *muchos* with the people described. Adding *-s* to write *muchos sin techos* is explicitly flagged as a high-frequency Edexcel accuracy mistake.",
+          "**muchos sin techo** keeps *sin techo* strictly invariable (singular *techo*, never *techos*) while agreeing plural *muchos* with the people described. Adding *-s* to write *muchos sin techos* is a high-frequency accuracy mistake.",
       },
       {
         id: "world-around-us-m5-q11",
@@ -2386,10 +2386,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "'The saddest thing' uses neuter **lo** + singular adjective (*Lo más triste*).",
-          "After *Lo más triste es que* (an emotional evaluation), indicative *hay* flips to singular existential present subjunctive **haya**!",
+          "After *Lo más triste es que* (an emotional evaluation), the task asks for the existential present subjunctive, which is always singular: **haya**!",
         ],
         explanation:
-          "**Lo más triste … haya** pairs neuter *lo* ('the saddest thing') with the invariable existential subjunctive *haya* ('that there is'). Classic traps are leaving *hay* in the indicative, using *La más triste* instead of neuter *Lo*, or pluralising existential *haber* to *hayan*.",
+          "**Lo más triste … haya** pairs neuter *lo* ('the saddest thing') with the invariable existential subjunctive *haya* ('that there is'). Indicative *hay* is also heard after *lo más triste es que*, but the task asks for the subjunctive; the other traps are using *La más triste* instead of neuter *Lo*, or pluralising existential *haber* to *hayan*.",
       },
       {
         id: "world-around-us-m6-q13",
@@ -2505,7 +2505,7 @@ export const mcqPapers: Paper[] = [
           "Choose the connector that accurately precedes a **noun phrase** to introduce a balanced contrast: *«_______ sus indudables ventajas educativas, las redes sociales pueden provocar adicción si no ponemos límites.»*",
         options: [
           "Sin embargo",
-          "No obstante",
+          "Además",
           "Por lo tanto",
           "A pesar de",
         ],
@@ -2515,7 +2515,7 @@ export const mcqPapers: Paper[] = [
           "Which Spanish expression means 'Despite / In spite of' and goes directly before a noun or infinitive?",
         ],
         explanation:
-          "**A pesar de** ('Despite / In spite of') directly precedes a noun phrase (*A pesar de sus indudables ventajas*). *Sin embargo* and *No obstante* ('however') introduce a full clause rather than a bare noun phrase, and *Por lo tanto* means 'therefore' (consequence, not contrast).",
+          "**A pesar de** ('Despite / In spite of') directly precedes a noun phrase (*A pesar de sus indudables ventajas*). *Sin embargo* ('however') introduces a full clause rather than a bare noun phrase, *Además* needs *de* before a noun and adds rather than contrasts, and *Por lo tanto* means 'therefore' (consequence, not contrast).",
       },
       {
         id: "world-around-us-m6-q19",

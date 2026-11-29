@@ -1752,7 +1752,7 @@ export const mcqPapers: Paper[] = [
           "Universities combine *Bachillerato* grades with this exam to allocate places.",
         ],
         explanation:
-          "**la EBAU** (*Selectividad*) is Spain's **university entrance exam** taken after completing *el Bachillerato*. Confusing it with a scholarship (*una beca*) or vocational apprenticeship (*un aprendizaje*) misinterprets Spanish education texts.",
+          "**la EBAU** (*Selectividad*) is Spain's **university entrance exam** (officially renamed *la PAU* from 2025) taken after completing *el Bachillerato*. Confusing it with a scholarship (*una beca*) or vocational apprenticeship (*un aprendizaje*) misinterprets Spanish education texts.",
       },
       {
         id: "education-and-employment-m5-q03",
@@ -1995,7 +1995,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "trabajo un canguro",
           "soy un canguro",
-          "estoy de canguro",
+          "estoy un canguro",
           "hago de canguro",
         ],
         answerIndex: 3,
@@ -2459,7 +2459,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "school-rules-and-pressure",
         question:
-          "Complete the laboratory rule accurately: *En los laboratorios de ciencias no _______ comer ni beber durante los experimentos.*",
+          "Complete the laboratory rule accurately with a passive *se* structure: *En los laboratorios de ciencias no _______ comer ni beber durante los experimentos.*",
         options: [
           "se permiten",
           "permiten",

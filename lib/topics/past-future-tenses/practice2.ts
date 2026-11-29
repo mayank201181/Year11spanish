@@ -12,7 +12,7 @@ export const morePapers: Paper[] = [
         guideRef: "preterite-irregs-and-accents",
         marks: 3,
         question:
-          "Edexcel Paper 2 Translation Practice — Preterite Accents & *-gar* Spelling Shifts.\nTranslate these three sentences into accurate **Spanish**:\n1. Yesterday I played tennis and paid for the court.\n2. My father spoke with the coach after the match.\n3. Last night I arrived home at nine o'clock.",
+          "Translation Practice — Preterite Accents & *-gar* Spelling Shifts.\nTranslate these three sentences into accurate **Spanish**:\n1. Yesterday I played tennis and paid for the court.\n2. My father spoke with the coach after the match.\n3. Last night I arrived home at nine o'clock.",
         hints: [
           "Sentence 1 & 3: Verbs ending in *-gar* (*jugar, pagar, llegar*) insert a silent *u* before *-é* in the *yo* Preterite (**-gué**).",
           "Sentence 2: Regular 3rd-person singular *-ar* Preterite requires a written accent on **-ó** (*habló*, NOT *hablo*!).",
@@ -43,7 +43,7 @@ export const morePapers: Paper[] = [
         guideRef: "imperfect-and-contrast",
         marks: 3,
         question:
-          "Edexcel Paper 2 Translation Practice — The Only Three Irregular Imperfect Verbs (*ser, ir, ver*).\nTranslate these three childhood memories into accurate **Spanish**:\n1. When I was young, my town was very peaceful.\n2. Every Saturday my siblings and I went to the library.\n3. We always watched documentaries together in the evening.",
+          "Translation Practice — The Only Three Irregular Imperfect Verbs (*ser, ir, ver*).\nTranslate these three childhood memories into accurate **Spanish**:\n1. When I was young, my town was very peaceful.\n2. Every Saturday my siblings and I went to the library.\n3. We always watched documentaries together in the evening.",
         hints: [
           "Remember the **SIV** mnemonic for the ONLY three irregular Imperfect verbs: *ser → era*, *ir → iba*, *ver → veía*.",
           "Check the mandatory written accents in *nosotros*: **íbamos** and **veíamos** (keeping the *-e-* in *ver*!).",
@@ -74,7 +74,7 @@ export const morePapers: Paper[] = [
         guideRef: "perfect-and-pluperfect",
         marks: 3,
         question:
-          "Edexcel Paper 2 Translation Practice — Present Perfect & Irregular Past Participles.\nTranslate these three sentences into accurate **Spanish**:\n1. Today I have written two essays for school.\n2. My sister has opened all the windows in the flat.\n3. Have you ever seen a flamenco show in Seville? (*tú*)",
+          "Translation Practice — Present Perfect & Irregular Past Participles.\nTranslate these three sentences into accurate **Spanish**:\n1. Today I have written two essays for school.\n2. My sister has opened all the windows in the flat.\n3. Have you ever seen a flamenco show in Seville? (*tú*)",
         hints: [
           "Always use auxiliary **haber** (*he, has, ha*), NEVER *tener* ('to own'), and keep every participle invariable in **-o**.",
           "Recall *REVV MAC PHDD* irregular participles: *escribir → escrito*, *abrir → abierto*, *ver → visto*.",
@@ -105,7 +105,7 @@ export const morePapers: Paper[] = [
         guideRef: "preterite-irregs-and-accents",
         marks: 4,
         question:
-          "Edexcel Paper 2 Q3c Manipulation — Strong Stems & Sandal Shifts.\nRewrite each Present-tense sentence in the **Preterite** (keeping the exact same subject and replacing the time marker):\n1. *Hoy hago los deberes antes de cenar.* → **Ayer…**\n2. *Mi primo tiene un accidente en bicicleta.* → **El domingo pasado…**\n3. *Mis padres traen fruta fresca del mercado.* → **Anoche…**\n4. *El camarero sirve la sopa muy caliente.* → **En la cena de ayer…**",
+          "Edexcel Paper 2 Q8 Manipulation — Strong Stems & Sandal Shifts.\nRewrite each Present-tense sentence in the **Preterite** (keeping the exact same subject and replacing the time marker):\n1. *Hoy hago los deberes antes de cenar.* → **Ayer…**\n2. *Mi primo tiene un accidente en bicicleta.* → **El domingo pasado…**\n3. *Mis padres traen fruta fresca del mercado.* → **Anoche…**\n4. *El camarero sirve la sopa muy caliente.* → **En la cena de ayer…**",
         hints: [
           "Sentences 1–3 use unaccented strong stems: *hacer → hic-*, *tener → tuv-*, *traer → traj-* (remember *j*-stems drop the *i* in **-eron**!).",
           "Sentence 4 (*servir*) is an *-ir* sandal stem-changer: shift *e → i* in 3rd-person singular and keep the accent on **-ió**!",
@@ -140,7 +140,7 @@ export const morePapers: Paper[] = [
         guideRef: "simple-future-and-conditional",
         marks: 4,
         question:
-          "Edexcel Paper 2 Translation Practice — Shared Irregular Stems in Simple Future & Conditional.\nTranslate these four sentences into accurate **Spanish**:\n1. In three years' time I will have my driving licence.\n2. Next summer there will be more concerts in the park.\n3. We would leave early if there were less traffic.\n4. My cousins would tell the truth immediately.",
+          "Translation Practice — Shared Irregular Stems in Simple Future & Conditional.\nTranslate these four sentences into accurate **Spanish**:\n1. In three years' time I will have my driving licence.\n2. Next summer there will be more concerts in the park.\n3. We would leave early if there were less traffic.\n4. My cousins would tell the truth immediately.",
         hints: [
           "Sentence 1 & 2: Use **dentro de tres años** (never *en tres años*), irregular stem *tendr-* (*tendré*), and invariable singular **habrá** ('there will be').",
           "Sentence 3 & 4: Use shared irregular stems *saldr-* (**saldríamos**) and *dir-* (**dirían**) with accented Conditional endings.",
@@ -210,7 +210,7 @@ export const morePapers: Paper[] = [
         guideRef: "imperfect-and-contrast",
         marks: 4,
         question:
-          "Edexcel Paper 2 Q6 Short Narrative (55–75 words in **Spanish**) — An Unexpected Incident on a School Trip.\nWrite 4–5 sentences in **Spanish** narrating a surprising incident during a class excursion last month. Cover all four elements:\n- set the clock time and background weather in the **Imperfect**\n- describe what your class was doing (**mientras** + **Imperfect**)\n- narrate the sudden interruption (**de repente** + **Preterite**, e.g. *hubo*, *empezó*, or a strong preterite)\n- explain how your teacher solved the situation and how everyone reacted (**Preterite**)",
+          "Edexcel Paper 2 Q6 Short Narrative (60–75 words in **Spanish**) — An Unexpected Incident on a School Trip.\nWrite 4–5 sentences in **Spanish** narrating a surprising incident during a class excursion last month. Cover all four elements:\n- set the clock time and background weather in the **Imperfect**\n- describe what your class was doing (**mientras** + **Imperfect**)\n- narrate the sudden interruption (**de repente** + **Preterite**, e.g. *hubo*, *empezó*, or a strong preterite)\n- explain how your teacher solved the situation and how everyone reacted (**Preterite**)",
         hints: [
           "Background video: *Eran las diez de la mañana y hacía mucho viento… Mientras nuestra clase sacaba fotos…*",
           "Interrupting snapshot + resolution: *…de repente hubo una tormenta y empezó a llover. Por suerte, nuestra profesora encontró… y todos lo pasamos genial.*",
@@ -248,10 +248,10 @@ export const morePapers: Paper[] = [
           "Edexcel Paper 3 Speaking Follow-Up (Spanish) — Recent School Achievements.\nAn examiner asks what you have accomplished this academic year. Write 4 sentences in **Spanish** covering:\n- two concrete achievements using the **Present Perfect** (including at least one irregular participle)\n- one negative Perfect statement using **todavía no** + direct object pronoun placed before *haber*\n- one past-before-past contrast using the **Pluperfect** (*nunca había + participle*)\n- a proud personal evaluation of this school year",
         hints: [
           "Combine *este curso / este trimestre* with irregular participles (*he hecho, hemos escrito, he descubierto*) and keep *todavía no lo he…* strictly unsplit!",
-          "Add a past flash for top marks: *…ganamos un concurso que nunca había ganado antes.*",
+          "Add a past flash for top marks: *…ganamos un concurso que nunca habíamos ganado antes.*",
         ],
         modelAnswer:
-          "Este curso escolar he trabajado muchísimo y he hecho un proyecto científico sobre energías limpias con mi equipo. Además, hemos escrito varios artículos para la revista del instituto. Todavía no lo he terminado todo, pero el mes pasado ganamos un premio que nunca había ganado antes. Estoy muy orgulloso porque este año ha sido sumamente gratificante.",
+          "Este curso escolar he trabajado muchísimo y he hecho un proyecto científico sobre energías limpias con mi equipo. Además, hemos escrito varios artículos para la revista del instituto. Todavía no lo he terminado todo, pero el mes pasado ganamos un premio que nunca habíamos ganado antes. Estoy muy orgulloso porque este año ha sido sumamente gratificante.",
         markScheme: [
           {
             point: "Uses Present Perfect with at least one accurate irregular participle.",
@@ -280,7 +280,7 @@ export const morePapers: Paper[] = [
         guideRef: "simple-future-and-conditional",
         marks: 4,
         question:
-          "Edexcel Paper 3 Role-Play / Advice (Spanish) — Helping an Overwhelmed Friend.\nYour Spanish penfriend writes that they feel stressed about upcoming exams and unsure about next year. Write 4–5 sentences in **Spanish** giving encouraging, structured advice:\n- open with a polite Conditional advice frame (**En tu lugar** or **Yo que tú** + Conditional)\n- suggest two practical actions using irregular-stem Conditionals (**podrías / tendrías que / harías / pondrías**)\n- reassure them about next summer using at least two **Simple Future** verbs (at least one irregular stem!)\n- include an accurate future time expression (**dentro de + time** or **el año que viene**)",
+          "Written Advice Practice (Spanish) — Helping an Overwhelmed Friend.\nYour Spanish penfriend writes that they feel stressed about upcoming exams and unsure about next year. Write 4–5 sentences in **Spanish** giving encouraging, structured advice:\n- open with a polite Conditional advice frame (**En tu lugar** or **Yo que tú** + Conditional)\n- suggest two practical actions using irregular-stem Conditionals (**podrías / tendrías que / harías / pondrías**)\n- reassure them about next summer using at least two **Simple Future** verbs (at least one irregular stem!)\n- include an accurate future time expression (**dentro de + time** or **el año que viene**)",
         hints: [
           "Open with *En tu lugar, yo organizaría…* and include Cushion-*-d-* / drop-*-e-* Conditionals (*podrías repasar…, tendrías que dormir…*).",
           "Keep *tú* Simple Future endings accented on **-ás**: *aprobarás, tendrás, podrás, harás*.",
@@ -362,7 +362,7 @@ export const morePapers: Paper[] = [
         guideRef: "preterite-irregs-and-accents",
         marks: 3,
         question:
-          "Examiner Proofreading Audit (Paper 2 Q3c) — Preterite Spelling, Sandal & Strong Stems.\nA Year 11 student made Preterite spelling/stem mistakes in each sentence below. Rewrite all three sentences in **100% accurate Spanish**:\n1. *Ayer yo buscé mis apuntes por toda la casa.*\n2. *Anoche los niños dormieron nueve horas seguidas.*\n3. *El lunes mis amigos dijieron que Elena hico la cena.*",
+          "Examiner Proofreading Audit (Paper 2 Q8) — Preterite Spelling, Sandal & Strong Stems.\nA Year 11 student made Preterite spelling/stem mistakes in each sentence below. Rewrite all three sentences in **100% accurate Spanish**:\n1. *Ayer yo buscé mis apuntes por toda la casa.*\n2. *Anoche los niños dormieron nueve horas seguidas.*\n3. *El lunes mis amigos dijieron que Elena hico la cena.*",
         hints: [
           "Sentence 1: *-car* verbs change *c → qu* before *-é* in *yo* Preterite; Sentence 2: *-ir* verb *dormir* shifts *o → u* in 3rd-person Preterite.",
           "Sentence 3: *J*-stems (*dij-*) drop the *i* in **-eron**, and *hacer* shifts *c → z* before *-o* with ZERO accents!",
@@ -529,7 +529,7 @@ export const morePapers: Paper[] = [
         guideRef: "perfect-and-pluperfect",
         marks: 4,
         question:
-          "Edexcel Paper 2 Q6 Timeline Narrative (55–75 words in **Spanish**) — Missing a Coach and Saving the Trip.\nWrite 4–5 sentences in **Spanish** about a travel hiccup linking three past layers and a future plan:\n- explain what **had already happened** before you arrived at the station (**Pluperfect**, e.g. *ya había salido / cerrado*)\n- narrate what you **did next** using at least two **Preterite** verbs (including one strong stem like *pude, tuve, fui, puse*)\n- state what you **have done since** arriving at your destination (**Present Perfect** with an irregular participle)\n- say what you **will do** next time to avoid delays (**Simple Future**)",
+          "Edexcel Paper 2 Q6 Timeline Narrative (60–75 words in **Spanish**) — Missing a Coach and Saving the Trip.\nWrite 4–5 sentences in **Spanish** about a travel hiccup linking three past layers and a future plan:\n- explain what **had already happened** before you arrived at the station (**Pluperfect**, e.g. *ya había salido / cerrado*)\n- narrate what you **did next** using at least two **Preterite** verbs (including one strong stem like *pude, tuve, fui, puse*)\n- state what you **have done since** arriving at your destination (**Present Perfect** with an irregular participle)\n- say what you **will do** next time to avoid delays (**Simple Future**)",
         hints: [
           "Layer 1 & 2: *Cuando llegué a la estación, el autocar ya había salido… Al principio me puse nervioso, pero fui a la taquilla y pude…*",
           "Layer 3 & 4: *Por suerte, ya he escrito a mi familia / he hecho el registro… La próxima vez saldré antes y no tendré problemas.*",
@@ -647,7 +647,7 @@ export const morePapers: Paper[] = [
           "End with *El año que viene volveré a participar… y me encantaría mejorar…* (don't drop the **a** in *volveré a*!).",
         ],
         modelAnswer:
-          "Cuando tenía trece años, solía acostarme muy tarde, comía demasiada comida rápida y nunca hacía deporte entre semana. Todo cambió el verano pasado: al participar en una carrera benéfica con mi instituto, me di cuenta de que estaba sin energía y decidí transformar mis hábitos. Desde entonces llevo diez meses entrenando tres veces por semana y llevo seis meses sin beber refrescos azucarados. Además, acabo de aprender a preparar cenas mediterráneas saludables y esta semana he corrido diez kilómetros por primera vez. El año que viene volveré a participar en la carrera anual y me encantaría mejorar mi marca personal.",
+          "Cuando tenía trece años, solía acostarme muy tarde, comía demasiada comida rápida y nunca hacía deporte entre semana. Todo cambió el verano pasado: al participar en una carrera benéfica con mi instituto, me di cuenta de que estaba sin energía y decidí transformar mis hábitos. Desde entonces llevo diez meses entrenando tres veces por semana y llevo seis meses sin beber refrescos azucarados. Además, acabo de aprender a preparar cenas mediterráneas saludables y esta semana he corrido diez kilómetros por primera vez. Ahora me siento mucho más fuerte, duermo mejor y tengo más ganas de estudiar. El año que viene volveré a participar en la carrera anual y me encantaría mejorar mi marca personal.",
         markScheme: [
           {
             point: "Uses solía + infinitive and Imperfect to describe former unhealthy habits.",

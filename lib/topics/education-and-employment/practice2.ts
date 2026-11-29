@@ -111,7 +111,7 @@ export const morePapers: Paper[] = [
         marks: 4,
         guideRef: "school-life-and-facilities",
         question:
-          "Error-Spotting & Correction (Spanish): The short student draft below contains **four** classic Edexcel IGCSE mistakes (preposition, noun/adjective gender, false friends, and plural agreement). Rewrite the entire paragraph in 100% accurate Spanish:\n*«Mi colegio cuenta en un aula moderno. Me gusta mucho las matemáticas y voy a la librería para repasar, aunque temo no pasar mis examenes.»*",
+          "Error-Spotting & Correction (Spanish): The short student draft below contains **six** classic Edexcel IGCSE mistakes (preposition, noun/adjective gender, two false friends, plural agreement and a missing accent). Rewrite the entire paragraph in 100% accurate Spanish:\n*«Mi colegio cuenta en un aula moderno. Me gusta mucho las matemáticas y voy a la librería para repasar, aunque temo no pasar mis examenes.»*",
         modelAnswer:
           "Mi colegio cuenta con un aula moderna. Me gustan mucho las matemáticas y voy a la biblioteca para repasar, aunque temo no aprobar mis exámenes.",
         markScheme: [

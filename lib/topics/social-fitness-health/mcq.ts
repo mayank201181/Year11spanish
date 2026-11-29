@@ -931,7 +931,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "smoking-alcohol-stress",
         question:
-          "Complete the sentence with the correct pronoun and verb: *A mis amigos les _______ mucho los deportes acuáticos, pero a mí me _______ más el ciclismo.*",
+          "Complete the sentence with the correct verb forms: *A mis amigos les _______ mucho los deportes acuáticos, pero a mí me _______ más el ciclismo.*",
         options: [
           "gusta … gustan",
           "gustan … gustan",
@@ -1274,7 +1274,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "healthy-living-and-diet",
         question:
-          "Spot the **ONLY** sentence that uses **para** and **por** with 100% accuracy in an Area E health paragraph:",
+          "Spot the **ONLY** sentence that uses **para** and **por** with 100% accuracy to say 'To keep fit, I run three times a week and drink lots of water':",
         options: [
           "Por estar en forma, corro tres veces para semana y bebo mucha agua.",
           "Para estar en forma, corro tres veces por semana y bebo mucha agua.",
@@ -1853,7 +1853,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Affirmative *llevar + time* MUST be followed by the **gerund** (*-ando / -iendo*), never an infinitive or conjugated verb.",
-          "*Seguir* is an *-ir* stem-changing verb (*e → i*), so its gerund changes *e → i* just like *dormir → durmiendo* and *pedir → pidiendo*!",
+          "*Seguir* is an *-ir* stem-changing verb (*e → i*), so its gerund changes *e → i* just like *pedir → pidiendo* (compare *dormir → durmiendo*, where *o → u*)!",
         ],
         explanation:
           "**Siguiendo** combines **llevar + time + gerund** with the mandatory *-ir* stem-changing gerund shift *e → i* (*seguir → siguiendo*). Students frequently regularise the stem (*seguiendo*) or use the infinitive (*seguir*) after *lleva seis meses*.",
@@ -2080,7 +2080,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "healthy-living-and-diet",
         question:
-          "Read this school canteen leaflet: *«Nuestro nuevo menú escolar incluye yogur y queso por los productos lácteos, además de pan integral rico en fibra y fruta rica en vitaminas.»* Which nutritional benefit is linked specifically to wholemeal bread (*el pan integral*)?",
+          "Read this school canteen leaflet: *«Nuestro nuevo menú escolar incluye productos lácteos como yogur y queso, además de pan integral rico en fibra y fruta rica en vitaminas.»* Which nutritional benefit is linked specifically to wholemeal bread (*el pan integral*)?",
         options: [
           "saturated fats",
           "dairy calcium",
@@ -2206,7 +2206,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "sports-and-events",
         question:
-          "Before a tennis tournament in Barcelona, the coach tells the players: *«Nos vemos en la cancha número dos a las cinco.»* Where should the players meet?",
+          "Before a tennis tournament in Buenos Aires, the coach tells the players: *«Nos vemos en la cancha número dos a las cinco.»* Where should the players meet?",
         options: [
           "at the indoor swimming pool",
           "outside the stadium ticket office",
@@ -2353,7 +2353,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "cinema-music-reading",
         question:
-          "Complete this Grade-9 reading debate sentence accurately: *«No creo que los libros electrónicos _______ a las novelas en papel, porque leer en papel _______ mejor para la vista.»*",
+          "Complete this Grade-9 reading debate sentence accurately: *«No creo que los libros electrónicos _______ las novelas en papel, porque leer en papel _______ mejor para la vista.»*",
         options: [
           "eliminan … es",
           "eliminen … es",
@@ -2411,7 +2411,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "eating-out-and-complaints",
         question:
-          "Read this telephone booking in Valencia: *«Buenas tardes, quisiera reservar una mesa para cuatro personas a las nueve y media; por cierto, una de nosotras es vegetariana y otro es alérgico al marisco.»* What does the caller tell the restaurant?",
+          "Read this telephone booking in Valencia: *«Buenas tardes, quisiera reservar una mesa para cuatro personas a las nueve y media; por cierto, una de nosotros es vegetariana y otro es alérgico al marisco.»* What does the caller tell the restaurant?",
         options: [
           "They want to cancel their 9:30 booking for four guests.",
           "Everyone in the party eats exclusively seafood and vegetarian tapas.",
@@ -2421,10 +2421,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "*Quisiera reservar una mesa* = 'I would like to book a table' (not cancel!).",
-          "Read the dietary note after *por cierto* ('by the way'): *una de nosotras es vegetariana y otro es alérgico al marisco*.",
+          "Read the dietary note after *por cierto* ('by the way'): *una de nosotros es vegetariana y otro es alérgico al marisco*.",
         ],
         explanation:
-          "The caller books a table for four at 9:30 and explains that **one guest is vegetarian** (*una de nosotras es vegetariana*) and **another is allergic to seafood** (*otro es alérgico al marisco*). A common comprehension trap is misreading *alérgico al marisco* as liking seafood.",
+          "The caller books a table for four at 9:30 and explains that **one guest is vegetarian** (*una de nosotros es vegetariana*) and **another is allergic to seafood** (*otro es alérgico al marisco*). A common comprehension trap is misreading *alérgico al marisco* as liking seafood.",
       },
       {
         id: "social-fitness-health-m6-q20",

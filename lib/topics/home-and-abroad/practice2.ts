@@ -220,7 +220,7 @@ export const morePapers: Paper[] = [
           "Include **media pensión / pensión completa**, **piscina climatizada**, **aire acondicionado**, and article-free **en tren / en avión**.",
         ],
         modelAnswer:
-          "Estimado recepcionista: Quisiera reservar con antelación una habitación doble con vistas a la sierra del diez al catorce de julio. Preferimos media pensión porque comeremos fuera al mediodía. ¿Dispone el parador de piscina climatizada y aire acondicionado en todas las habitaciones? Llegaremos desde Madrid en tren por la tarde. Muchas gracias de antemano por su confirmación.",
+          "Estimado recepcionista: Quisiera reservar con antelación una habitación doble con vistas a la sierra del diez al catorce de julio. Preferimos media pensión porque comeremos fuera al mediodía. ¿Dispone el parador de piscina climatizada y aire acondicionado en todas las habitaciones? Llegaremos desde Madrid en tren el día diez por la tarde, hacia las seis. Muchas gracias de antemano por su confirmación.",
         markScheme: [
           {
             point: "Politely requests a booking specifying dates, room type, and a view.",
@@ -296,7 +296,7 @@ export const morePapers: Paper[] = [
           "Remember *y → e* before *hizo*, and never mix *muy* with nouns like *calor/frío/viento*!",
         ],
         modelAnswer:
-          "Cuando llegamos a los Pirineos el lunes, hacía mucho frío y había niebla en el valle, y al día siguiente llovió a cántaros e hizo un viento terrible. Por suerte, hoy el cielo está despejado, hace sol y no nieva, así que podemos caminar por la montaña. Según el pronóstico, mañana hará buen tiempo por la mañana, pero por la tarde estará nublado y habrá chubascos. Aunque tuvimos que cambiar nuestros planes el martes, el viaje valió la pena.",
+          "Cuando llegamos a los Pirineos el lunes, hacía mucho frío y había niebla en el valle, y al día siguiente llovió a cántaros e hizo un viento terrible. Por suerte, hoy el cielo está despejado, hace sol y no nieva, así que podemos caminar por la montaña. Según el pronóstico, mañana hará buen tiempo por la mañana, pero por la tarde estará nublado y habrá chubascos. Aunque tuvimos que cambiar nuestros planes el martes y quedarnos en el hotel, el viaje valió la pena.",
         markScheme: [
           {
             point: "Contrasts past Imperfect background weather with a Preterite completed weather event.",
@@ -616,7 +616,7 @@ export const morePapers: Paper[] = [
           "Close with a Type-1 warning/promise: *Si el ayuntamiento actúa pronto, nuestra ciudad será más sostenible.*",
         ],
         modelAnswer:
-          "Estimado alcalde: Le escribo sobre el turismo en nuestra ciudad, que está situada en la costa sur y es histórica, animada y muy segura. Por un lado, los visitantes internacionales aportan ingresos esenciales, crean empleo en hoteles y restaurantes y financian la conservación de nuestros monumentos. Sin embargo, el turismo masivo encarece muchísimo el alquiler en el casco antiguo, genera demasiado ruido nocturno y deja mucha basura en las plazas peatonales. Por eso, es imprescindible que el ayuntamiento limite los pisos turísticos y proteja los barrios tradicionales; además, recomiendo que construya más carriles bici y mejore el transporte público. Si el gobierno local toma estas medidas hoy, los jóvenes podrán seguir viviendo aquí y la ciudad conservará su identidad.",
+          "Estimado alcalde: Le escribo sobre el turismo en nuestra ciudad, que está situada en la costa sur y es histórica, animada y muy segura. Por un lado, los visitantes internacionales aportan ingresos esenciales, crean empleo en hoteles y restaurantes y financian la conservación de nuestros monumentos. Sin embargo, el turismo masivo encarece muchísimo el alquiler en el casco antiguo, genera demasiado ruido nocturno y deja mucha basura en las plazas peatonales. Por eso, es imprescindible que el ayuntamiento limite los pisos turísticos y proteja los barrios tradicionales; además, recomiendo que construya más carriles bici y mejore el transporte público. Si el gobierno local toma estas medidas hoy, los jóvenes podrán seguir viviendo aquí y la ciudad conservará su identidad. Le saluda atentamente, un vecino preocupado.",
         markScheme: [
           {
             point: "Accurately pairs estar/encontrarse (location) with ser (inherent character) for the town/city.",
@@ -656,7 +656,7 @@ export const morePapers: Paper[] = [
           "Subjunctive upgrade: *En cuanto ahorre suficiente dinero, compraré el billete* OR *…para que mi hermana pueda conocer Latinoamérica.*",
         ],
         modelAnswer:
-          "El año pasado fui de vacaciones a Mallorca en avión con mis padres y nos alojamos en una pensión familiar cerca del mar. Aunque el paisaje era precioso, la primera noche el aire acondicionado no funcionaba y hacía mucho calor, así que me quejé en recepción y nos cambiaron a una habitación más fresca. Hoy en día, cuando viajo en verano, suelo hacer turismo por la mañana, sacar muchas fotos y tomar el sol por la tarde porque me permite relajarme y ampliar horizontes. Sin embargo, si tuviera suficientes ahorros el próximo año, viajaría por Argentina y Perú y me alojaría en hoteles rurales con encanto. En cuanto termine mis exámenes de IGCSE, empezaré a ahorrar para que toda mi familia pueda hacer ese viaje inolvidable.",
+          "El año pasado fui de vacaciones a Mallorca en avión con mis padres y nos alojamos en una pensión familiar cerca del mar. Aunque el paisaje era precioso, la primera noche el aire acondicionado no funcionaba y hacía mucho calor, así que me quejé en recepción y nos cambiaron a una habitación más fresca. Hoy en día, cuando viajo en verano, suelo hacer turismo por la mañana, sacar muchas fotos y tomar el sol por la tarde porque me permite relajarme y ampliar horizontes. Sin embargo, si tuviera suficientes ahorros el próximo año, viajaría por Argentina y Perú y me alojaría en hoteles rurales con encanto porque me fascinan los paisajes andinos. En cuanto termine mis exámenes de IGCSE, empezaré a ahorrar para que toda mi familia pueda hacer ese viaje inolvidable.",
         markScheme: [
           {
             point: "Narrates past holiday accurately with ir de vacaciones, article-free transport, and reflexive alojarse/quedarse.",

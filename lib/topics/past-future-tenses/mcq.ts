@@ -260,7 +260,7 @@ export const mcqPapers: Paper[] = [
           "*Cuando vivíamos … siempre* triggers the Imperfect for regular *-ar* verb *pasear*.",
           "In the *-ar* Imperfect, *nosotros* is the ONLY person that takes a written accent!",
         ],
-        explanation: "**paseábamos** carries the mandatory written accent on the first *a* (*-ábamos*); omitting the accent (*paseabamos*) is a frequent Paper 2 Q3c mark-loser, while *paseamos* is Present/Preterite and *paseáramos* is Imperfect Subjunctive.",
+        explanation: "**paseábamos** carries the mandatory written accent on the first *a* (*-ábamos*); omitting the accent (*paseabamos*) is a frequent Paper 2 Q8 mark-loser, while *paseamos* is Present/Preterite and *paseáramos* is Imperfect Subjunctive.",
       },
       {
         id: "past-future-tenses-m1-q19",
@@ -759,7 +759,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "preterite-irregs-and-accents",
-        question: "In an Edexcel Paper 2 Q3c passage, you read: *El martes pasado, tú _______ (traer) bocadillos para todos.* Which form is right?",
+        question: "In an Edexcel Paper 2 Q8 grammar passage, you read: *El martes pasado, tú _______ (traer) bocadillos para todos.* Which form is right?",
         options: ["traíste", "trajiste", "trajistes", "traías"],
         answerIndex: 1,
         hints: [
@@ -939,7 +939,7 @@ export const mcqPapers: Paper[] = [
         options: ["bebi", "bebo", "bebí", "bebió"],
         answerIndex: 2,
         hints: ["*Anoche* triggers the Preterite for *yo*, and regular *-er/-ir* *yo* endings require a written accent on *-í*."],
-        explanation: "**bebí** is the *yo* Preterite of regular *-er* verb *beber* with its mandatory accent on *-í*; dropping the accent (*bebi*) loses the mark in Paper 2 Q3c, while *bebo* is Present and *bebió* is 3rd-person singular.",
+        explanation: "**bebí** is the *yo* Preterite of regular *-er* verb *beber* with its mandatory accent on *-í*; dropping the accent (*bebi*) loses the mark in Paper 2 Q8, while *bebo* is Present and *bebió* is 3rd-person singular.",
       },
       {
         id: "past-future-tenses-m4-q02",
@@ -1141,7 +1141,7 @@ export const mcqPapers: Paper[] = [
           "Strong-stem 3rd-person singular endings are *-o* — check whether strong stems take written accents.",
           "Eliminate any regularised form (*estó, tenió*) or falsely accented form!",
         ],
-        explanation: "**estuvo … tuvo** use the strong *u*-stems *estuv-* and *tuv-* with unaccented *-o*; adding accents (*estuvó / tuvó*) by confusion with regular *-ó* endings is one of the top mark-losers in Paper 2 Q3c.",
+        explanation: "**estuvo … tuvo** use the strong *u*-stems *estuv-* and *tuv-* with unaccented *-o*; adding accents (*estuvó / tuvó*) by confusion with regular *-ó* endings is one of the top mark-losers in Paper 2 Q8.",
       },
       {
         id: "past-future-tenses-m4-q17",
@@ -1297,7 +1297,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 1,
         hints: [
           "In Spanish, *haber* + past participle behaves as a single indivisible verb unit.",
-          "Words like *siempre, ya, todavía,* and *no* must sit BEFORE *hemos* (or after the participle), NEVER between *hemos* and *reciclado*!",
+          "Words like *siempre, ya,* and *todavía* must sit BEFORE *hemos* (or after the participle), and *no* always goes BEFORE *hemos* — NEVER between *hemos* and *reciclado*!",
         ],
         explanation: "**Siempre hemos reciclado el vidrio en casa.** keeps *hemos reciclado* unbroken; inserting *siempre, ya,* or *no* between auxiliary and participle (*hemos siempre / hemos ya / hemos no*) is an English word-order calque.",
       },
@@ -1671,7 +1671,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "preterite-irregs-and-accents",
-        question: "Scan all three time markers in this Paper 2 Q3c sentence: *De niño _______ (vivir) en Málaga, pero en 2022 _______ (mudarse) a Madrid y el año próximo _______ (estudiar) en Bilbao.*",
+        question: "Scan all three time markers in this Paper 2 Q8 sentence: *De niño _______ (vivir) en Málaga, pero en 2022 _______ (mudarse) a Madrid y el año próximo _______ (estudiar) en Bilbao.*",
         options: [
           "vivía … me mudé … estudiaré",
           "viví … me mudaba … estudiaría",
@@ -1683,7 +1683,7 @@ export const mcqPapers: Paper[] = [
           "Match each signpost to its tense: *De niño* → background Imperfect; *en 2022* → single completed Preterite; *el año próximo* → Simple Future!",
           "Check accents on all three verb forms (*vivía, me mudé, estudiaré*).",
         ],
-        explanation: "**vivía … me mudé … estudiaré** matches *De niño* (Imperfect), *en 2022* (Preterite), and *el año próximo* (Simple Future); ignoring opening time markers is one of the commonest Paper 2 Q3c mistakes.",
+        explanation: "**vivía … me mudé … estudiaré** matches *De niño* (Imperfect), *en 2022* (Preterite), and *el año próximo* (Simple Future); ignoring opening time markers is one of the commonest Paper 2 Q8 mistakes.",
       },
       {
         id: "past-future-tenses-m6-q12",

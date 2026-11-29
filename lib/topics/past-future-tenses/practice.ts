@@ -187,7 +187,7 @@ export const practice: TopicPractice = {
         "Complete with the **pluperfect** ('had already said') of **decir** (*ella*): Cuando llegué, ella ya _______ _______ todo. *(Write BOTH words: auxiliary + past participle.)*",
       answer: {
         type: "text",
-        accept: withPronouns("él", ["había dicho"]),
+        accept: ["había dicho", "ella había dicho"],
         display: "había dicho",
       },
       traps: [
@@ -222,7 +222,7 @@ export const practice: TopicPractice = {
           difficulty: "warmup",
           guideRef: "preterite-irregs-and-accents",
           question:
-            "Edexcel Q3c gap-fill — Complete with the **preterite** form of **empezar** (*yo*): El mes pasado _______ a aprender guitarra española. *(Write ONLY the missing verb.)*",
+            "Edexcel Paper 2 Q8 gap-fill — Complete with the **preterite** form of **empezar** (*yo*): El mes pasado _______ a aprender guitarra española. *(Write ONLY the missing verb.)*",
           answer: { type: "text", accept: acceptedForms("empezar", "preterite", "yo"), display: "empecé" },
           traps: [
             {
@@ -240,7 +240,7 @@ export const practice: TopicPractice = {
           guideRef: "preterite-irregs-and-accents",
           question:
             "Complete with the **preterite** form of **comprar** (*él*): Ayer mi tío _______ entradas para el teatro. *(Write ONLY the missing verb.)*",
-          answer: { type: "text", accept: acceptedForms("comprar", "preterite", "él"), display: "compró" },
+          answer: { type: "text", accept: ["compró", "él compró"], display: "compró" },
           traps: [
             {
               spec: { type: "text", accept: ["compro"] },
@@ -277,7 +277,7 @@ export const practice: TopicPractice = {
           guideRef: "preterite-irregs-and-accents",
           question:
             "Complete with the **preterite** form of **dormir** (*ellos*): Los niños _______ ocho horas anoche. *(Write ONLY the missing verb.)*",
-          answer: { type: "text", accept: acceptedForms("dormir", "preterite", "ellos"), display: "durmieron" },
+          answer: { type: "text", accept: ["durmieron", "ellos durmieron"], display: "durmieron" },
           traps: [
             {
               spec: { type: "text", accept: ["dormieron", "ellos dormieron"] },
@@ -297,7 +297,7 @@ export const practice: TopicPractice = {
           guideRef: "preterite-irregs-and-accents",
           question:
             "Complete with the **preterite** form of **conducir** (*ellos*): Mis padres _______ desde Madrid hasta Sevilla. *(Write ONLY the missing verb.)*",
-          answer: { type: "text", accept: acceptedForms("conducir", "preterite", "ellos"), display: "condujeron" },
+          answer: { type: "text", accept: ["condujeron", "ellos condujeron"], display: "condujeron" },
           traps: [
             {
               spec: { type: "text", accept: ["condujieron", "conducieron"] },
@@ -560,7 +560,7 @@ export const practice: TopicPractice = {
           guideRef: "preterite-irregs-and-accents",
           question:
             "Complete with the **preterite** form of **poner** (*él*): Mi padre _______ las maletas en el coche. *(Write ONLY the missing verb.)*",
-          answer: { type: "text", accept: acceptedForms("poner", "preterite", "él"), display: "puso" },
+          answer: { type: "text", accept: ["puso", "él puso"], display: "puso" },
           traps: [
             {
               spec: { type: "text", accept: ["ponió", "pusó"] },
@@ -577,7 +577,7 @@ export const practice: TopicPractice = {
           guideRef: "preterite-irregs-and-accents",
           question:
             "Complete with the **preterite** form of **preferir** (*ella*): Ayer Marta _______ quedarse en casa para descansar. *(Write ONLY the missing verb.)*",
-          answer: { type: "text", accept: acceptedForms("preferir", "preterite", "él"), display: "prefirió" },
+          answer: { type: "text", accept: ["prefirió", "ella prefirió"], display: "prefirió" },
           traps: [
             {
               spec: { type: "text", accept: ["preferió", "ella preferió"] },
@@ -597,7 +597,7 @@ export const practice: TopicPractice = {
           guideRef: "imperfect-and-contrast",
           question:
             "Complete with the **imperfect** form of **vivir** (*ellos*): En aquella época mis abuelos _______ en un pueblo pequeño. *(Write ONLY the missing verb.)*",
-          answer: { type: "text", accept: acceptedForms("vivir", "imperfect", "ellos"), display: "vivían" },
+          answer: { type: "text", accept: ["vivían", "ellos vivían"], display: "vivían" },
           hints: [
             "*En aquella época* ('in those days') triggers the Imperfect.",
             "All *-er/-ir* Imperfect endings carry a written accent on **í** (*-ían*).",
@@ -612,7 +612,7 @@ export const practice: TopicPractice = {
           guideRef: "perfect-and-pluperfect",
           question:
             "Complete with the **perfect** tense of **volver** (*ellos*): Mis primos ya _______ _______ de sus vacaciones en Chile. *(Write BOTH words: auxiliary + past participle.)*",
-          answer: { type: "text", accept: acceptedForms("volver", "perfect", "ellos"), display: "han vuelto" },
+          answer: { type: "text", accept: ["han vuelto", "ellos han vuelto"], display: "han vuelto" },
           traps: [
             {
               spec: { type: "text", accept: ["han volvido", "han vueltos"] },
@@ -656,7 +656,7 @@ export const practice: TopicPractice = {
           guideRef: "simple-future-and-conditional",
           question:
             "Complete with the **simple future** form of **venir** (*ellos*): Mis tíos _______ a nuestra graduación en junio. *(Write ONLY the missing verb.)*",
-          answer: { type: "text", accept: acceptedForms("venir", "future", "ellos"), display: "vendrán" },
+          answer: { type: "text", accept: ["vendrán", "ellos vendrán"], display: "vendrán" },
           traps: [
             {
               spec: { type: "text", accept: ["venirán", "ellos venirán"] },
@@ -767,7 +767,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "simple-future-and-conditional",
           question:
-            "In Paper 2 Q3c, you see: *El próximo sábado _______ (hacer, él) muy buen tiempo en toda la costa.* Which form is required?",
+            "In Paper 2 Q8, you see: *El próximo sábado _______ (hacer, él) muy buen tiempo en toda la costa.* Which form is required?",
           options: ["hacía", "hizo", "hará", "hacerá"],
           answerIndex: 2,
           hints: [
@@ -785,7 +785,7 @@ export const practice: TopicPractice = {
           question:
             "Edexcel Paper 3 Speaking Follow-Up (Spanish): Write 3–4 sentences in **Spanish** answering an examiner's question about your life after IGCSE exams:\n- State **one definite plan** using the **Simple Future** tense\n- Express **a dream or hypothetical wish** using the **Conditional** tense\n- Give a **clear reason** using a Spanish causal conjunction",
           modelAnswer:
-            "Después de terminar mis exámenes, viajaré a Japón con mis primos y estudiaré ciencias en el bachillerato. Además, me gustaría aprender a cocinar platos japoneses tradicionales ya que me apasiona su gastronomía.",
+            "Después de terminar mis exámenes, viajaré a Japón con mis primos. Luego estudiaré ciencias en el bachillerato. Además, me gustaría aprender a cocinar platos japoneses tradicionales ya que me apasiona su gastronomía.",
           markScheme: [
             {
               point: "Uses at least one accurate Simple Future verb (e.g. viajaré, estudiaré, haré, iré, trabajaré, tendré)",
@@ -815,7 +815,7 @@ export const practice: TopicPractice = {
           question:
             "Edexcel Paper 2 Q7 Mini-Essay (Spanish): Write a cohesive 4-bullet response (70–95 words) in **Spanish** for your school magazine on how your daily routine has changed:\n- Describe what your life **used to be like** in primary school (Imperfect)\n- Mention a specific achievement or event you **have done recently** (Perfect tense)\n- Explain a healthy or academic habit you **keep on doing** or **have just started** using a Spanish verbal periphrasis\n- Predict how your routine **will change** at university (Simple Future or Conditional)",
           modelAnswer:
-            "En la escuela primaria tenía muchísimo tiempo libre y jugaba en el parque todas las tardes sin preocuparme por las notas. Este trimestre he aprobado todos mis exámenes de prueba y acabo de organizar un calendario de repaso muy útil. Aunque a veces estoy cansada, sigo durmiendo ocho horas diarias para cuidar mi salud. En el futuro viviré en otra ciudad universitaria y tendré que ser mucho más independiente.",
+            "En la escuela primaria tenía muchísimo tiempo libre y jugaba en el parque todas las tardes sin preocuparme por las notas. Este trimestre he aprobado todos mis exámenes de prueba y acabo de organizar un calendario de repaso muy útil. Aunque a veces estoy cansada, sigo durmiendo ocho horas diarias para cuidar mi salud. En el futuro viviré en otra ciudad universitaria y tendré que ser mucho más independiente y organizaré mejor mi tiempo.",
           markScheme: [
             {
               point: "Describes past routine using Imperfect forms (e.g. tenía, jugaba, iba, era, veía, hacía)",
@@ -926,7 +926,7 @@ export const practice: TopicPractice = {
         "Complete with the **pluperfect** ('they had already solved') of **resolver** (*ellos*): Cuando llegó la profesora, los alumnos ya _______ _______ el problema. *(Write BOTH words: auxiliary + past participle.)*",
       answer: {
         type: "text",
-        accept: withPronouns("ellos", ["habían resuelto"]),
+        accept: ["habían resuelto", "ellos habían resuelto"],
         display: "habían resuelto",
       },
       traps: [
@@ -955,7 +955,7 @@ export const practice: TopicPractice = {
       guideRef: "simple-future-and-conditional",
       question:
         "Sequence of Tenses in Past Reported Speech: Complete with the **conditional** of **poner** (*ella*): Ayer Elena prometió que _______ más atención en clase. *(Write ONLY the missing verb.)*",
-      answer: { type: "text", accept: acceptedForms("poner", "conditional", "él"), display: "pondría" },
+      answer: { type: "text", accept: ["pondría", "ella pondría"], display: "pondría" },
       traps: [
         {
           spec: { type: "text", accept: ["pondrá", "ella pondrá"] },
@@ -1023,7 +1023,7 @@ export const practice: TopicPractice = {
       question:
         "Edexcel Paper 2 Q7 Grade-9 Challenge (Spanish): Write a polished 80–110 word Spanish response about a cultural event, concert, or festival:\n- Narrate **what was happening** when **something unexpected occurred** (Imperfect + Preterite)\n- Mention something memorable you **had never seen or done before** (Pluperfect)\n- Explain how you **continue enjoying** that culture today using a Spanish continuity or duration idiom\n- Say whether you **will attend again** and what **you would change** next time (Simple Future repetition idiom + Conditional)",
       modelAnswer:
-        "El año pasado asistí a un concierto al aire libre en Valencia. Mientras la banda tocaba su mejor canción y todo el público cantaba, de repente empezó a llover muchísimo, pero nadie salió del estadio. Fue mágico porque nunca había visto tanta energía en directo. Desde entonces llevo diez meses escuchando música española todos los días y sigo aprendiendo las letras. El verano próximo volveré a ir con mis amigos, aunque llevaría un impermeable bueno.",
+        "El año pasado asistí a un concierto al aire libre en Valencia. Mientras la banda tocaba su mejor canción y todo el público cantaba, de repente empezó a llover muchísimo, pero nadie salió del estadio. Fue mágico porque nunca había visto tanta energía en directo. Desde entonces llevo diez meses escuchando música española todos los días y sigo aprendiendo las letras. El verano próximo volveré a ir con mis amigos, aunque esta vez llevaría un impermeable bueno y botas de agua.",
       markScheme: [
         {
           point: "Combines Imperfect background with a Preterite event (e.g. tocaba/cantaba/hacía + empezó/asistí/salió/fue)",

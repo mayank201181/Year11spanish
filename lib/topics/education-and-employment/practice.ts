@@ -228,7 +228,7 @@ export const practice: TopicPractice = {
       },
       hints: [
         "Think of the phrase *estar en …* ('to be unemployed') or the prefix *des-* + *empleo*.",
-        "Both five-letter *el p…* and *el desempleo* are accepted — include **el**!",
+        "Both four-letter *el p…* and *el desempleo* are accepted — include **el**!",
       ],
       solution: [
         "In Spanish, 'unemployment' is **el paro** (or **el desempleo**).",
@@ -421,7 +421,7 @@ export const practice: TopicPractice = {
             display: "el acoso escolar",
           },
           hints: [
-            "Literally 'school harassment': *el a_____ escolar*.",
+            "Literally 'school harassment': *el a____ escolar*.",
             "Starts with *el acoso…*.",
           ],
           solution: [
@@ -772,7 +772,7 @@ export const practice: TopicPractice = {
             display: "las prácticas laborales",
           },
           hints: [
-            "In Spanish this phrase is feminine plural and takes an accent on *á*: *las p_______ laborales*.",
+            "In Spanish this phrase is feminine plural and takes an accent on *á*: *las p________ laborales*.",
             "Don't forget the accent on *prácticas*!",
           ],
           solution: [
@@ -919,7 +919,7 @@ export const practice: TopicPractice = {
             display: "el sueldo",
           },
           hints: [
-            "Either *el s_____o* (6 letters: *sueldo*) or *el salario* is accepted — include **el**!",
+            "Either *el s____o* (6 letters: *sueldo*) or *el salario* is accepted — include **el**!",
             "Think of *un ______ bien pagado*.",
           ],
           solution: [

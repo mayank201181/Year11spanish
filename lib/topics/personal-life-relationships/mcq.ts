@@ -397,7 +397,7 @@ export const mcqPapers: Paper[] = [
         strategy: "Pair divorciarse de + preterite + estar soltera",
         hints: [
           "'To divorce someone' in Spanish is reflexive **divorciarse de** (unlike *casarse con*!).",
-          "*Hace dos años* marks a completed past event (Preterite), and marital status uses **estar** with feminine agreement for *mi tía*.",
+          "*Hace dos años* marks a completed past event (Preterite), and marital status here uses **estar** with feminine agreement for *mi tía*.",
         ],
         explanation:
           "**Mi tía se divorció de su marido hace dos años y ahora está felizmente soltera** combines reflexive preterite *se divorció* + fixed preposition **de** + *está soltera*. A frequent trap is copying *con* from *casarse con* (*se divorció con*) or dropping the reflexive pronoun (*divorció a*).",
@@ -1083,7 +1083,7 @@ export const mcqPapers: Paper[] = [
           "Read Marcos's opinion:\n*«Aunque mis padres llevan veinticinco años felizmente casados, yo no tengo prisa por pasar por el altar. Primero quiero viajar por Sudamérica y ahorrar para mi propio piso.»*\nWhat is Marcos's attitude towards marriage?",
         options: [
           "He refuses ever to get married because his parents are divorced.",
-          "He respects his parents' happy marriage, but wants to travel and buy a flat before marrying.",
+          "He respects his parents' happy marriage, but wants to travel and save for a flat before marrying.",
           "He plans to get married immediately so he can travel with his wife.",
           "He wants his parents to pay for his wedding in South America.",
         ],
@@ -1096,7 +1096,7 @@ export const mcqPapers: Paper[] = [
           "*No tengo prisa por pasar por el altar* = I'm in no rush to walk down the aisle; *primero quiero viajar… y ahorrar* gives his priority.",
         ],
         explanation:
-          "**He respects his parents' happy marriage, but wants to travel and buy a flat before marrying** captures both the *aunque* concession about his parents and *no tengo prisa por pasar por el altar; primero quiero viajar… y ahorrar*.",
+          "**He respects his parents' happy marriage, but wants to travel and save for a flat before marrying** captures both the *aunque* concession about his parents and *no tengo prisa por pasar por el altar; primero quiero viajar… y ahorrar*.",
       },
       {
         id: "personal-life-relationships-m3-q10",
@@ -1322,7 +1322,7 @@ export const mcqPapers: Paper[] = [
         id: "personal-life-relationships-m3-q20",
         kind: "mcq",
         question:
-          "Read this cultural extract: *«En España, cada persona lleva **dos apellidos**: tradicionalmente el primero del padre seguido del primero de la madre, aunque desde 2017 los padres pueden acordar el orden; además, al casarse nadie pierde sus apellidos.»* Which statement is **TRUE** according to the text?",
+          "Read this cultural extract: *«En España, cada persona lleva **dos apellidos**: tradicionalmente el primero del padre seguido del primero de la madre, aunque desde 1999 los padres pueden acordar el orden; además, al casarse nadie pierde sus apellidos.»* Which statement is **TRUE** according to the text?",
         options: [
           "In Spain, women are legally required to adopt their husband's surname after the wedding.",
           "Since 2017, Spanish children are only allowed to inherit one surname from their father.",
@@ -1884,7 +1884,7 @@ export const mcqPapers: Paper[] = [
         id: "personal-life-relationships-m5-q05",
         kind: "mcq",
         question:
-          "Read Leo's story: *«Al principio me costaba mucho **hacerme amigos** en el club de teatro, pero gracias a Marta ahora formo parte de una **pandilla** estupenda.»* What happened to Leo at the drama club?",
+          "Read Leo's story: *«Al principio me costaba mucho **hacer amigos** en el club de teatro, pero gracias a Marta ahora formo parte de una **pandilla** estupenda.»* What happened to Leo at the drama club?",
         options: [
           "He quit the drama club after having a heated argument with Marta.",
           "He immediately became leader of the club and stopped talking to Marta.",
@@ -1897,10 +1897,10 @@ export const mcqPapers: Paper[] = [
         strategy: "Decode me costaba hacerme amigos + formo parte de una pandilla",
         hints: [
           "*Me costaba mucho* = I found it really hard / struggled.",
-          "*Hacerse amigos* = to make friends, and *una pandilla* = a friendship group.",
+          "*Hacer amigos* = to make friends, and *una pandilla* = a friendship group.",
         ],
         explanation:
-          "**He struggled to make friends at first, but now belongs to a great group of friends** translates *al principio me costaba mucho hacerme amigos… ahora formo parte de una pandilla estupenda*. A frequent trap is misreading *me costaba* as meaning the club cost too much money.",
+          "**He struggled to make friends at first, but now belongs to a great group of friends** translates *al principio me costaba mucho hacer amigos… ahora formo parte de una pandilla estupenda*. A frequent trap is misreading *me costaba* as meaning the club cost too much money.",
       },
       {
         id: "personal-life-relationships-m5-q06",
@@ -2192,7 +2192,7 @@ export const mcqPapers: Paper[] = [
         id: "personal-life-relationships-m5-q19",
         kind: "mcq",
         question:
-          "Complete the sentence with accurate apocopation and mood: *Al llegar a una ciudad nueva, temía no encontrar _______ amigo que _______ mis aficiones.*",
+          "Complete the sentence with accurate apocopation and mood: *Al llegar a una ciudad nueva, temo no encontrar _______ amigo que _______ mis aficiones.*",
         options: [
           "ninguno / comparte",
           "ningún / comparta",

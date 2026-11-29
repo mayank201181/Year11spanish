@@ -202,7 +202,7 @@ export const practice: TopicPractice = {
         "Complete the restaurant sentence with the **preterite** form of **pedir** (*él*): *De primer plato, mi hermano _______ la sopa de marisco.* (Write ONLY the missing verb.)",
       answer: {
         type: "text",
-        accept: acceptedForms("pedir", "preterite", "él"),
+        accept: ["pidió", "él pidió"],
         display: "pidió",
       },
       traps: [
@@ -730,7 +730,7 @@ export const practice: TopicPractice = {
             "Complete the Paper 2 Q3c gap with the **preterite** form of **leer** (*ella*): *Mi prima _______ la novela entera en dos días.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("leer", "preterite", "él"),
+            accept: ["leyó", "ella leyó"],
             display: "leyó",
           },
           traps: [
@@ -757,7 +757,7 @@ export const practice: TopicPractice = {
             "Complete the concert sentence with the **preterite** form of **oír** (*ellos*): *Desde la última fila, los aficionados apenas _______ al cantante.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("oír", "preterite", "ellos"),
+            accept: ["oyeron", "ellos oyeron"],
             display: "oyeron",
           },
           traps: [
@@ -831,7 +831,7 @@ export const practice: TopicPractice = {
             "Complete the Paper 2 Q3c gap with the **preterite** form of **traer** (*él*): *El camarero nos _______ el menú del día enseguida.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("traer", "preterite", "él"),
+            accept: ["trajo", "él trajo"],
             display: "trajo",
           },
           traps: [
@@ -859,7 +859,7 @@ export const practice: TopicPractice = {
             "Complete the restaurant preference sentence with the **preterite** form of **preferir** (*ellos*): *Mis padres _______ pedir pescado a la plancha en lugar de carne.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("preferir", "preterite", "ellos"),
+            accept: ["prefirieron", "ellos prefirieron"],
             display: "prefirieron",
           },
           traps: [
@@ -913,7 +913,7 @@ export const practice: TopicPractice = {
             "Complete the past restaurant complaint with the **imperfect** form of **estar** (*ellos*): *Nos quejamos al encargado porque los platos _______ sucios y fríos.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("estar", "imperfect", "ellos"),
+            accept: ["estaban", "ellos estaban"],
             display: "estaban",
           },
           traps: [
@@ -1299,7 +1299,7 @@ export const practice: TopicPractice = {
       question:
         "Edexcel 4SP0 Paper 2 Q7 Stretch (130–150 Word Mini-Essay — 4 marks):\nWrite a cohesive Grade-9 response **in Spanish** evaluating the role of sport and leisure in young people's lives. Include ALL four elements:\n1. Your current weekly fitness/cultural routine using at least one idiom (*llevar + gerund*, *desde hace*, or *soler*).\n2. A specific past sporting tournament, match, or concert you took part in or attended (combining preterite and imperfect).\n3. One advantage AND one drawback of hosting major international sporting events.\n4. A hypothetical Grade-9 *si*-clause (*Si tuviera...*) OR a future resolution + subjunctive recommendation.",
       modelAnswer:
-        "Para desconectar de los estudios y mantenerme sana, llevo cinco años jugando al tenis y suelo tocar el piano cada tarde. El verano pasado asistí a un torneo regional impresionante donde hacía muchísimo calor, pero el ambiente era inolvidable y nuestro equipo ganó una medalla. Por un lado, los Juegos Olímpicos fomentan el deporte y atraen turismo; sin embargo, por otro lado cuestan millones y provocan atascos enormes. Si tuviera más tiempo libre el año que viene, haría atletismo también, y recomiendo que todos los jóvenes practiquen algún deporte al aire libre.",
+        "Para desconectar de los estudios y mantenerme sana, llevo cinco años jugando al tenis y suelo tocar el piano cada tarde. El verano pasado asistí a un torneo regional impresionante donde hacía muchísimo calor, pero el ambiente era inolvidable y nuestro equipo ganó una medalla. Recuerdo que estaba muy nerviosa antes del primer partido, pero mis compañeras me animaron sin parar y al final celebramos la victoria juntas en la plaza del pueblo. Por un lado, los Juegos Olímpicos fomentan el deporte y atraen turismo; sin embargo, por otro lado cuestan millones y provocan atascos enormes; además, muchas veces los estadios nuevos quedan vacíos después del evento. Si tuviera más tiempo libre el año que viene, haría atletismo también, y recomiendo que todos los jóvenes practiquen algún deporte al aire libre para cuidar su salud mental.",
       markScheme: [
         {
           point: "Describes current fitness/leisure routine using idiomatic present structures (e.g. llevo... jugando/haciendo, desde hace, suelo)",

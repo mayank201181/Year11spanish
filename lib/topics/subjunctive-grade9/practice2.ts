@@ -162,7 +162,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Uses accurate yo preterite pagué (-gar→-gué) + por for money exchange (treinta euros por el billete).",
-            keywords: ["pagué treinta euros por", "pague 30 euros por", "euros por el billete"],
+            keywords: ["pagué treinta euros por", "pagué 30 euros por", "euros por el billete"],
           },
           {
             point: "Uses zero-preposition esperar el autobús (or estoy esperando el autobús) AND buscar mi móvil (no por/para!).",
@@ -541,7 +541,7 @@ export const morePapers: Paper[] = [
           "Add *Además, si tuviéramos más laboratorios modernos, los alumnos aprenderían más, dado que la práctica es esencial para que comprendan las ciencias.*.",
         ],
         modelAnswer:
-          "Si yo fuera el director de mi colegio, reduciría la jornada escolar y eliminaría los deberes los viernes, dado que los estudiantes necesitan descansar. Además, si tuviéramos un presupuesto más alto, construiría pistas deportivas cubiertas para que todos practiquen ejercicio incluso en invierno. Así mejoraríamos tanto los resultados académicos como el bienestar.",
+          "Si yo fuera el director de mi colegio, reduciría la jornada escolar y eliminaría los deberes los viernes, dado que los estudiantes necesitan descansar. Además, si tuviéramos un presupuesto más alto, construiría pistas deportivas cubiertas. Por eso, pido al ayuntamiento más fondos para que todos practiquen ejercicio incluso en invierno. Así mejoraríamos tanto los resultados académicos como el bienestar.",
         markScheme: [
           {
             point: "Echoes Si (yo) fuera/fuese el director/la directora + accurate conditional verb (e.g. reduciría, cambiaría, quitaría, prohibiría, permitiría).",
@@ -650,7 +650,7 @@ export const morePapers: Paper[] = [
           "Develop with *Por consiguiente, es imprescindible que… para que las futuras generaciones vivan…*, and conclude with *Si los gobiernos invirtieran más en energías renovables, reduciríamos…*.",
         ],
         modelAnswer:
-          "En primer lugar, me preocupa muchísimo que haya tanta contaminación por culpa de los combustibles fósiles y que nuestros océanos estén llenos de plástico. Sin embargo, no creo que sea demasiado tarde para cambiar la situación si actuamos juntos. Dado que el transporte produce millones de toneladas de dióxido de carbono, los ayuntamientos deben abaratar los autobuses eléctricos a fin de que los ciudadanos dejen el coche en casa. Por consiguiente, si los gobiernos invirtieran más en energías renovables y prohibieran los envases innecesarios, reduciríamos el calentamiento global antes de que empeore. A pesar de los obstáculos, cada pequeño gesto cuenta.",
+          "En primer lugar, me preocupa muchísimo que haya tanta contaminación por culpa de los combustibles fósiles y que nuestros océanos estén llenos de plástico. Sin embargo, no creo que sea demasiado tarde para cambiar la situación si actuamos juntos. Dado que el transporte produce millones de toneladas de dióxido de carbono, los ayuntamientos deben abaratar los autobuses eléctricos a fin de que los ciudadanos dejen el coche en casa. Por consiguiente, si los gobiernos invirtieran más en energías renovables y prohibieran los envases innecesarios, reduciríamos el calentamiento global antes de que empeorara. A pesar de los obstáculos, cada pequeño gesto cuenta.",
         markScheme: [
           {
             point: "Uses an emotion/urgency WEIRDO trigger + accurate DISHES present subjunctive (haya, sea, estén, vayan, sepan, dé).",
@@ -689,7 +689,7 @@ export const morePapers: Paper[] = [
           "(3) *En conclusión* + Type 2 *Si pudiera / Si hubiera…* + conditional + *pase lo que pase* or *vale la pena* — then proof-read every accent (*esté, dé, tuviéramos, además, sin embargo*)!",
         ],
         modelAnswer:
-          "En primer lugar, hoy en día los jóvenes afrontamos retos complejos; sin embargo, no creo que nuestra generación esté menos preparada que las anteriores. Es imprescindible que los colegios ofrezcan una educación equilibrada y que nosotros durmamos ocho horas para cuidar la salud mental. Por un lado, cuando termine el bachillerato, estudiaré medicina en Madrid para ayudar a los demás; por otro lado, mis profesores siempre me dan excelentes consejos y yo se los agradezco muchísimo por su paciencia. Además, debemos reducir el uso de las pantallas antes de que afecte a nuestra concentración, a menos que las usemos para aprender. Si yo pudiera diseñar la sociedad del futuro, invertiría en transporte público gratuito para que todos vivan en ciudades más limpias. En conclusión, pase lo que pase, vale la pena esforzarse cada día.",
+          "En primer lugar, hoy en día los jóvenes afrontamos retos complejos; sin embargo, no creo que nuestra generación esté menos preparada que las anteriores. Es imprescindible que los colegios ofrezcan una educación equilibrada y que nosotros durmamos ocho horas para cuidar la salud mental. Por un lado, cuando termine el bachillerato, estudiaré medicina en Madrid para ayudar a los demás; por otro lado, mis profesores siempre me dan excelentes consejos y yo se los agradezco muchísimo por su paciencia. Además, debemos reducir el uso de las pantallas antes de que afecte a nuestra concentración, a menos que las usemos para aprender. Si yo pudiera diseñar la sociedad del futuro, invertiría en transporte público gratuito para que todos vivieran en ciudades más limpias. En conclusión, pase lo que pase, vale la pena esforzarse cada día.",
         markScheme: [
           {
             point: "WEIRDO or negated opinion + accurate spelling-shift, boot, or DISHES present subjunctive (e.g. esté, sea, haya, ofrezcan, durmamos, empecemos, lleguemos).",

@@ -287,7 +287,7 @@ export const practice: TopicPractice = {
             "**Paper 2 Q3c Gap-Fill:** Complete with the **present subjunctive** of **saber** (*ellos*):\n\n*Es importante que los turistas _______ respetar las costumbres locales.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("saber", "subjunctive", "ellos"),
+            accept: ["sepan", "ellos sepan"],
             display: "sepan",
           },
           traps: [
@@ -313,7 +313,7 @@ export const practice: TopicPractice = {
             "**Mood Switchboard:** Complete with the accurate form of **tener** (*él/ella*):\n\n*Es verdad que mi barrio _______ muchas zonas verdes.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: ["tiene", "él tiene", "ella tiene"],
+            accept: ["tiene", "él tiene"],
             display: "tiene",
           },
           traps: [
@@ -568,7 +568,7 @@ export const practice: TopicPractice = {
           question:
             "**Edexcel Paper 2 Q6 Style (Short Grade-9 Upgrade — School Life):**\nWrite 2–3 sentences in Spanish (approx. 35–50 words) giving your views on school rules and academic life. You MUST include:\n1. A negated opinion with the present subjunctive (e.g. saying you do not think a rule or uniform is fair/comfortable).\n2. An impersonal WEIRDO recommendation for students or teachers.\n3. A high-tariff connector (such as 'however' or 'therefore').",
           modelAnswer:
-            "En mi instituto tenemos muchas normas estrictas; sin embargo, no creo que el uniforme sea incómodo. Además, es imprescindible que los profesores escuchen nuestras ideas y que durmamos ocho horas diarias.",
+            "En mi instituto tenemos muchas normas estrictas; sin embargo, no creo que el uniforme sea incómodo. Además, es imprescindible que los profesores escuchen nuestras ideas y que nosotros durmamos ocho horas diarias para rendir mejor en clase, porque el estrés académico es enorme.",
           markScheme: [
             {
               point: "Negated opinion trigger + accurate present subjunctive (e.g. no creo que / no pienso que + sea / estén / tengan)",
@@ -599,7 +599,7 @@ export const practice: TopicPractice = {
           question:
             "**Edexcel Paper 2 Q7 Mini-Paragraph (Future Plans & Hypothetical 'Si' Clause):**\nWrite a short paragraph in Spanish (approx. 50–70 words) about your post-16 ambitions and ideal gap year. Include:\n1. A future time clause with 'when' or 'as soon as' + present subjunctive.\n2. A verb in the simple future tense.\n3. A Type 2 hypothetical 'if' clause using an imperfect subjunctive.\n4. A conditional verb stating what you would do.",
           modelAnswer:
-            "Cuando termine mis exámenes en junio, estudiaré ciencias en el bachillerato porque me apasiona la biología. Por otro lado, si tuviera suficiente dinero el próximo verano, viajaría por Perú como voluntaria para que los niños aprendan inglés.",
+            "Cuando termine mis exámenes en junio, estudiaré ciencias en el bachillerato porque me apasiona la biología. Por otro lado, si tuviera suficiente dinero el próximo verano, viajaría por Perú como voluntaria para que los niños aprendieran inglés. Sería una experiencia inolvidable y, además, mejoraría mucho mi español antes de empezar la universidad.",
           markScheme: [
             {
               point: "Future time conjunction + present subjunctive (e.g. cuando termine / cuando tenga / en cuanto pase / cuando vaya)",
@@ -640,7 +640,7 @@ export const practice: TopicPractice = {
             "**Paper 2 Q3c Gap-Fill:** Complete with the **present subjunctive** of **decir** (*ellos*):\n\n*Pido que todos los testigos _______ la verdad.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("decir", "subjunctive", "ellos"),
+            accept: ["digan", "ellos digan"],
             display: "digan",
           },
           traps: [
@@ -666,7 +666,7 @@ export const practice: TopicPractice = {
             "**Paper 2 Q3c Gap-Fill:** Complete with the **present subjunctive** of **construir** (*él/ella*):\n\n*Es aconsejable que el ayuntamiento _______ un nuevo polideportivo.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("construir", "subjunctive", "él"),
+            accept: ["construya", "él construya"],
             display: "construya",
           },
           traps: [
@@ -1012,7 +1012,7 @@ export const practice: TopicPractice = {
           question:
             "**Edexcel Paper 2 Q7 Top-Band Synthesis (Area E — Healthy Living & Technology):**\nWrite a rich 4-point paragraph in Spanish (approx. 60–80 words) advising a friend on balancing exam revision, sleep, and social media. You MUST demonstrate:\n1. Direct advice using a WEIRDO recommendation verb + present subjunctive.\n2. A combined indirect + direct double object pronoun (e.g. 'I send them to my classmates').\n3. A Type 2 hypothetical 'if' clause with imperfect subjunctive + conditional.\n4. A balanced two-part discourse frame ('on the one hand… however / on the other hand').",
           modelAnswer:
-            "Por un lado las aplicaciones educativas son útiles, y cuando encuentro buenos resúmenes siempre se los envío a mis compañeros; sin embargo, recomiendo que apagues tu móvil por la noche. Si durmieras ocho horas diarias, tendrías mucha más energía durante el trimestre.",
+            "Por un lado las aplicaciones educativas son útiles, y cuando encuentro buenos resúmenes siempre se los envío a mis compañeros; sin embargo, recomiendo que apagues tu móvil por la noche. Si durmieras ocho horas diarias, tendrías mucha más energía durante el trimestre. Por otro lado, es mejor que no estudies hasta muy tarde, porque el cansancio afecta a la memoria y a la concentración.",
           markScheme: [
             {
               point: "Recommendation verb + present subjunctive (recomiendo que, aconsejo que, sugiero que)",
@@ -1080,7 +1080,7 @@ export const practice: TopicPractice = {
         "**Subjunctive Relative Clause (Non-Existent / Ideal Antecedent):**\nCompare *Tengo un amigo que **habla** chino* (a real person I already have) with looking for a hypothetical person who may or may not exist:\n\nComplete with the **present subjunctive** of **saber** (*él/ella*): *Busco un guía turístico que _______ hablar japonés y árabe.* (Write ONLY the missing verb.)",
       answer: {
         type: "text",
-        accept: ["sepa", "él sepa", "ella sepa"],
+        accept: ["sepa", "él sepa"],
         display: "sepa",
       },
       traps: [
@@ -1163,7 +1163,7 @@ export const practice: TopicPractice = {
         "**Past Sequence of Tenses (WEIRDO in the Past):**\nWhen a WEIRDO trigger itself is in the past (*Me sorprendió que…*, *Mis padres querían que…*), Spanish shifts from the present subjunctive to the **imperfect subjunctive**!\n\nComplete with the **imperfect subjunctive** of **decir** (*él/ella*): *Me sorprendió que nadie _______ nada en la reunión.* (Write ONLY the missing verb.)",
       answer: {
         type: "text",
-        accept: ["dijera", "dijese", "él dijera", "él dijese"],
+        accept: ["dijera", "dijese"],
         display: "dijera",
       },
       traps: [
@@ -1241,7 +1241,7 @@ export const practice: TopicPractice = {
       question:
         "**AoPS Grade-9 Master Synthesis (Edexcel Paper 2 Q7 Concluding Paragraph — 70–90 words):**\nWrite a powerhouse concluding paragraph in Spanish evaluating life in your city/region and how you would transform it. You MUST integrate ALL FOUR structures seamlessly:\n1. A negated opinion or impersonal WEIRDO clause with one of the 6 DISHES irregular present subjunctives.\n2. A future time or ESCAPA purpose clause with a present subjunctive.\n3. A Type 2 hypothetical 'if' clause (imperfect subjunctive + conditional).\n4. Accurate contrast between cause/area and purpose prepositions, OR a mutated 3rd-person double object pronoun.",
       modelAnswer:
-        "En conclusión, aunque me encanta mi ciudad, no creo que haya suficientes espacios verdes por el centro. Si yo fuera la alcaldesa, invertiría en autobuses eléctricos para reducir el ruido y abriría parques gratuitos para que las familias disfruten al aire libre cuando llegue el fin de semana.",
+        "En conclusión, aunque me encanta mi ciudad, no creo que haya suficientes espacios verdes por el centro. Si yo fuera la alcaldesa, invertiría en autobuses eléctricos para reducir el ruido y abriría parques gratuitos. Por eso, cuando sea mayor, trabajaré en el ayuntamiento para que las familias disfruten mucho más al aire libre y para que mi región sea más sostenible. Sin duda, merece la pena luchar por un futuro mejor.",
       markScheme: [
         {
           point: "WEIRDO or negated opinion + DISHES present subjunctive (sea, sean, vaya, vayan, haya, que esté, estén, sepa, sepan)",

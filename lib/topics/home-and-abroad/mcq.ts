@@ -78,7 +78,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "en la mañana … por el",
           "por la mañana … por el",
-          "de la mañana … en el",
+          "de la mañana … por",
           "de la mañana … en",
         ],
         answerIndex: 3,
@@ -224,7 +224,7 @@ export const mcqPapers: Paper[] = [
           "Complete the weather forecast for tomorrow: *Mañana en el norte _______ lluvias fuertes y _______ mucho viento.*",
         options: [
           "habrán … hace",
-          "hay … hará",
+          "hubo … hará",
           "habrá … hará",
           "habría … hizo",
         ],
@@ -359,7 +359,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Like *buscar*, the verbs **esperar** ('to wait for') and **pagar** ('to pay for') already include 'for' inside the verb.",
-          "Remember also that Spanish never uses personal *a* before objects like a coach.",
+          "Check every preposition: *pagar* takes the thing paid for as a direct object, with no *de*, *por* or *para*.",
         ],
         explanation:
           "**Esperamos el autocar y pagamos la habitación doble en recepción** takes direct objects with no extra preposition. A very common IGCSE trap is inserting English-style *por* or *para* after *esperar* and *pagar* (*esperamos por / pagamos para*).",
@@ -413,7 +413,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "festivals-and-customs",
         question:
-          "Complete this description of *Semana Santa* with accurate **passive `se`** agreement: *En abril se _______ la Semana Santa en toda Andalucía y se _______ procesiones solemnes con tambores.*",
+          "Complete this description of *Semana Santa* with accurate **passive `se`** agreement: *En primavera se _______ la Semana Santa en toda Andalucía y se _______ procesiones solemnes con tambores.*",
         options: [
           "celebran … organiza",
           "celebran … organizan",
@@ -424,7 +424,7 @@ export const mcqPapers: Paper[] = [
         hints: [
           "In passive *se*, each verb must match the number of its own grammatical subject.",
           "Check *la Semana Santa* (singular) versus *procesiones solemnes* (plural).",
-          "Use the Present tense because *En abril* describes a recurring annual custom.",
+          "Use the Present tense because *En primavera* describes a recurring annual custom.",
         ],
         explanation:
           "**Celebra … organizan** matches singular **la Semana Santa** with 3rd-person singular *se celebra* and plural **procesiones solemnes** with 3rd-person plural *se organizan*. Candidates frequently freeze passive *se* in the singular (*se organiza procesiones*), dropping grammar accuracy marks.",
@@ -693,7 +693,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "transport-and-directions",
         question:
-          "Station announcement: *«Atención, pasajeros del tren AVE a Sevilla de las diez y cuarto: debido a una avería en la vía tres, la salida se efectuará desde el andén ocho en vez del andén cinco, tras hacer transbordo en Córdoba.»* Which statement is TRUE?",
+          "Station announcement: *«Atención, pasajeros del tren AVE a Sevilla de las diez y cuarto: debido a una avería en la vía tres, la salida se efectuará desde el andén ocho en vez del andén cinco; además, será necesario hacer transbordo en Córdoba.»* Which statement is TRUE?",
         options: [
           "The train leaves from Platform 5 and runs non-stop to Seville.",
           "The train is delayed until 10:45 and leaves from Track 3.",
@@ -704,7 +704,7 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Look carefully at the connector **en vez de** ('instead of')!",
           "*Desde el andén ocho en vez del andén cinco* flips the platform number.",
-          "*Tras hacer transbordo en Córdoba* = with a train change in Córdoba.",
+          "*Será necesario hacer transbordo en Córdoba* = passengers will need to change trains in Córdoba.",
         ],
         explanation:
           "**En vez del andén cinco** means 'instead of Platform 5', so departure is from **Platform 8** (*el andén ocho*), and *hacer transbordo en Córdoba* means changing trains in Córdoba.",
@@ -751,7 +751,7 @@ export const mcqPapers: Paper[] = [
           "Check the 3rd-person plural Present Subjunctive of *poder* (*puedan*).",
         ],
         explanation:
-          "**Para que** ('so that', with a change of subject to *mis padres*) ALWAYS triggers the Present Subjunctive: **puedan** (never indicative *pueden* or future *podrán*).",
+          "**Para que** ('so that', with a change of subject to *mis padres*) ALWAYS triggers the Present Subjunctive: **puedan** (never indicative *puedo*/*pueden* or future *podré*).",
       },
       {
         id: "home-and-abroad-m2-q16",
@@ -981,7 +981,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Mi pueblo está normalmente animado, pero hoy la plaza mayor es inusualmente tranquila.",
           "Mi pueblo es normalmente animado, pero hoy la plaza mayor es inusualmente tranquila.",
-          "Mi pueblo está normalmente animado, pero hoy la plaza mayor está inusualmente tranquila.",
+          "Mi pueblo es normalmente animada, pero hoy la plaza mayor está inusualmente tranquilo.",
           "Mi pueblo es normalmente animado, pero hoy la plaza mayor está inusualmente tranquila.",
         ],
         answerIndex: 3,
@@ -1910,7 +1910,7 @@ export const mcqPapers: Paper[] = [
           "hizo … hará",
           "hacía … hacerá",
           "hico … hará",
-          "hizo … habrá",
+          "hizo … estará",
         ],
         answerIndex: 0,
         hints: [
@@ -1918,7 +1918,7 @@ export const mcqPapers: Paper[] = [
           "Check spelling: 3rd-person singular Preterite of *hacer* changes *c → z* (**hizo**), and its irregular Simple Future stem is **har-** (**hará**).",
         ],
         explanation:
-          "**Hizo … hará** uses the accurate *c → z* Preterite of *hacer* (*hizo mal tiempo*) and its irregular Simple Future (*hará sol*). Common traps are writing *hico*, regularising the future as *hacerá*, or putting *sol* with *haber* (*habrá sol*).",
+          "**Hizo … hará** uses the accurate *c → z* Preterite of *hacer* (*hizo mal tiempo*) and its irregular Simple Future (*hará sol*). Common traps are writing *hico*, regularising the future as *hacerá*, or putting *sol* with *estar* (*estará sol*).",
       },
       {
         id: "home-and-abroad-m5-q10",

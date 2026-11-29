@@ -111,7 +111,7 @@ export const practice: TopicPractice = {
         "Complete the ideal-friend sentence with the **present subjunctive** form of **ser** (*él/ella*): Busco un amigo verdadero que _______ sincero y leal. (Write ONLY the missing verb.)",
       answer: {
         type: "text",
-        accept: acceptedForms("ser", "subjunctive", "él"),
+        accept: ["sea", "él sea"],
         display: "sea",
       },
       traps: [
@@ -187,7 +187,7 @@ export const practice: TopicPractice = {
         "Complete the sentence with the **imperfect** form of **soler** (*nosotros*): De niños, mis primos y yo _______ jugar al escondite en la plaza. (Write ONLY the missing conjugated verb.)",
       answer: {
         type: "text",
-        accept: acceptedForms("soler", "imperfect", "nosotros"),
+        accept: ["solíamos", "nosotros solíamos"],
         display: "solíamos",
       },
       traps: [
@@ -348,7 +348,7 @@ export const practice: TopicPractice = {
             "Edexcel Q3c Grammar — Complete with the **present indicative** form of **sentirse** (*él*): Cuando sus compañeros lo ignoran, Pablo _______ muy solo. (Write ONLY the missing reflexive pronoun + verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("sentirse", "present", "él"),
+            accept: ["se siente", "él se siente"],
             display: "se siente",
           },
           traps: [
@@ -453,7 +453,7 @@ export const practice: TopicPractice = {
             "Edexcel Q3c Grammar — Complete with the **imperfect** form of **jugar** (*ellos*): En aquella época, mis abuelos _______ en la calle porque apenas pasaban coches. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("jugar", "imperfect", "ellos"),
+            accept: ["jugaban", "ellos jugaban"],
             display: "jugaban",
           },
           traps: [
@@ -481,7 +481,7 @@ export const practice: TopicPractice = {
             "Edexcel Q3c Grammar — Complete with the **present subjunctive** form of **tener** (*él/ella*): Quiero casarme con alguien que _______ buen sentido del humor y respete a mi familia. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("tener", "subjunctive", "él"),
+            accept: ["tenga", "él tenga", "ella tenga"],
             display: "tenga",
           },
           traps: [
@@ -531,7 +531,7 @@ export const practice: TopicPractice = {
             "Edexcel Q3c Grammar — Complete with the **preterite** form of **superar** (*ella*): Mi tía es un gran ejemplo porque _______ un momento muy duro con mucha valentía. (Write ONLY the missing verb — check the accent!)",
           answer: {
             type: "text",
-            accept: acceptedForms("superar", "preterite", "él"),
+            accept: ["superó", "ella superó"],
             display: "superó",
           },
           traps: [
@@ -691,7 +691,7 @@ export const practice: TopicPractice = {
             "Edexcel Q3c Grammar — Complete with the **present indicative** form of **parecerse** (*ellos*): Mis hermanos gemelos _______ muchísimo tanto físicamente como de carácter. (Write ONLY the missing reflexive pronoun + verb.)",
           answer: {
             type: "text",
-            accept: ["se parecen", "ellos se parecen", "ellas se parecen", "ustedes se parecen"],
+            accept: ["se parecen", "ellos se parecen"],
             display: "se parecen",
           },
           traps: [
@@ -746,7 +746,7 @@ export const practice: TopicPractice = {
             "Edexcel Q3c Grammar — Complete with the **preterite** form of **divorciarse** (*ellos*): Desafortunadamente, los padres de mi vecino _______ hace tres años, pero siguen llevándose con respeto. (Write ONLY the missing reflexive pronoun + verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("divorciarse", "preterite", "ellos"),
+            accept: ["se divorciaron", "ellos se divorciaron"],
             display: "se divorciaron",
           },
           traps: [
@@ -821,7 +821,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p2-q06",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present subjunctive** form of **decir** (*él/ella*): Valoro muchísimo a una amiga que siempre me _______ la verdad a la cara. (Write ONLY the missing verb.)",
+            "Edexcel Q3c Grammar — Complete with the **present subjunctive** form of **decir** (*él/ella*): Para mí, lo más importante es tener una amiga que siempre me _______ la verdad a la cara. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("decir", "subjunctive", "él"),
@@ -849,10 +849,10 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p2-q07",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present subjunctive** form of **apoyar** (*tú*): Mi abuelo siempre me pide que _______ a mis hermanos menores. (Write ONLY the missing verb.)",
+            "Edexcel Q3c Grammar — Complete with the **present subjunctive** form of **apoyar** (*yo*): Mi abuelo siempre me pide que _______ a mis hermanos menores. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: ["apoyes", "tú apoyes", "apoye", "yo apoye"],
+            accept: ["apoye", "yo apoye"],
             display: "apoye",
           },
           traps: [
@@ -869,7 +869,7 @@ export const practice: TopicPractice = {
             "Drop *-o* from *apoyo* and add the opposite *-e* / *-es* subjunctive ending.",
           ],
           solution: [
-            "After *me pide que…*, the *yo* present subjunctive of *apoyar* is **apoye** (*tú apoyes* also accepted per bracket prompt).",
+            "After *me pide que…*, the *yo* present subjunctive of *apoyar* is **apoye**.",
           ],
           commonError: "Using present indicative *apoyo / apoyas* after *pedir que*.",
         },
@@ -930,7 +930,7 @@ export const practice: TopicPractice = {
             "Edexcel Q3c Grammar — Complete with the **preterite** form of **hacer** (*él*): Mi abuelo es mi héroe porque _______ enormes sacrificios para dar estudios a sus hijos. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
-            accept: acceptedForms("hacer", "preterite", "él"),
+            accept: ["hizo", "él hizo"],
             display: "hizo",
           },
           traps: [
@@ -1111,7 +1111,7 @@ export const practice: TopicPractice = {
         "Grade-9 *Si* Clause — Complete with the **imperfect subjunctive** form of **tener** (*yo*): Si yo _______ más tiempo libre después del colegio, visitaría a mis abuelos entre semana. (Write ONLY the missing verb — both *-ra* and *-se* forms are accepted.)",
       answer: {
         type: "text",
-        accept: ["tuviera", "yo tuviera", "tuviese", "yo tuviese"],
+        accept: ["tuviera", "tuviese"],
         display: "tuviera",
       },
       traps: [
@@ -1192,7 +1192,7 @@ export const practice: TopicPractice = {
         "Imperfect vs Preterite Precision — Complete the sentence with the **preterite** form of **conocer** (*él*): Mi padre vivía en Buenos Aires cuando _______ a mi madre en la universidad. (Write ONLY the missing verb.)",
       answer: {
         type: "text",
-        accept: acceptedForms("conocer", "preterite", "él"),
+        accept: ["conoció", "él conoció"],
         display: "conoció",
       },
       traps: [
@@ -1250,7 +1250,7 @@ export const practice: TopicPractice = {
         "Sandal Subjunctive — Complete with the **present subjunctive** form of **seguir** (*nosotros*): Mi abuela nos inspira para que nosotros _______ luchando por nuestros sueños. (Write ONLY the missing verb — watch both the stem vowel and *gu → g*!)",
       answer: {
         type: "text",
-        accept: acceptedForms("seguir", "subjunctive", "nosotros"),
+        accept: ["sigamos", "nosotros sigamos"],
         display: "sigamos",
       },
       traps: [

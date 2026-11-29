@@ -188,7 +188,7 @@ export const morePapers: Paper[] = [
           "Close with a clean subjunctive clause: *Es imprescindible que el comedor ofrezca… / elimine…*.",
         ],
         modelAnswer:
-          "Estimado director: actualmente en la cantina escolar se venden demasiadas grasas saturadas, comida rápida y refrescos con demasiado azúcar. En vez de ofrecer comida basura, deberíamos añadir platos caseros de la dieta mediterránea, como legumbres, verduras cocinadas con aceite de oliva y fruta fresca. Seguir una dieta equilibrada mejora la concentración en clase y protege el bienestar mental a largo plazo. Por eso, es imprescindible que el instituto reduzca la sal y ofrezca opciones más saludables.",
+          "Estimado director: actualmente en el comedor escolar se venden demasiadas grasas saturadas, comida rápida y refrescos con demasiado azúcar. En vez de ofrecer comida basura, deberíamos añadir platos caseros de la dieta mediterránea, como legumbres, verduras cocinadas con aceite de oliva y fruta fresca. Seguir una dieta equilibrada mejora la concentración en clase y protege el bienestar mental a largo plazo. Por eso, es imprescindible que el instituto reduzca la sal y ofrezca opciones más saludables.",
         markScheme: [
           {
             point: "Identifies two unhealthy canteen items with accurate nutrition vocabulary and agreement.",
@@ -517,7 +517,7 @@ export const morePapers: Paper[] = [
         hints: [
           "Past ongoing duration: *Llevaba tres años jugando al tenis / Hacía ciclismo desde hacía tres años cuando…*",
           "Sudden preterite pain: **me lesioné la rodilla / el tobillo** and **me dolió muchísimo** (note: *doler* is *-er*, so NO stem change in preterite *dolió*!).",
-          "Recovery + future: *Estuve / Llevé dos meses sin entrenar… pero el próximo verano participaré en el campeonato.*",
+          "Recovery + future: *Estuve dos meses sin entrenar… pero el próximo verano participaré en el campeonato.*",
         ],
         modelAnswer:
           "El otoño pasado llevaba tres años jugando al fútbol en el equipo escolar cuando sufrí mi peor lesión. Durante un partido decisivo en una cancha mojada, me torcí la rodilla y de repente me dolió muchísimo la pierna. Por culpa de la lesión, estuve dos meses sin entrenar y al principio estaba harto de quedarme en casa viendo partidos por televisión. Por suerte, ya he vuelto a los entrenamientos y el año que viene espero ganar una medalla en el torneo regional.",
@@ -556,7 +556,7 @@ export const morePapers: Paper[] = [
           "Contrast *La dieta mediterránea **es** muy sana* (**ser**) with *¡La paella **estaba** riquísima!* (**estar** for how that dish tasted).",
         ],
         modelAnswer:
-          "En España los horarios de las comidas son mucho más tardíos que en mi país: el almuerzo es la comida principal del día entre las dos y las cuatro de la tarde, y la cena suele empezar después de las nueve. De lunes a viernes, muchos restaurantes ofrecen el menú del día, que incluye primer plato, segundo plato, pan, bebida y postre o café por un precio fijo. Además, la dieta mediterránea es muy sana porque usa aceite de oliva, pescado fresco y legumbres. El verano pasado pedimos tortilla española en Granada y estaba absolutamente riquísima.",
+          "En España los horarios de las comidas son mucho más tardíos que en mi país: el almuerzo es la comida principal del día entre las dos y las cuatro de la tarde, y la cena suele empezar después de las nueve. De lunes a viernes, muchos restaurantes ofrecen el menú del día, que incluye primer plato, segundo plato, pan, bebida y postre o café por un precio fijo. Además, la dieta mediterránea es muy sana porque usa aceite de oliva, pescado fresco y legumbres. El verano pasado pedimos tortilla española en Granada y estaba riquísima.",
         markScheme: [
           {
             point: "Accurately describes Spanish meal times (afternoon almuerzo/comida 14:00–16:00 and late cena after 21:00).",
@@ -592,7 +592,7 @@ export const morePapers: Paper[] = [
           "Finish with *Si los institutos ofrecieran más deporte gratuito, los jóvenes llevarían una vida más activa* OR *Es aconsejable que…*.",
         ],
         modelAnswer:
-          "Es evidente que muchos adolescentes actuales corren el riesgo de llevar un estilo de vida sedentario. Por un lado, pasamos demasiadas horas pegados a las pantallas y algunos jóvenes se saltan el desayuno o consumen demasiadas bebidas azucaradas. Hace cuarenta años, nuestros abuelos caminaban mucho más y solían comer comida casera sin tantos productos procesados. Sin embargo, hoy también existe mayor conciencia sobre el bienestar mental y miles de estudiantes entrenan en polideportivos en vez de quedarse en casa. Si los ayuntamientos financiaran instalaciones deportivas gratuitas para mantenerse en forma, nuestra generación sería aún más saludable.",
+          "Es evidente que muchos adolescentes actuales corren el riesgo de llevar un estilo de vida sedentario. Por un lado, pasamos demasiadas horas pegados a las pantallas y algunos jóvenes se saltan el desayuno o consumen demasiadas bebidas azucaradas. Hace cuarenta años, nuestros abuelos caminaban mucho más y solían comer comida casera sin tantos productos procesados. Sin embargo, hoy también existe mayor conciencia sobre el bienestar mental y miles de estudiantes entrenan en polideportivos en vez de quedarse en casa. Si los ayuntamientos financiaran instalaciones deportivas gratuitas para que los jóvenes se mantuvieran en forma, nuestra generación sería aún más saludable.",
         markScheme: [
           {
             point: "Presents two concrete unhealthy trends among modern teenagers (sedentario, pantallas, saltarse el desayuno, comida rápida, bebidas azucaradas).",

@@ -441,7 +441,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "festivals-and-customs",
           question:
-            "Write the Spanish noun (including the definite article **la**) for **'custom / tradition'** (beware the false friend *el disfraz* = costume!).",
+            "Write the Spanish noun (including the definite article **la**) for **'custom / tradition'** (beware: 'costume' is a different word, *el disfraz*!).",
           answer: { type: "text", accept: ["la costumbre", "la tradición"] },
           traps: [
             {
@@ -843,7 +843,7 @@ export const practice: TopicPractice = {
             "Bullet 4 (Future/Conditional): Use **Si tuviera dinero, viajaría a…** or **El año que viene visitaré…**",
           ],
           modelAnswer:
-            "El verano pasado fui de vacaciones a Valencia en avión con mi familia. Durante toda la estancia hizo mucho sol y el cielo estuvo despejado. Visitamos el casco antiguo, nadamos en el mar Mediterráneo y probamos una paella riquísima, aunque el primer día perdí mi cámara en el autobús. En mi opinión, viajar al extranjero hoy en día es imprescindible porque nos permite ampliar horizontes, practicar idiomas y comprender otras costumbres. Si tuviera suficiente dinero el próximo año, viajaría a Perú y subiría a Machu Picchu porque me fascina la historia inca.",
+            "El verano pasado fui de vacaciones a Valencia en avión con mi familia. Durante toda la estancia hizo mucho sol y el cielo estuvo despejado. Visitamos el casco antiguo, nadamos en el mar Mediterráneo y probamos una paella riquísima, aunque el primer día perdí mi cámara en el autobús. Por suerte, el conductor la encontró y me la devolvió al día siguiente. Lo que más me gustó fue asistir a un concierto en la playa por la noche. En mi opinión, viajar al extranjero hoy en día es imprescindible porque nos permite ampliar horizontes, practicar idiomas y comprender otras costumbres. Además, cuando viajamos solos aprendemos a ser más independientes y responsables. Si tuviera suficiente dinero el próximo año, viajaría a Perú y subiría a Machu Picchu porque me fascina la historia inca.",
           markScheme: [
             {
               point: "Narrates past destination, transport, and past weather accurately in Spanish.",
@@ -878,7 +878,7 @@ export const practice: TopicPractice = {
             "Balance pros and cons with **Por un lado… sin embargo…**",
           ],
           modelAnswer:
-            "Las Fallas se celebran cada mes de marzo en Valencia, en la costa este de España. Durante la fiesta se construyen enormes estatuas satíricas, hay desfiles con música y la última noche se queman todos los monumentos en grandes hogueras. Hace dos años asistí a una fiesta popular con mis primos y vimos unos fuegos artificiales espectaculares. Por un lado, estas tradiciones unen a los vecinos y atraen turismo; sin embargo, dejan mucha basura en las calles.",
+            "Las Fallas se celebran cada mes de marzo en Valencia, en la costa este de España. Durante la fiesta se construyen enormes estatuas satíricas, hay desfiles con música y la última noche se queman todos los monumentos en grandes hogueras. Hace dos años asistí a una fiesta popular con mis primos y vimos unos fuegos artificiales espectaculares. Lo que más me impresionó fue el ambiente alegre de las calles, llenas de música y de gente. Por un lado, estas tradiciones unen a los vecinos y atraen turismo; sin embargo, dejan mucha basura en las calles y causan mucho ruido nocturno.",
           markScheme: [
             {
               point: "Names a Hispanic festival, place/month, and uses passive/impersonal se (se celebra / se celebran).",

@@ -560,7 +560,7 @@ export const mcqPapers: Paper[] = [
         options: ["pidió", "preguntó", "buscó", "supo"],
         answerIndex: 0,
         hints: [
-          "Did her father ask a question (*preguntar*) or request/order an item (*pedir*)?",
+          "Did the father ask a question (*preguntar*) or request/order an item (*pedir*)?",
           "Check the 3rd-person preterite *e→i* sandal change of *pedir*!",
         ],
         explanation:
@@ -646,14 +646,14 @@ export const mcqPapers: Paper[] = [
           "Esperamos por el autobús delante de la estación.",
           "Esperamos para el autobús delante de la estación.",
           "Esperamos el autobús delante de la estación.",
-          "Esperamos al autobús delante de la estación.",
+          "Esperamos en el autobús delante de la estación.",
         ],
         answerIndex: 2,
         hints: [
           "**Esperar** ('to wait for') already contains 'for' inside the verb, and *el autobús* is an inanimate object (no personal *a*).",
         ],
         explanation:
-          "**Esperamos el autobús delante de la estación** is accurate because *esperar* takes a direct object with NO *por* or *para*, and inanimate objects do not take personal *a* (*al*). Adding *por* or *para* is direct English interference.",
+          "**Esperamos el autobús delante de la estación** is accurate because *esperar* takes a direct object with NO *por* or *para*; *Esperamos en el autobús* would mean 'We wait on the bus'. Adding *por* or *para* is direct English interference.",
       },
       {
         id: "subjunctive-grade9-m2-q20",
@@ -934,18 +934,18 @@ export const mcqPapers: Paper[] = [
         question:
           "Which sentence combines **three** genuine Grade-9 structures with **zero** grammatical errors?",
         options: [
-          "Cuando termine el colegio, viajaré por Chile; además, si tuviera tiempo, haría voluntariado para que los niños aprendan inglés.",
+          "Cuando termine el colegio, viajaré por Chile; además, si tuviera tiempo, haría voluntariado para que los niños aprendieran inglés.",
           "Cuando terminaré el colegio, viajaré por Chile; además, si tendría tiempo, haría voluntariado para que los niños aprenden inglés.",
           "Cuando termine el colegio, viajaré para Chile; además, si tenga tiempo, haría voluntariado para que los niños aprendan inglés.",
           "Cuando termino el colegio mañana, viajaría por Chile; además, si tuviera tiempo, haré voluntariado para que los niños aprendan inglés.",
         ],
         answerIndex: 0,
         hints: [
-          "Check all three complex checkpoints: (1) future *cuando* + present subjunctive, (2) *si* + imperfect subjunctive + conditional, and (3) *para que* + present subjunctive.",
+          "Check all three complex checkpoints: (1) future *cuando* + present subjunctive, (2) *si* + imperfect subjunctive + conditional, and (3) *para que* + imperfect subjunctive after a conditional.",
           "Also check **por** Chile ('travelling through/around Chile')!",
         ],
         explanation:
-          "**Cuando termine el colegio, viajaré por Chile; además, si tuviera tiempo, haría voluntariado para que los niños aprendan inglés** nails future *cuando + termine*, *por* for travelling around a country, *si tuviera + haría*, and *para que + aprendan*.",
+          "**Cuando termine el colegio, viajaré por Chile; además, si tuviera tiempo, haría voluntariado para que los niños aprendieran inglés** nails future *cuando + termine*, *por* for travelling around a country, *si tuviera + haría*, and *para que + aprendieran* (imperfect subjunctive after conditional *haría*).",
       },
       {
         id: "subjunctive-grade9-m3-q16",
@@ -1163,7 +1163,7 @@ export const mcqPapers: Paper[] = [
         options: ["sentamos", "sientamos", "sentimos", "sintamos"],
         answerIndex: 3,
         hints: [
-          "*Sentirse* is an **-ir** boot verb (*e→ie* inside the boot: *me sienta*).",
+          "*Sentirse* is an **-ir** boot verb (*e→ie* inside the boot: *me siento*).",
           "In *nosotros/vosotros* present subjunctive, **-ir** stem-changers keep a reduced single-vowel shift (**e → i**)!",
         ],
         explanation:
@@ -1917,7 +1917,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "pronouns-por-para-ser-estar",
         question:
-          "Apply **ID order**! Replace *el ejercicio* and *a mí* with double object pronouns: *La profesora explicó el ejercicio a mí → La profesora _______ explicó.*",
+          "Apply **ID order**! Replace *el ejercicio* and *a mí* with double object pronouns: *La profesora me explicó el ejercicio a mí → La profesora _______ explicó.*",
         options: ["lo me", "me lo", "se lo", "me la"],
         answerIndex: 1,
         hints: [
@@ -2077,7 +2077,7 @@ export const mcqPapers: Paper[] = [
           "Check whether she has already turned eighteen or currently belongs to a professional club.",
         ],
         explanation:
-          "**She intends to run a half-marathon once she turns eighteen unless injured, and would train with a professional club if she could** accurately decodes future *en cuanto cumpla… participaré*, *a menos que tenga* ('unless'), and hypothetical *si pudiera… lo haría*. Distractors misread future subjunctive as completed past or ignore *a menos que* and *si pudiera*.",
+          "**She intends to run a half-marathon once she turns eighteen unless injured, and would train with a professional club if she could** accurately decodes future *en cuanto cumpla… participaré*, *a menos que tenga* ('unless'), and hypothetical *si pudiera… lo haría*. Distractors misread the future-time subjunctive clause as a completed past event or ignore *a menos que* and *si pudiera*.",
       },
     ],
   },

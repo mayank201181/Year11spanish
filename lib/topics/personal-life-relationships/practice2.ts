@@ -132,7 +132,7 @@ export const morePapers: Paper[] = [
         question:
           "Edexcel Paper 3 Speaking Follow-Up (3 marks — 40–55 words) — The examiner asks: *«¿Cómo ha cambiado la estructura familiar en los últimos treinta años?»* Write a mature Spanish response that addresses all three points:\n- mention one modern household structure (e.g. single-parent families or unmarried couples living together)\n- contrast past and present using *ya no*, *mientras que*, or *en cambio*\n- give one economic or social reason why young people delay moving out or marrying",
         modelAnswer:
-          "En las últimas décadas la estructura familiar ha cambiado mucho: hoy en día hay más familias monoparentales y muchas parejas eligen convivir sin casarse. El matrimonio tradicional ya no es la única opción, mientras que antes era casi obligatorio. Además, muchos jóvenes retrasan independizarse porque los alquileres son carísimos.",
+          "En las últimas décadas la estructura familiar ha cambiado mucho: hoy en día hay más familias monoparentales y muchas parejas eligen convivir sin casarse. El matrimonio tradicional ya no es la única opción, mientras que antes era casi obligatorio. Además, muchos jóvenes retrasan el momento de independizarse porque los alquileres son carísimos.",
         markScheme: [
           {
             point: "Names a modern family or partnership structure accurately (familias monoparentales, convivir, parejas de hecho, vivir juntos)",
