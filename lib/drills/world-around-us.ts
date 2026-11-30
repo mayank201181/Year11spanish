@@ -207,10 +207,10 @@ export const drills: Drill[] = [
           prompt: `Complete the impersonal eco-advice (*${frame.en} ${act.en}*) using **${act.inf}**: **${frame.es} _______ ${act.obj}.** (Write ONLY the missing verb.)`,
           answer: { type: "text", accept: [act.inf] },
           solution: [
-            `*${frame.es}* has NO *que*, so it must be followed directly by an **infinitive**.`,
+            `*${frame.es}* is impersonal with no new subject after it, so it must be followed directly by an **infinitive**.`,
             `Keep **${act.inf}** unchanged: *${frame.es} ${act.inf} ${act.obj}.*`,
           ],
-          hint: "No *que* after an impersonal modal expression = use the unchanged infinitive!",
+          hint: "No *que* + new subject after an impersonal expression = use the unchanged infinitive!",
           traps: [
             {
               spec: { type: "text", accept: [wrongConj] },
@@ -265,7 +265,7 @@ export const drills: Drill[] = [
           traps: [
             {
               spec: { type: "text", accept: [wrongSubj] },
-              feedback: `There is no *que* here! After *${modal}*, use the infinitive **${act.inf}**.`,
+              feedback: `There is no *que* + new subject here! After *${modal}*, use the infinitive **${act.inf}**.`,
             },
           ],
         };

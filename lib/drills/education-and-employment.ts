@@ -17,7 +17,7 @@ const SCHOOL_VERBS_T1: readonly {
   { inf: "escribir", context: "un ensayo en el aula de informática" },
   { inf: "leer", context: "una novela histórica para la clase" },
   { inf: "trabajar", context: "en equipo en el laboratorio" },
-  { inf: "suspender", context: "ningún examen este trimestre" },
+  { inf: "suspender", context: "muy pocos exámenes" },
 ];
 
 const SCHOOL_VERBS_T2: readonly {
@@ -213,9 +213,9 @@ const PROFESSIONS_DRILL: readonly {
   },
   {
     subject: "Elena quiere ser",
-    roleEs: "una periodista bilingüe",
-    roleEn: "a bilingual (female) journalist",
-    modifiedAdj: { adjEs: "bilingüe", adjEn: "bilingual", art: "una" },
+    roleEs: "una periodista brillante",
+    roleEn: "a brilliant (female) journalist",
+    modifiedAdj: { adjEs: "brillante", adjEn: "brilliant", art: "una" },
   },
 ];
 
@@ -317,10 +317,10 @@ export const drills: Drill[] = [
           prompt: `Complete the impersonal school rule using **${action.inf}**: *En mi instituto, ${modal.toLowerCase()} _______ ${action.rest}.* (Write ONLY the single missing verb form.)`,
           answer: { type: "text", accept: [action.inf], display: action.inf },
           solution: [
-            `*${modal}* has NO *que* and no change of grammatical subject.`,
+            `*${modal}* is an impersonal expression: no new subject follows it.`,
             `Follow it directly with the bare **infinitive**: **${action.inf}** (never *para ${action.inf}* or *${action.gerundTrap}*!).`,
           ],
-          hint: "No *que* after an impersonal rule expression = bare infinitive directly!",
+          hint: "No *que* + new subject after an impersonal rule expression = bare infinitive directly!",
           traps: [
             {
               spec: { type: "text", accept: [`para ${action.inf}`] },

@@ -27,7 +27,7 @@ export const extras: TopicExtras = {
       emoji: "🎬",
       materials: ["Scrap paper or flashcards", "Two highlighters (blue for Imperfect background, amber for Preterite action)"],
       steps: [
-        "Write a 5-sentence 'alibi' for what Vanishree was doing at 8:00 p.m. last night when the lights went out (*se fue la luz*).",
+        "Write a 5-sentence 'alibi' for what you were doing at 8:00 p.m. last night when the lights went out (*se fue la luz*).",
         "Set four **Imperfect** scene details first (time, weather, ongoing action, clothes/mood): *Eran las ocho de la noche, llovía mucho, estaba en mi dormitorio y repasaba para mi examen.*",
         "Interrupt the scene with three **Preterite** events: *De repente se apagaron las luces, oí un ruido extraño y busqué una linterna.*",
         "Read your paragraph aloud and highlight every Imperfect verb in blue and every Preterite verb in amber — check that no strong preterite (*pude, puse, tuve, hice, fui*) has an accidental written accent!",

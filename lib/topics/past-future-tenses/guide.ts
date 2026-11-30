@@ -330,7 +330,7 @@ export const guide: TopicGuide = {
         "Historically, *hablaré* came from *hablar + he* (present of *haber*) and *hablaría* came from *hablar + había* (imperfect of *haber*) — that is why Conditional endings (*-ía, -ías, -ía, -íamos, -íais, -ían*) are identical to *-er/-ir* Imperfect endings!",
       strategies: [
         "Never rely solely on *voy a + infinitive* in Paper 2 Q7: pair *voy a* with at least two Simple Future verbs (*iré, será, habrá*) and two Conditionals (*me gustaría, debería*).",
-        "Watch out for *querré / querría* ('I will want / I would like'): double **rr** distinguishes *querré* from any confusion with *querer*.",
+        "Watch out for *querré / querría* ('I will want / I would like'): double **rr** distinguishes conditional *querría* ('I would like') from imperfect *quería* ('I wanted').",
       ],
       thinkDeeper:
         "Spanish also uses the Simple Future for present-time **probability** (*¿Dónde estará mi móvil?* = 'I wonder where my phone is / Where could it be?'). How could you spot this in a Paper 1 Listening dialogue?",
@@ -503,7 +503,7 @@ export const guide: TopicGuide = {
       "**Paper 2 Q6 (60–75w) & Q7 (130–150w)**: Answering a past bullet point entirely in the Imperfect (*iba a Madrid, comía paella*) so it reads 'I used to go every day' instead of 'I went last weekend' (*fui a Madrid, comí paella*).",
       "**Paper 2 Q7**: Using only *voy a + infinitive* four times in a row for the future bullet instead of mixing *espero + inf.*, Simple Future (*estudiaré, habrá*), and Conditional (*me encantaría*).",
       "**Paper 3 Speaking**: Freezing when the examiner switches from Present (*¿Qué sueles hacer los fines de semana?*) to Past (*¿Qué hiciste el sábado pasado?*) or Future (*¿Qué planes tienes para el verano que viene?*) — mirror the examiner's tense immediately in your very first verb!",
-      "**Confusing *por* vs *dentro de* for future time**: Writing *En diez años viviré…* (Anglicism) instead of **Dentro de diez años viviré…** ('In ten years' time I will live…').",
+      "**Confusing *en* vs *dentro de* for future time**: Writing *En diez años viviré…* (Anglicism) instead of **Dentro de diez años viviré…** ('In ten years' time I will live…').",
     ],
     mnemonics: [
       {

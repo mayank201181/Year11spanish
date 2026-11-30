@@ -356,7 +356,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 172.67,
         "who": "teacher",
-        "text": "In Paper Two Q Three C and Paper Three role plays, students always write: Pregunté por la cuenta y pregunté una paella."
+        "text": "In Paper Two Question Seven and Paper Three conversations, students always write: Pregunté por la cuenta y pregunté una paella."
       },
       {
         "t": 180.4,

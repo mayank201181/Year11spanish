@@ -113,7 +113,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Passive 'se' agrees with plural nouns",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete the sentence about Las Fallas in Valencia with the **present indicative** passive-*se* form of **quemar** (*ellos*, agreeing with *monumentos*):\n\n*La última noche de marzo, se _______ monumentos gigantes de cartón.*\n\n(Write ONLY the single verb word after *se*, without repeating *se*.)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete the sentence about Las Fallas in Valencia with the **present indicative** passive-*se* form of **quemar** (*ellos*, agreeing with *monumentos*):\n\n*La noche del 19 de marzo, se _______ monumentos gigantes de cartón.*\n\n(Write ONLY the single verb word after *se*, without repeating *se*.)",
       answer: { type: "text", accept: ["queman"] },
       traps: [
         {
@@ -286,7 +286,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Use soler in the imperfect for 'used to'",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete the childhood memory with the **imperfect** form of **soler** (*nosotros*):\n\n*Cuando éramos pequeños, _______ jugar al escondite en la calle hasta las ocho.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete the childhood memory with the **imperfect** form of **soler** (*nosotros*):\n\n*Cuando éramos pequeños, _______ jugar al escondite en la calle hasta las ocho.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("soler", "imperfect", "nosotros") },
       traps: [
         {
@@ -334,7 +334,7 @@ export const paper: ExamPaper = {
       guideRef: "climate-and-pollution",
       kind: "short",
       difficulty: "core",
-      strategy: "Greek-origin -ma nouns take masculine 'el'",
+      strategy: "Article and accent precision: el cambio climático",
       question:
         "Vocabulary Precision — Write the Spanish noun (INCLUDING its definite article **el** or **la**) for **'climate change'**.\n\n(Write ONLY the article + two-word Spanish noun phrase.)",
       answer: { type: "text", accept: ["el cambio climático"] },
@@ -452,7 +452,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Duration idiom: llevar + time + gerund (-ando / -iendo)",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete the duration idiom (*llevar + time + gerund*) using the **gerund** of **jugar**:\n\n*Mi primo lleva seis años _______ al baloncesto en el equipo regional.*\n\n(Write ONLY the single gerund word.)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete the duration idiom (*llevar + time + gerund*) using the **gerund** of **jugar**:\n\n*Mi primo lleva seis años _______ al baloncesto en el equipo regional.*\n\n(Write ONLY the single gerund word.)",
       answer: { type: "text", accept: ["jugando"] },
       traps: [
         {
@@ -504,7 +504,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "pedir (order/ask for) vs preguntar (ask a question) + -ir sandal preterite",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete the restaurant sentence with the **preterite** form of **pedir** (*él*):\n\n*Al final de la cena, mi padre _______ la cuenta al camarero.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete the restaurant sentence with the **preterite** form of **pedir** (*él*):\n\n*Al final de la cena, mi padre _______ la cuenta al camarero.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("pedir", "preterite", "él") },
       traps: [
         {
@@ -534,7 +534,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Apply -gar → -gué spelling change in yo preterite",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete with the **preterite** form of **llegar** (*yo*):\n\n*Ayer por la noche _______ a casa a las diez y media.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete with the **preterite** form of **llegar** (*yo*):\n\n*Ayer por la noche _______ a casa a las diez y media.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("llegar", "preterite", "yo") },
       traps: [
         {
@@ -585,7 +585,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "haber (present) + irregular past participle",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete with the **perfect tense** (*pretérito perfecto*) of **hacer** (*yo*):\n\n*Esta mañana ya _______ todos mis deberes de español.*\n\n(Write ONLY the two-word auxiliary + past participle verb form.)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete with the **perfect tense** (*pretérito perfecto*) of **hacer** (*yo*):\n\n*Esta mañana ya _______ todos mis deberes de español.*\n\n(Write ONLY the two-word auxiliary + past participle verb form.)",
       answer: { type: "text", accept: acceptedForms("hacer", "perfect", "yo") },
       traps: [
         {
@@ -614,7 +614,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Use the irregular future stem tendr- + accented ending",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete with the **simple future** form of **tener** (*nosotros*):\n\n*En el futuro _______ coches eléctricos más baratos.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete with the **simple future** form of **tener** (*nosotros*):\n\n*En el futuro _______ coches eléctricos más baratos.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("tener", "future", "nosotros") },
       traps: [
         {
@@ -667,7 +667,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "DISHES irregular present subjunctive",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete with the **present subjunctive** form of **ir** (*tú*):\n\n*Te recomiendo que _______ al médico si te duele la garganta.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete with the **present subjunctive** form of **ir** (*tú*):\n\n*Te recomiendo que _______ al médico si te duele la garganta.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("ir", "subjunctive", "tú") },
       traps: [
         {
@@ -715,7 +715,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "Future cuando ALWAYS triggers the present subjunctive",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete the future time clause with the **present subjunctive** of **tener** (*yo*):\n\n*Cuando _______ dieciocho años, me tomaré un año sabático para viajar por Perú.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete the future time clause with the **present subjunctive** of **tener** (*yo*):\n\n*Cuando _______ dieciocho años, me tomaré un año sabático para viajar por Perú.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("tener", "subjunctive", "yo") },
       traps: [
         {

@@ -277,7 +277,7 @@ export const drills: Drill[] = [
         }
         const f = rng.pick(HABIT_FRAMES_T1);
         return {
-          prompt: `Paper 2 Q3c Check — fill the gap with the correct form of **${f.inf}**:\n\n*${f.prefix} _______ ${f.tail}*\n\n(Write ONLY the missing verb.)`,
+          prompt: `Paper 2 Q8 Check — fill the gap with the correct form of **${f.inf}**:\n\n*${f.prefix} _______ ${f.tail}*\n\n(Write ONLY the missing verb.)`,
           answer: { type: "text", accept: [f.inf], display: f.inf },
           traps: [
             {
@@ -314,7 +314,7 @@ export const drills: Drill[] = [
         };
       }
 
-      const subjVerbs = ["dormir", "evitar", "comer", "beber", "hacer", "salir", "jugar"] as const;
+      const subjVerbs = ["comer", "cocinar", "desayunar", "cenar", "almorzar", "vivir"] as const;
       const v = rng.pick(subjVerbs);
       const p: Person = rng.pick(["tú", "él", "nosotros", "ellos"]);
       const triggers = ["Es imprescindible que", "El médico aconseja que", "Es fundamental que", "Recomiendo que"];
@@ -419,7 +419,7 @@ export const drills: Drill[] = [
       const bp = rng.pick(BODY_PARTS);
       const isImp = rng.bool(0.5);
       const tenseLabel = isImp ? "imperfect (ongoing symptom)" : "preterite (sudden pain)";
-      const timeCue = isImp ? "Durante toda la semana pasada," : "Ayer de repente, al levantar la maleta,";
+      const timeCue = isImp ? "Cuando fui al médico el lunes," : "Ayer de repente, al levantar la maleta,";
       const verb = isImp ? (bp.plural ? "dolían" : "dolía") : bp.plural ? "dolieron" : "dolió";
       const full = `${dat.iop} ${verb}`;
       return {
@@ -506,7 +506,7 @@ export const drills: Drill[] = [
         const ans = acceptedForms(pretInf, "preterite", pretPerson);
         const canon = conjugate(pretInf, "preterite", pretPerson);
         return {
-          prompt: `Paper 2 Q3c Preterite — complete with the **preterite** of **${pretInf}** (*${pretPerson}*):\n\n*En el campeonato del sábado pasado, (${pretPerson}) _______ con mucho entusiasmo.*\n\n(Write ONLY the missing verb.)`,
+          prompt: `Paper 2 Q8 Preterite — complete with the **preterite** of **${pretInf}** (*${pretPerson}*):\n\n*En el campeonato del sábado pasado, (${pretPerson}) _______ con mucho entusiasmo.*\n\n(Write ONLY the missing verb.)`,
           answer: { type: "text", accept: ans, display: canon },
           traps:
             pretInf === "jugar" && pretPerson === "yo"
@@ -635,7 +635,7 @@ export const drills: Drill[] = [
       ];
       const item = rng.pick(adjNouns);
       return {
-        prompt: `Grade-9 Review Agreement — make the adjective **${item.baseAdj}** agree accurately with **${item.nounPhrase}**:\n\n*Ayer disfruté de ${item.nounPhrase} muy _______.*\n\n(Write ONLY the agreed Spanish adjective.)`,
+        prompt: `Grade-9 Review Agreement — make the adjective **${item.baseAdj}** agree accurately with **${item.nounPhrase}**:\n\n*En mi reseña escribí sobre ${item.nounPhrase} muy _______.*\n\n(Write ONLY the agreed Spanish adjective.)`,
         answer: { type: "text", accept: [item.agreed], display: item.agreed },
         traps: [
           {
@@ -658,8 +658,8 @@ export const drills: Drill[] = [
     generate(rng: Rng, tier: 1 | 2 | 3) {
       if (tier === 1) {
         const vocabItems: ReadonlyArray<{ en: string; accept: string[]; display: string }> = [
-          { en: "starter / first course (include **el**)", accept: ["el primer plato"], display: "el primer plato" },
-          { en: "main course / second course (include **el**)", accept: ["el segundo plato"], display: "el segundo plato" },
+          { en: "starter / first course (include **el**)", accept: ["el primer plato", "el entrante"], display: "el primer plato" },
+          { en: "main course / second course (include **el**)", accept: ["el segundo plato", "el plato principal"], display: "el segundo plato" },
           { en: "dessert (include **el**)", accept: ["el postre"], display: "el postre" },
           { en: "set menu of the day (include **el**)", accept: ["el menú del día"], display: "el menú del día" },
           { en: "the bill (include **la**)", accept: ["la cuenta"], display: "la cuenta" },
@@ -725,7 +725,7 @@ export const drills: Drill[] = [
       if (choice === 2) {
         const pp = rng.pick(RESTAURANT_PEDIR_PREGUNTAR);
         return {
-          prompt: `Paper 2 Q3c Precision — fill the gap (${pp.tenseNote}) choosing between **pedir** and **preguntar**:\n\n*${pp.sentence}*\n\n(Write ONLY the missing verb.)`,
+          prompt: `Paper 2 Q8 Precision — fill the gap (${pp.tenseNote}) choosing between **pedir** and **preguntar**:\n\n*${pp.sentence}*\n\n(Write ONLY the missing verb.)`,
           answer: { type: "text", accept: pp.ans, display: pp.display },
           traps: [{ spec: { type: "text", accept: [pp.trap] }, feedback: pp.why }],
           hint: "Mind both verb choice (*pedir* = object/order vs *preguntar* = question) AND *-ir* sandal shift (*pidió / pidieron*).",

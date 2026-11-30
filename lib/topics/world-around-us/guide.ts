@@ -8,7 +8,7 @@ export const guide: TopicGuide = {
   summary:
     "Master Edexcel 4SP0 Area D — climate threats, deceptive Greek -ma & stressed a- noun genders, impersonal 'se debería' + WEIRDO subjunctive eco-action, global inequality, volunteering across 3 time frames, and balanced digital-media debates.",
   intro:
-    "Area D (*El mundo que nos rodea*) is where Pearson Edexcel IGCSE Spanish (`4SP0`) rewards mature, globally aware argument. Whether you are decoding a Paper 1 Listening report on drought in Andalucía, completing Paper 2 Q3c grammar gaps on volunteering, writing a 130–150 word Paper 2 Q7 essay on sustainability, or debating social media in Paper 3 Speaking, top-band answers combine **high-precision vocabulary** (*la huella de carbono*, *los sin techo*, *la brecha digital*) with **flawless grammar** (*el problema grave*, *el agua limpia*, *se debería invertir*, *es imprescindible que reduzcamos*).",
+    "Area D (*El mundo que nos rodea*) is where Pearson Edexcel IGCSE Spanish (`4SP0`) rewards mature, globally aware argument. Whether you are decoding a Paper 1 Listening report on drought in Andalucía, completing Paper 2 Q8 grammar gaps on volunteering, writing a 130–150 word Paper 2 Q7 essay on sustainability, or debating social media in Paper 3 Speaking, top-band answers combine **high-precision vocabulary** (*la huella de carbono*, *los sin techo*, *la brecha digital*) with **flawless grammar** (*el problema grave*, *el agua limpia*, *se debería invertir*, *es imprescindible que reduzcamos*).",
   guide: [
     {
       id: "climate-and-pollution",
@@ -46,7 +46,7 @@ export const guide: TopicGuide = {
         "Memorise both sides: *el problema grave* is genuinely masculine, whereas *el agua limpia* is genuinely feminine!",
       workedExamples: [
         {
-          title: "Edexcel Paper 2 Q3c Agreement & Cause-and-Effect Chain",
+          title: "Edexcel Paper 2 Q8 Agreement & Cause-and-Effect Chain",
           problem:
             "Upgrade this basic sentence to Grade-9 Spanish with accurate gender agreement: *'Climate change is a very serious problem because it pollutes clean water.'*",
           steps: [
@@ -70,13 +70,13 @@ export const guide: TopicGuide = {
         "Link causes to consequences with **provocar** (*to cause/trigger*), **amenazar** (*to threaten*), and **destruir** (*destruye la biodiversidad*).",
       ],
       whyItWorks:
-        "Examiners deliberately test *-ma* nouns and *agua/hambre* in Paper 2 Q3c gap-fills and scan for them in Q7 essays because English speakers instinctively match every *-a* noun with *la* and *-o* articles with *-o* adjectives.",
+        "Examiners deliberately test *-ma* nouns and *agua/hambre* in Paper 2 Q8 gap-fills and scan for them in Q7 essays because English speakers instinctively match every *-a* noun with *la* and every *el* with an *-o* adjective.",
       strategies: [
         "Learn every noun with a mini adjective attached (*el problema serio*, *el planeta entero*, *el agua limpia*) so your ear rejects wrong agreements automatically.",
         "Use cause-and-effect chains (*El uso excesivo de combustibles fósiles aumenta el efecto invernadero, lo que provoca sequías extremas*) to turn simple vocabulary lists into Band-5 complex sentences.",
       ],
       thinkDeeper:
-        "Why do we say **el** agua fría, **un** área protegida, and **mucha** hambre — why doesn't *mucha* turn into *mucho*? Because *mucha* ends in *-cha*, which only drops its *-a* in singular *la/una/alguna/ninguna* directly before stressed *a-*; adjectives like *mucha* keep their full feminine *-a*!",
+        "Why do we say **el** agua fría, **un** área protegida, and **mucha** hambre — why doesn't *mucha* turn into *mucho*? Because only the articles *la / una* (and *alguna / ninguna*) change form directly before stressed *a- / ha-*; adjectives and quantifiers like *mucha* keep their full feminine *-a*!",
     },
     {
       id: "sustainability-and-action",
@@ -418,7 +418,7 @@ Watch the **yo** preterite and **present subjunctive** of high-frequency Area D 
     ],
     examMistakes: [
       "**Paper 1 Listening & Paper 2 Reading Pivot Trap:** A speaker says *«Antes reciclaba poco, pero ahora separo todo el vidrio y el plástico; sin embargo, mi hermano sigue malgastando agua.»* Always verify **who** does **what** and **when** (*antes* vs *ahora* vs *sigue + gerund*).",
-      "**Paper 2 Q3c Spelling Shifts:** Writing *protegamos* instead of **protejamos**, *apagé* instead of **apagué**, or *organizé* instead of **organicé** drops easy grammar manipulation marks.",
+      "**Paper 2 Q8 Spelling Shifts:** Writing *protegamos* instead of **protejamos**, *apagé* instead of **apagué**, or *organizé* instead of **organicé** drops easy grammar manipulation marks.",
       "**Confusing *ahorrar* vs *guardar* vs *salvar*:** English 'save' splits three ways in Spanish! **ahorrar** = save energy/water/money (*ahorrar agua*); **guardar** = save a computer file or keep a secret (*guardar el archivo*); **salvar** = rescue from danger (*salvar el planeta / salvar vidas*).",
       "**Pluralising *los sin techo*:** Writing *los sin techos* is wrong — the phrase literally means 'those without a roof', so *techo* stays singular (**los sin techo**).",
       "**Missing 3 Time Frames in Q7 Essays:** Writing 140 words purely in the present tense caps your Linguistic Knowledge mark! Add a past charity/eco campaign (*El trimestre pasado recaudamos…*) and a future commitment (*En el futuro compraré…*).",

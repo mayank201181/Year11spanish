@@ -308,7 +308,7 @@ export const drills: Drill[] = [
         const ans = acceptedForms(p.inf, "preterite", p.person);
         const imp = conjugate(p.inf, "imperfect", p.person);
         return {
-          prompt: `Paper 2 Q3c — Complete with the **preterite** of **${p.inf}** (*${PERSON_LABEL[p.person]}*): *${timeCue} _______ ${p.ctx}.* (Write ONLY the missing verb${p.inf.endsWith("se") ? ", including the reflexive pronoun" : ""}.)`,
+          prompt: `Paper 2 Q8 — Complete with the **preterite** of **${p.inf}** (*${PERSON_LABEL[p.person]}*): *${timeCue} _______ ${p.ctx}.* (Write ONLY the missing verb${p.inf.endsWith("se") ? ", including the reflexive pronoun" : ""}.)`,
           answer: { type: "text", accept: ans },
           traps: [
             {
@@ -406,7 +406,7 @@ export const drills: Drill[] = [
         ] as const;
         const vocabItems = [
           { en: "return ticket", es: ["el billete de ida y vuelta", "un billete de ida y vuelta"] },
-          { en: "single (one-way) ticket", es: ["el billete sencillo", "un billete sencillo"] },
+          { en: "single (one-way) ticket", es: ["el billete sencillo", "un billete sencillo", "el billete de ida", "un billete de ida"] },
           { en: "boarding pass", es: ["la tarjeta de embarque", "una tarjeta de embarque"] },
           { en: "boarding gate", es: ["la puerta de embarque", "una puerta de embarque"] },
           { en: "ticket office", es: ["la taquilla", "una taquilla"] },
@@ -450,7 +450,7 @@ export const drills: Drill[] = [
       if (tier === 2) {
         const d = rng.pick(dirVerbs);
         const formal = rng.bool(0.65);
-        const dest = rng.pick(["el museo", "la catedral", "la oficina de turismo", "la farmacia"]);
+        const dest = rng.pick(["la playa", "la catedral", "la oficina de turismo", "la farmacia"]);
         if (formal) {
           return {
             prompt: `Polite **usted** Direction — Complete with the formal **usted imperative** of **${d.inf}**: *Perdone, señor, para ir a ${dest}, _______ ${d.phrase}.* (Write ONLY the missing verb.)`,
@@ -484,7 +484,7 @@ export const drills: Drill[] = [
       // Tier 3: Plural ustedes commands + acabar de (present & imperfect) + future time clauses
       if (rng.bool(0.5)) {
         const d = rng.pick(dirVerbs);
-        const dest = rng.pick(["la puerta de embarque", "el andén seis", "la aduana", "la salida"]);
+        const dest = rng.pick(["la puerta de embarque", "la terminal dos", "la aduana", "la salida"]);
         return {
           prompt: `Plural **ustedes** Announcement — Complete with the formal plural **ustedes imperative** of **${d.inf}**: *Señores pasajeros, para llegar a ${dest}, _______ ${d.phrase}.* (Write ONLY the missing verb.)`,
           answer: { type: "text", accept: [d.uds, `ustedes ${d.uds}`] },
@@ -502,7 +502,7 @@ export const drills: Drill[] = [
       const acabarSubj: readonly { label: string; pres: string; imp: string }[] = [
         { label: "yo", pres: "acabo de", imp: "acababa de" },
         { label: "nosotros", pres: "acabamos de", imp: "acabábamos de" },
-        { label: "el tren", pres: "acaba de", imp: "acababa de" },
+        { label: "mi hermana", pres: "acaba de", imp: "acababa de" },
         { label: "mis padres", pres: "acaban de", imp: "acababan de" },
       ];
       const actions = [
@@ -621,7 +621,7 @@ export const drills: Drill[] = [
         },
         {
           pillar: "llover",
-          tail: "a cántaros toda la tarde",
+          tail: "a cántaros en el valle",
           pres: "llueve",
           imp: "llovía",
           pret: "llovió",

@@ -32,7 +32,7 @@ export const drills: Drill[] = [
           : [
               { inf: "llevarse", tail: "fenomenal desde la infancia" },
               { inf: "pelearse", tail: "por el mando de la televisión" },
-              { inf: "casarse", tail: "con su pareja en Sevilla" },
+              { inf: "casarse", tail: "en una iglesia de Sevilla" },
               { inf: "divorciarse", tail: "tras varios años de convivencia" },
               { inf: "sentirse", tail: "muy apoyado/a en casa" },
             ];
@@ -102,7 +102,7 @@ export const drills: Drill[] = [
     generate(rng, tier) {
       if (tier === 1) {
         const items: readonly { inf: string; tail: string }[] = [
-          { inf: "ser", tail: "muy hablador/a de pequeño/a" },
+          { inf: "ser", tail: "de carácter muy alegre" },
           { inf: "ir", tail: "al parque con los abuelos cada tarde" },
           { inf: "ver", tail: "dibujos animados los sábados" },
           { inf: "jugar", tail: "al escondite en la plaza" },
@@ -379,7 +379,7 @@ export const drills: Drill[] = [
         const prepItems: readonly { sentence: string; ans: string[]; disp: string; trap: string; rule: string }[] = [
           { sentence: "En el futuro quiero casarme _______ alguien que comparta mis valores.", ans: ["con"], disp: "con", trap: "a", rule: "**casarse CON alguien** = to marry someone (never *a*!)." },
           { sentence: "Siempre confío _______ mi abuela porque sabe escuchar.", ans: ["en"], disp: "en", trap: "a", rule: "**confiar EN alguien** = to trust someone (never *a*!)." },
-          { sentence: "Desde pequeña, Vanishree sueña _______ cambiar el mundo.", ans: ["con"], disp: "con", trap: "de", rule: "**soñar CON** = to dream of/about (never *de*!)." },
+          { sentence: "Desde pequeña, Lucía sueña _______ cambiar el mundo.", ans: ["con"], disp: "con", trap: "de", rule: "**soñar CON** = to dream of/about (never *de*!)." },
           { sentence: "Físicamente me parezco mucho _______ mi padre.", ans: ["a"], disp: "a", trap: "con", rule: "**parecerse A alguien** = to look like / resemble someone." },
           { sentence: "Mi modelo a seguir lucha incansablemente _______ los derechos humanos.", ans: ["por"], disp: "por", trap: "para", rule: "**luchar POR una causa** = to fight/campaign for a cause." },
           { sentence: "Me llevo de maravilla _______ mis compañeros de clase.", ans: ["con"], disp: "con", trap: "de", rule: "**llevarse bien CON alguien** = to get along well with someone." },

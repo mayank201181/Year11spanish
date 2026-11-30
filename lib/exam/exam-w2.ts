@@ -261,7 +261,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "antes de + infinitive (same subject) vs antes de que + subjunctive (new subject)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **casarse** (*ellos*):\n\n*Hoy en día muchas parejas prefieren convivir varios años antes de que _______ por lo civil.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
+        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **casarse** (*ellos*):\n\n*Mis abuelos quieren conocer mejor a la familia del novio antes de que mi hermana y él _______ por lo civil.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
       answer: { type: "text", accept: acceptedForms("casarse", "subjunctive", "ellos") },
       traps: [
         {
@@ -842,7 +842,7 @@ export const paper: ExamPaper = {
         "Double-check accents (*éramos, estudiaré, gustaría*), gender (*el problema*), *por desgracia / para siempre*, and *se lo conté*!",
       ],
       modelAnswer:
-        "Querido Mateo: Este curso llevo una rutina bastante intensa, pero me llevo genial con mi hermana mayor porque siempre confío en ella. Cuando éramos niñas solíamos cocinar postres los domingos; ayer preparé una tarta y se la di por su cumpleaños. Por otro lado, me preocupa muchísimo el cambio climático, así que es imprescindible que todos reduzcamos los residuos plásticos. En cuanto apruebe mis exámenes en junio, solicitaré una plaza para estudiar ciencias ambientales. Por desgracia los vuelos son caros, pero si tuviera suficientes ahorros, viajaría por Latinoamérica para siempre en verano.",
+        "Querido Mateo: Este curso llevo una rutina bastante intensa, pero me llevo genial con mi hermana mayor porque siempre confío en ella. Cuando éramos niñas solíamos cocinar postres los domingos; ayer preparé una tarta y se la di por su cumpleaños. Por otro lado, me preocupa muchísimo el cambio climático, así que es imprescindible que todos reduzcamos los residuos plásticos. En cuanto apruebe mis exámenes en junio, solicitaré una plaza para estudiar ciencias ambientales. Por desgracia los vuelos son caros, pero si tuviera suficientes ahorros, viajaría por Latinoamérica durante todo el verano.",
       markScheme: [
         {
           point: "Combines present family/routine detail with a past memory (imperfect + preterite)",

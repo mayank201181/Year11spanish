@@ -204,7 +204,7 @@ export const guide: TopicGuide = {
             "Complete with the **present subjunctive** of the verb in brackets:\n1. Para mí, es esencial tener un amigo que _______ (*saber*) escuchar.\n2. Mi hermana mayor me aconseja que no me _______ (*preocuparse*) por las críticas.",
           steps: [
             "In 1, *un amigo que…* describes the qualities required of an ideal/hypothetical friend, triggering the present subjunctive of **saber** (a DISHES irregular): *él/ella →* **sepa**.",
-            "In 2, **aconsejar que** is a classic WEIRDO recommendation trigger with a change of subject (*mi hermana → tú*). Take *preocuparse*: drop *-o* from *preocupo*, add *-ar* opposite ending *-es* for *tú* → *preocupes*, and place reflexive **te** after *no*: *no **te preocupes*** (since *no me* wait — look at the stem: *me aconseja que no **me preocupe*** because *me aconseja* = she advises **me** [yo]! Let's check person: 'advises ME that I shouldn't worry' → *yo* present subjunctive **preocupe**!).",
+            "In 2, **aconsejar que** is a classic WEIRDO recommendation trigger with a change of subject (*mi hermana → yo*: *me aconseja* = she advises **me**). Take *preocuparse*: drop *-o* from *preocupo* and add the opposite *-ar* ending *-e* for *yo* → *preocupe*; the reflexive **me** already stands after *no* in the sentence (*que no **me preocupe***). (Let's check person: 'advises ME that I shouldn't worry' → *yo* present subjunctive **preocupe**!).",
           ],
           answer: "1. sepa · 2. preocupe",
           yourTurn: {

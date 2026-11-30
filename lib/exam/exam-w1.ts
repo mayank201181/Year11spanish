@@ -50,7 +50,7 @@ export const paper: ExamPaper = {
       guideRef: "holidays-and-accommodation",
       kind: "short",
       difficulty: "core",
-      strategy: "Reflexive verb in the preterite: reflexive pronoun + accented -amos/-aste/-ó",
+      strategy: "Reflexive verb in the preterite: reflexive pronoun + regular -ar endings (-é, -aste, -ó, -amos)",
       question:
         "Paper 2 Q3c Grammar Manipulation — Complete with the **preterite** form of the reflexive verb **alojarse** (*nosotros*):\n\n*Durante nuestras vacaciones en Tenerife, _______ en un parador histórico.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
       answer: { type: "text", accept: acceptedForms("alojarse", "preterite", "nosotros") },
@@ -321,7 +321,7 @@ export const paper: ExamPaper = {
       guideRef: "role-models",
       kind: "short",
       difficulty: "core",
-      strategy: "Strong preterite of ganar / fundar / superar with regular accents",
+      strategy: "Regular -ar preterite of ganar / fundar / superar with accented endings (-é, -ó)",
       question:
         "Paper 2 Q3c Grammar Manipulation — Complete with the **preterite** form of **superar** (*ella*):\n\n*Admiro a esta deportista paralímpica porque _______ muchas dificultades desde joven.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("superar", "preterite", "él") },
@@ -487,7 +487,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "para + infinitive expresses 'in order to'",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with **por** or **para**:\n\n*_______ mantenerme en forma, voy nadando al polideportivo tres veces por semana.*\n\n(Write ONLY `por` or `para`.)",
+        "Paper 2 Q3c Grammar Manipulation — Complete with **por** or **para**:\n\n*_______ mantenerme en forma, voy a nadar al polideportivo tres veces por semana.*\n\n(Write ONLY `por` or `para`.)",
       answer: { type: "text", accept: ["para"] },
       traps: [
         {
@@ -559,7 +559,7 @@ export const paper: ExamPaper = {
       marks: 3,
       strategy: "Paper 3 Role-Play / Short Complaint: polite request + estar for dish state + past detail",
       question:
-        "Paper 3 Role-Play Task (Restaurant — 40–60 words in Spanish): You are having dinner in a restaurant in Madrid and there is a problem with your meal. Write what you say to the waiter covering ALL THREE points in Spanish:\n\n1. Explain what you ordered earlier (past tense).\n2. Explain what is wrong with the food or plate right now (use *estar*).\n3. Politely ask the waiter to bring a replacement or the bill.",
+        "Paper 3 Speaking-Style Practice Task (Restaurant — 40–60 words in Spanish): You are having dinner in a restaurant in Madrid and there is a problem with your meal. Write what you say to the waiter covering ALL THREE points in Spanish:\n\n1. Explain what you ordered earlier (past tense).\n2. Explain what is wrong with the food or plate right now (use *estar*).\n3. Politely ask the waiter to bring a replacement or the bill.",
       hints: [
         "Use *pedí* ('I ordered') for bullet 1, and *estar* (*está frío / está sucio / está salado*) for the temporary condition of the food/plate!",
         "Use a polite question like *¿Me puede traer…?* with *¿ … ?*.",
@@ -593,7 +593,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "i→y spelling change in 3rd-person preterite (leer → leyó / leyeron)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **preterite** form of **leer** (*ella*):\n\n*Durante el vuelo a Buenos Aires, Vanishree _______ una novela policíaca entera.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q3c Grammar Manipulation — Complete with the **preterite** form of **leer** (*ella*):\n\n*Durante el vuelo a Buenos Aires, Lucía _______ una novela policíaca entera.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("leer", "preterite", "él") },
       traps: [
         {

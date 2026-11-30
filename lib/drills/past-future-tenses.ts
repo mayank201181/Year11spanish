@@ -168,7 +168,7 @@ const ASPECT_TIER3: readonly AspectContext[] = [
   { frame: "En cuanto sonó la alarma, {S} _______ las luces enseguida.", inf: "apagar", target: "preterite", reason: "*En cuanto … enseguida* marks an immediate completed action → Preterite (watch *-gar* in *yo*!)." },
   { frame: "Mientras {S} _______ una novela en el sofá, se fue la luz.", inf: "leer", target: "imperfect", reason: "Ongoing reading interrupted by *se fue la luz* → Imperfect (*leía…*)." },
   { frame: "Nadie sabía qué pasaba hasta que {S} _______ toda la verdad.", inf: "decir", target: "preterite", reason: "*Hasta que* introduces the single plot-turning revelation → strong Preterite of *decir*." },
-  { frame: "De niños {S} _______ documentales sobre animales cada tarde.", inf: "ver", target: "imperfect", reason: "Habitual childhood viewing → irregular Imperfect of *ver* (*veía…*)." },
+  { frame: "En la infancia, {S} _______ documentales sobre animales cada tarde.", inf: "ver", target: "imperfect", reason: "Habitual childhood viewing → irregular Imperfect of *ver* (*veía…*)." },
   { frame: "Ayer en el restaurante {S} _______ el menú del día.", inf: "pedir", target: "preterite", reason: "*Ayer* requires Preterite (watch *-ir* sandal *e → i* in 3rd person!)." },
   { frame: "Eran las once de la noche y {S} _______ muchísimo sueño.", inf: "tener", target: "imperfect", reason: "Ongoing physical/mental state accompanying past clock time → Imperfect (*tenía…*)." },
   { frame: "Cuando se rompió el autobús, {S} _______ hasta la estación.", inf: "andar", target: "preterite", reason: "Completed action resulting from the breakdown → strong Preterite of *andar* (*anduve…*)." },
@@ -385,7 +385,7 @@ export const drills: Drill[] = [
               feedback: `*${inf}* has an **irregular** past participle: **${participle(inf)}** (never *${regTrap.split(" ")[1]}*)!`,
             },
           ],
-          hint: "Recall *REVV MAC PHDD*: *hecho, visto, escrito, puesto, dicho, roto, vuelto, abierto, descubierto, resuelto*.",
+          hint: "Recall the irregular participles: *hecho, visto, escrito, puesto, dicho, roto, vuelto, abierto, descubierto, resuelto*.",
           solution: [
             `Present of *haber* (**${aux}**) + irregular invariable participle (**${participle(inf)}**) → **${form}**.`,
           ],

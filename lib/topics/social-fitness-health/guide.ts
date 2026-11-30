@@ -112,7 +112,7 @@ export const guide: TopicGuide = {
       heading: "Healthy vs unhealthy diet & daily habits",
       discovery: {
         problem:
-          "Spot the TWO English-interference mistakes in this IGCSE draft: *«Para manteniendo en forma, evito comiendo comida basura y me gusta corriendo por el parque.»* Why does Spanish reject all three *-ndo* forms here?",
+          "Spot the THREE English-interference mistakes in this IGCSE draft: *«Para manteniendo en forma, evito comiendo comida basura y me gusta corriendo por el parque.»* Why does Spanish reject all three *-ndo* forms here?",
         idea:
           "In Spanish, **every preposition** (*para, sin, antes de, después de, en vez de*) and **preference/control verb** (*gustar, encantar, evitar, intentar, decidir, querer, poder, soler*) MUST be followed by the **infinitive** (*-ar / -er / -ir*), never the gerund (*-ndo*). Correct Grade-9 Spanish: *«Para **mantenerme** en forma, evito **comer** comida basura y me gusta **correr** por el parque.»*",
       },
@@ -302,7 +302,7 @@ export const guide: TopicGuide = {
         "When *llevar* is negated ('haven't done X for Y time'), swap the gerund for **sin + infinitive**: *Llevo dos meses sin ir al gimnasio*.",
       ],
       thinkDeeper:
-        "What if you WERE been playing for five years **before** an injury in the past ('I had been playing for five years when I got injured')? Simply shift *llevar* or the main verb into the **Imperfect**: *Llevaba cinco años jugando al fútbol cuando me lesioné*!",
+        "What if you HAD been playing for five years **before** an injury in the past ('I had been playing for five years when I got injured')? Simply shift *llevar* or the main verb into the **Imperfect**: *Llevaba cinco años jugando al fútbol cuando me lesioné*!",
     },
     {
       id: "cinema-music-reading",
@@ -518,8 +518,8 @@ export const guide: TopicGuide = {
         right: "*Me gusta **jugar** al tenis y evito **comer** grasas.* — After *gustar, encantar, evitar, dejar de* and all prepositions, Spanish uses the **infinitive**, never the gerund!",
       },
       {
-        wrong: "*Me duelen la cabeza y mi espalda.*",
-        right: "*Me **duele** la cabeza y **la** espalda.* — *Doler* agrees with the singular/plural body part (*duele* vs *duelen*), and Spanish uses the definite article (*la*), not *mi*.",
+        wrong: "*Me duele mi cabeza y me duele mis piernas.*",
+        right: "*Me **duele la** cabeza y me **duelen las** piernas.* — *Doler* agrees with the singular/plural body part (*duele* vs *duelen*), and Spanish uses the definite article (*la / las*), not *mi / mis*.",
       },
       {
         wrong: "*Pregunté por la cuenta al camarero.*",

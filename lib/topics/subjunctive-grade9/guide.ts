@@ -8,7 +8,7 @@ export const guide: TopicGuide = {
   summary:
     "Unlock top-band Linguistic Knowledge & Accuracy marks in Edexcel 4SP0 with the Present Subjunctive, WEIRDO triggers, future 'cuando', 'si tuviera… haría…' clauses, 'por vs para', and double object pronouns.",
   intro:
-    "What separates a solid Grade 7 script from an unmistakable **Grade 9** in Pearson Edexcel IGCSE Spanish (`4SP0`)? Examiners looking at Paper 2 Question 3c (grammar manipulation), Paper 2 Question 7 (130–150-word extended writing), and Paper 3 (Speaking) explicitly hunt for **mood control** and **structural precision**: flipping cleanly from the indicative into the **subjunctive** after WEIRDO triggers and future *cuando*, building hypothetical **si tuviera… haría…** sentences, choosing **por** vs **para** by logic rather than guesswork, and snapping double object pronouns into **se lo**. Every rule in this unit is an algorithmic mark-winner you can deploy across Areas A–E.",
+    "What separates a solid Grade 7 script from an unmistakable **Grade 9** in Pearson Edexcel IGCSE Spanish (`4SP0`)? Examiners looking at Paper 2 Question 8 (grammar manipulation), Paper 2 Question 7 (130–150-word extended writing), and Paper 3 (Speaking) explicitly hunt for **mood control** and **structural precision**: flipping cleanly from the indicative into the **subjunctive** after WEIRDO triggers and future *cuando*, building hypothetical **si tuviera… haría…** sentences, choosing **por** vs **para** by logic rather than guesswork, and snapping double object pronouns into **se lo**. Every rule in this unit is an algorithmic mark-winner you can deploy across Areas A–E.",
   guide: [
     {
       id: "forming-present-subjunctive",
@@ -35,7 +35,7 @@ export const guide: TopicGuide = {
         "| **hacer** (*yo-go*) | *hago* | *hag-* | *haga, hagas, haga, hagamos, hagáis, hagan* |\n" +
         "| **conocer** (*-zco*) | *conozco* | *conozc-* | *conozca, conozcas, conozca, conozcamos, conozcáis, conozcan* |\n" +
         "| **pedir** (*e→i*) | *pido* | *pid-* | *pida, pidas, pida, pidamos, pidáis, pidan* |\n\n" +
-        "### Three Sub-Rules Examiners Love to Test in Paper 2 Q3c\n\n" +
+        "### Three Sub-Rules Examiners Love to Test in Paper 2 Q8\n\n" +
         "- **Spelling shifts (*-car / -gar / -zar*) across ALL six persons**: Because *-ar* verbs now take *-e*, the stem consonant must change spelling before *e* to preserve its sound: **c → qu** (*buscar → busque, busques…*), **g → gu** (*llegar → llegue, lleguemos…*), **z → c** (*empezar → empiece, empecemos…*).\n" +
         "- **Boot verbs (*-ar* / *-er* vs *-ir*)**: *-ar* and *-er* stem-changers revert to the plain infinitive vowel in *nosotros* and *vosotros* (*pensar → piense, pensemos*; *poder → pueda, podamos*), whereas **-ir stem-changers** keep a single-vowel shift (*e→i* or *o→u*) in *nosotros/vosotros*: *dormir → duerma, **durmamos***; *preferir → prefiera, **prefiramos***.\n" +
         "- **The 6 DISHES Irregulars** (verbs whose *yo* form does NOT end in *-o*): *soy, estoy, doy, voy, sé, he/hay*.\n\n" +
@@ -78,7 +78,7 @@ export const guide: TopicGuide = {
         "Every regular, yo-go, -zco, and spelling-change verb passes through the 3-step Yo-Flip Machine; only the 6 DISHES verbs bypass it.",
       workedExamples: [
         {
-          title: "Edexcel Paper 2 Q3c Manipulation — Yo-Go & Spelling-Shift Subjunctives",
+          title: "Edexcel Paper 2 Q8 Manipulation — Yo-Go & Spelling-Shift Subjunctives",
           problem:
             "Put the bracketed verbs into the **present subjunctive**: (a) *Es importante que tú _______ (salir) temprano.* (b) *Espero que nosotros _______ (llegar) a tiempo.*",
           steps: [
@@ -166,7 +166,7 @@ export const guide: TopicGuide = {
         {
           title: "Choosing Indicative vs Subjunctive in Context",
           problem:
-            "Select and conjugate the right mood of **ser** (*él/ella*): (a) *Pienso que el cambio climático _______ grave.* (b) *No pienso que las redes sociales _______ malas si las usamos bien.*",
+            "Select and conjugate the right mood of **ser**: (a) *Pienso que el cambio climático _______ grave.* (b) *No pienso que las redes sociales _______ malas si las usamos bien.*",
           steps: [
             "In (a), **pienso que** is an affirmative opinion declaring certainty → use the **present indicative** of *ser* (singular *el cambio climático*) = **es**.",
             "In (b), **no pienso que** negates the belief, triggering doubt → use the **present subjunctive** of *ser* (plural *las redes sociales*) = **sean**.",
@@ -367,7 +367,7 @@ export const guide: TopicGuide = {
         "| **Recipient**: *Compré flores **para** mi abuela.* | **Exchange / Money**: *Pagué veinte euros **por** la camiseta.* |\n" +
         "| **Destination**: *El tren sale **para** Sevilla.* | **Through / Along / Area**: *Paseamos **por** el casco antiguo.* |\n" +
         "| **Deadline**: *El ensayo es **para** el viernes.* | **Duration / Time of day**: *Estudié **por** dos horas / **por** la mañana.* |\n" +
-        "| **Personal opinion**: ***Para** mí, el deporte es vital.* | **Means / Idioms**: ***por** avión, **por** correo, **por** desgracia, **por** ejemplo, **por** fin.* |\n\n" +
+        "| **Personal opinion**: ***Para** mí, el deporte es vital.* | **Means / Idioms**: ***por** teléfono, **por** correo, **por** desgracia, **por** ejemplo, **por** fin.* |\n\n" +
         "- **Zero-preposition verbs** (NEVER add *por/para*!): **buscar** (*busco trabajo* = I look for a job), **pedir** (*pido ayuda* = I ask for help), **esperar** (*espero el autobús* = I wait for the bus), **pagar** + item (*pago la cuenta* = I pay for the bill).\n\n" +
         "### 2. High-Frequency Confusable Verb Pairs\n\n" +
         "- **Ser (DOCTOR)** vs **Estar (PLACE)**:\n" +
@@ -567,8 +567,8 @@ export const guide: TopicGuide = {
       },
     ],
     examMistakes: [
-      "**Paper 2 Question 3c (Grammar Gap-Fill)**: Seeing *No pienso que los exámenes ___ (ser) fáciles* and writing *son* instead of **sean** — check BOTH negation (*no pienso*) AND plural subject agreement (*los exámenes → sean*)!",
-      "**Paper 2 Question 3c Accent Marks**: Writing *de* or *este* without accents when the prompt requires the present subjunctive of *dar* (**dé**) or *estar* (**esté**) — in auto-marked & Edexcel grammar items, missing accents change the word entirely.",
+      "**Paper 2 Question 8 (Grammar Gap-Fill)**: Seeing *No pienso que los exámenes ___ (ser) fáciles* and writing *son* instead of **sean** — check BOTH negation (*no pienso*) AND plural subject agreement (*los exámenes → sean*)!",
+      "**Paper 2 Question 8 Accent Marks**: Writing *de* or *este* without accents when the prompt requires the present subjunctive of *dar* (**dé**) or *estar* (**esté**) — in auto-marked & Edexcel grammar items, missing accents change the word entirely.",
       "**Paper 2 Question 6 (60–75w) & Question 7 (130–150w)**: Forgetting to change the subject after *quiero que / para que* (*Quiero que voy* ❌ instead of *Quiero ir* ✅ for same subject, or *Mis padres quieren que vaya* ✅ for different subjects).",
       "**Paper 2 Question 7 Top-Band Checklist**: Writing 140 accurate words using only *pero*, *porque*, and indicative tenses — swap one *porque* for **dado que**, one *pero* for **sin embargo**, add **Es imprescindible que + subjunctive**, and finish with **Si pudiera…, + conditional** to lock in top-band Linguistic Knowledge!",
       "**Paper 1 Listening Inference**: Hearing *No creo que vayamos al concierto* or *Iremos a menos que llueva* and ticking 'They are definitely going' — listen carefully for negative opinion triggers (*no creo, dudo*) and *a menos que* ('unless')!",
@@ -604,7 +604,7 @@ export const guide: TopicGuide = {
       {
         title: "¡Que tengas un buen viaje! — Everyday Wishes in Spain & Latin America",
         detail:
-          "Whenever someone sneezes (*¡Que te mejores!*), boards a train (*¡Que tengas buen viaje!*), or sits down to eat (*¡Que aproveche!*), Spanish drops the opening *[Espero] que…* and uses a standalone present subjunctive!",
+          "Whenever someone is ill (*¡Que te mejores!*), boards a train (*¡Que tengas buen viaje!*), or sits down to eat (*¡Que aproveche!*), Spanish drops the opening *[Espero] que…* and uses a standalone present subjunctive!",
         emoji: "🚄",
       },
       {

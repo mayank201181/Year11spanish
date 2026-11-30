@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   hook:
     "Why does one tiny word — *no* — flip *creo que es verdad* into *no creo que sea verdad*, and how can three subjunctive sentences catapult your Edexcel Paper 2 essay straight into the top mark band?",
   didYouKnow: [
-    "The word **ojalá** comes directly from Arabic *inshā' Allāh* ('God willing'), absorbed into Spanish during nearly eight centuries of Al-Andalus (711–1492) — which is why it ALWAYS expresses a wish and ALWAYS triggers the subjunctive!",
+    "The word **ojalá** comes from Andalusi Arabic *law shā' Allāh* ('if God wills'), absorbed into Spanish during nearly eight centuries of Al-Andalus (711–1492) — which is why it ALWAYS expresses a wish and ALWAYS triggers the subjunctive!",
     "Spanish actually has **two completely interchangeable imperfect subjunctive sets**: *-ra* (*tuviera, fuera, pudiera*) from the Latin pluperfect indicative, and *-se* (*tuviese, fuese, pudiese*) from the Latin pluperfect subjunctive. Edexcel 4SP0 accepts both 100% equally!",
     "In the official Pearson Edexcel 4SP0 Paper 2 Question 7 mark scheme (Linguistic Knowledge & Accuracy), examiners explicitly reward 'complex structures' — a single accurate *si tuviera… haría…* clause plus a future *cuando + subjunctive* sentence signals top-band mastery immediately.",
     "Why can't Spanish say **le lo di**? In medieval Castilian, Latin *illi illum* evolved phonetically into *ge lo* and then *se lo* to avoid the awkward tongue-twister of two consecutive *l-* syllables — a rule that still governs every double object pronoun today!",
@@ -30,7 +30,7 @@ export const extras: TopicExtras = {
       materials: ["12 index cards", "Two coloured pens (blue = Indicative, gold = Subjunctive)"],
       steps: [
         "Write 6 affirmative certainty triggers in blue (*Creo que, Pienso que, Es verdad que, Está claro que, Sé que, Es evidente que*) and 6 WEIRDO/negated triggers in gold (*No creo que, Dudo que, Es importante que, Quiero que, Para que, Antes de que*).",
-        "Shuffle the deck face-down and pick a base statement, e.g. *Vanishree saca buenas notas / tiene tiempo / va a Madrid / sabe la respuesta*.",
+        "Shuffle the deck face-down and pick a base statement, e.g. *Lucía saca buenas notas / tiene tiempo / va a Madrid / sabe la respuesta*.",
         "Flip one card every 5 seconds and say the complete sentence aloud, switching instantly between indicative (*Creo que va a Madrid*) and subjunctive (*No creo que vaya a Madrid*).",
       ],
       maths:

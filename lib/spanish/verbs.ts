@@ -337,6 +337,7 @@ const DEFS: VerbDef[] = [
     topics: ["world-around-us", "education-and-employment"],
   }),
   d("soler", "to usually (do)", "usually do|usually did|usually done", {
+    s3: "usually does",
     stem: "o-ue",
     topics: ["personal-life-relationships", "past-future-tenses"],
   }),

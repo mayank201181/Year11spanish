@@ -249,7 +249,7 @@ export const guide: TopicGuide = {
         '<text x="310" y="32" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Narrating Las Prácticas Laborales: Two Past Tenses Together</text>' +
         '<rect x="24" y="48" width="572" height="68" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="6,3"/>' +
         '<text x="42" y="69" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0369a1">IMPERFECT = Ongoing Backdrop, Routine &amp; Descriptions (-aba / -ía, era, iba)</text>' +
-        '<text x="42" y="89" font-family="sans-serif" font-size="11" fill="#0f172a">~~~~~~~~~~~~~~~~  Mi jefe era amable · La tienda estaba ocupada · Trabajaba ocho horas  ~~~~~~~~~~~~~~~~</text>' +
+        '<text x="42" y="89" font-family="sans-serif" font-size="11" fill="#0f172a">~~~~~~~~~~~~~~~~  Mi jefe era amable · La tienda estaba llena · Trabajaba ocho horas  ~~~~~~~~~~~~~~~~</text>' +
         '<text x="42" y="106" font-family="sans-serif" font-size="10" fill="#475569">Answers: What was it like? What were you doing regularly during the week?</text>' +
         '<rect x="24" y="128" width="572" height="70" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="1.5"/>' +
         '<text x="42" y="149" font-family="sans-serif" font-size="12" font-weight="bold" fill="#9d174d">PRETERITE = Single Completed Actions, Bounded Duration &amp; Final Verdict</text>' +
@@ -340,7 +340,7 @@ export const guide: TopicGuide = {
       whyItWorks:
         "Spanish treats an unmodified profession after *ser* almost like an adjective classifying what category you belong to (*es médico* ≈ *es alto*). Once you add a descriptive adjective (*una médica excelente*), the noun becomes an individualised person ('one excellent doctor'), restoring *un/una*.",
       strategies: [
-        "Check gender agreement across the whole sentence: if Vanishree writes in the first person feminine, match *Me considero una persona **trabajadora** y **organizada**, y quiero ser **ingeniera***.",
+        "Check gender agreement across the whole sentence: if you write in the first person feminine, match *Me considero una persona **trabajadora** y **organizada**, y quiero ser **ingeniera***.",
         "Remember the dieresis (**ü**) in **bilingüe**: without the two dots, *gue* sounds hard like *guerra*; **güe** pronounces the *u*!",
       ],
       thinkDeeper:
