@@ -156,9 +156,9 @@ function RelationshipWorkbench() {
   const agreedAdj = trait.forms[formKey];
 
   const speakerSubject =
-    speaker === "yo" ? "Yo" : speaker === "nosotros" ? "Mi primo y yo" : "Vanishree";
+    speaker === "yo" ? "Yo" : speaker === "nosotros" ? "Mi primo y yo" : "Mi amigo";
   const speakerEn =
-    speaker === "yo" ? "I" : speaker === "nosotros" ? "My cousin and I" : "Vanishree";
+    speaker === "yo" ? "I" : speaker === "nosotros" ? "My cousin and I" : "My friend";
 
   let verbChunk = "";
   let prepChunk = "";
@@ -284,7 +284,7 @@ function RelationshipWorkbench() {
               options={[
                 { value: "yo", label: "Yo" },
                 { value: "nosotros", label: "Mi primo y yo" },
-                { value: "él", label: "Vanishree" },
+                { value: "él", label: "Mi amigo" },
               ]}
             />
           </div>

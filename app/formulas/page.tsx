@@ -31,7 +31,7 @@ const PAPER_BLUEPRINT = [
   },
   {
     paper: "Paper 2: Reading, Writing & Grammar (50% · 1h 45m)",
-    wins: "Q6 (60–75w): hit all 4 bullet points cleanly. Q7 (130–150w): weave 3+ time frames, 2 subjunctive triggers (*es imprescindible que*, *cuando sea mayor*), *si tuviera… haría…*, and varied opinions. Q8: check person, tense & written accents!",
+    wins: "Q6 (60–75w): use every one of the words given in the box. Q7 (130–150w): cover all 4 bullet points and weave 3+ time frames, 2 subjunctive triggers (*es imprescindible que*, *cuando sea mayor*), *si tuviera… haría…*, and varied opinions. Q8: check person, tense & written accents!",
     trap: "Writing *me gusta jugando*, *soy 16 años*, *la problema*, *buscar para*, or dropping the accent on *habló / estudió* in Q8.",
   },
   {

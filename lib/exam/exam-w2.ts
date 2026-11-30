@@ -333,7 +333,7 @@ export const paper: ExamPaper = {
       marks: 4,
       strategy: "Combine present admiration + childhood background + preterite achievements + personal impact",
       question:
-        "Paper 3 Conversation / Paper 2 Q7 Task (90–110 words in Spanish): Write about **a person you admire (a family member, athlete, scientist or activist)**. Cover ALL FOUR bullet points in Spanish:\n\n1. Who this person is and what qualities make them special (present tense, remember personal *a*!).\n2. What difficulties they faced earlier in life (imperfect).\n3. One major achievement they accomplished (preterite).\n4. How they inspire your own goals for the future.",
+        "Paper 3 Conversation / Paper 2 Q7-style practice (90–110 words here; the real Q7 asks for 130–150 words): Write about **a person you admire (a family member, athlete, scientist or activist)**. Cover ALL FOUR bullet points in Spanish:\n\n1. Who this person is and what qualities make them special (present tense, remember personal *a*!).\n2. What difficulties they faced earlier in life (imperfect).\n3. One major achievement they accomplished (preterite).\n4. How they inspire your own goals for the future.",
       hints: [
         "Start with *La persona a quien más admiro es…* or *Admiro muchísimo a…* + adjectives (*trabajadora, valiente, solidario*).",
         "Contrast imperfect background (*cuando era joven no tenía recursos*) with preterite triumph (*fundó, ganó, logró*) and future inspiration (*me inspira a luchar por…*).",
@@ -565,7 +565,7 @@ export const paper: ExamPaper = {
       marks: 4,
       strategy: "Duration idiom + past tournament + review opinion + future fitness goal",
       question:
-        "Edexcel Paper 2 Q7 / Paper 3 Conversation Topic (90–120 words in Spanish): Write about **sport, leisure and staying healthy during exam year**. Cover ALL FOUR points in Spanish:\n\n1. How long you have been doing a sport or hobby (use an idiomatic Spanish duration structure).\n2. A memorable match, concert or film you went to recently (past tense + review adjective).\n3. Why balancing leisure and study is vital for Year 11 students.\n4. A new sport or cultural activity you would try if you had more time.",
+        "Edexcel Paper 2 Q7-style practice / Paper 3 Conversation Topic (90–120 words here; the real Q7 asks for 130–150 words): Write about **sport, leisure and staying healthy during exam year**. Cover ALL FOUR points in Spanish:\n\n1. How long you have been doing a sport or hobby (use an idiomatic Spanish duration structure).\n2. A memorable match, concert or film you went to recently (past tense + review adjective).\n3. Why balancing leisure and study is vital for Year 11 students.\n4. A new sport or cultural activity you would try if you had more time.",
       hints: [
         "Open with *Llevo cinco años jugando al bádminton* or *Toco el piano desde hace seis años*.",
         "Use a vivid review adjective (*inolvidable, emocionante, conmovedora*), a WEIRDO phrase (*es esencial que descansemos*), and *Si tuviera más tiempo, probaría…*.",

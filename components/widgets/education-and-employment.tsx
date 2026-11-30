@@ -143,7 +143,7 @@ function SchoolRulesTransformer() {
         : `In my school one must (${action.inf}) …`;
     grammarRule = "Impersonal modal (NO 'que') → BARE INFINITIVE directly";
     examTrap = `Never write "${opener.toLowerCase()} para ${action.inf}" or use an -ndo gerund!`;
-    gradeTag = "Solid Core / Higher";
+    gradeTag = "Solid Core";
   } else if (mode === "subjunctive") {
     const opener =
       action.polarity === "ban"
@@ -325,7 +325,7 @@ const SCENARIOS: readonly ScenarioSpec[] = [
         esF: "El año que viene voy a estudiar ciencias y luego quiero ir a la universidad.",
         esM: "El año que viene voy a estudiar ciencias y luego quiero ir a la universidad.",
         en: "Next year I am going to study sciences and afterwards I want to go to university.",
-        bandLabel: "Band 3 (Safe Foundation)",
+        bandLabel: "Band 3 (Safe)",
         features: ["Near future (voy a estudiar)", "quiero + infinitive"],
         pitfallAvoided: "Uses la universidad (never el colegio for university!).",
       },
@@ -333,7 +333,7 @@ const SCENARIOS: readonly ScenarioSpec[] = [
         esF: "El curso próximo seguiré estudiando el bachillerato porque espero solicitar una plaza en la universidad.",
         esM: "El curso próximo seguiré estudiando el bachillerato porque espero solicitar una plaza en la universidad.",
         en: "Next academic year I will carry on studying Sixth Form because I hope to apply for a place at university.",
-        bandLabel: "Band 4 (Strong Higher)",
+        bandLabel: "Band 4 (Strong)",
         features: [
           "Simple future + seguir + gerund (seguiré estudiando)",
           "espero + infinitive (same subject)",

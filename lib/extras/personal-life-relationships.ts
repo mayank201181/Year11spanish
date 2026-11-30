@@ -21,7 +21,7 @@ export const extras: TopicExtras = {
         "Play back your recording and listen specifically for **personal *a*** (*admiro a*), singular *mi familia es…*, and final preterite stress (*superó*).",
       ],
       maths:
-        "Practises Edexcel Paper 3 Part B/C spontaneous multi-tense fluency while locking in personal *a*, *llevarse bien con*, Imperfect vs Preterite aspect, and *soñar con + infinitive*.",
+        "Practises Edexcel Paper 3 Task B/C spontaneous multi-tense fluency while locking in personal *a*, *llevarse bien con*, Imperfect vs Preterite aspect, and *soñar con + infinitive*.",
     },
     {
       title: "Known Friend vs Ideal Friend Mood Flip",

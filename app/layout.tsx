@@ -10,7 +10,7 @@ const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: 
 export const metadata: Metadata = {
   title: { default: "Year 11 IGCSE Spanish (4SP1)", template: "%s · Year 11 IGCSE Spanish (4SP1)" },
   description:
-    "Pearson Edexcel International GCSE Spanish (4SP1) study guide & question bank for Vanishree — AoPS discovery lessons, 850+ audio vocab items, Grade-9 marks-savers, 8-tense drills, mock exams & narrated sitcoms.",
+    "Pearson Edexcel International GCSE Spanish (4SP1) study guide & question bank — AoPS discovery lessons, 850+ audio vocab items, Grade-9 marks-savers, 8-tense drills, mock exams & narrated sitcoms.",
   applicationName: "IGCSE Spanish 4SP1",
   appleWebApp: { capable: true, statusBarStyle: "default", title: "IGCSE Spanish" },
   formatDetection: { telephone: false },

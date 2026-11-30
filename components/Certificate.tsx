@@ -357,9 +357,9 @@ export interface CertificateProps {
 export function Certificate({ kind, topic, summaries }: CertificateProps) {
   const { data, activeProfile, mode } = useStore();
   const nameId = useId();
-  const [name, setName] = useState(() => activeProfile?.name ?? "Vanishree");
+  const [name, setName] = useState(() => activeProfile?.name ?? "");
   const [date] = useState(() => new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }));
-  const printedName = name.trim() || activeProfile?.name || "Vanishree";
+  const printedName = name.trim() || activeProfile?.name || "IGCSE student";
 
   const rows: Row[] = useMemo(
     () =>

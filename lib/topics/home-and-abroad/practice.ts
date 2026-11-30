@@ -871,7 +871,7 @@ export const practice: TopicPractice = {
           guideRef: "festivals-and-customs",
           marks: 4,
           question:
-            "Edexcel Paper 2 Q7 / Paper 3 Topic Conversation Response (in **Spanish**).\nWrite a structured 90–120 word paragraph in **Spanish** about a famous Hispanic festival. Include all four elements:\n- name of a Hispanic festival, where and when it happens (using passive **se**)\n- two traditional customs or events spectators witness during the celebration\n- a past experience (real or imagined) of attending a festival\n- a balanced evaluation (one advantage AND one drawback of big street festivals)",
+            "Edexcel Paper 2 Q7-style practice (shorter than the real 130–150-word Q7) / Paper 3 Topic Conversation Response (in **Spanish**).\nWrite a structured 90–120 word paragraph in **Spanish** about a famous Hispanic festival. Include all four elements:\n- name of a Hispanic festival, where and when it happens (using passive **se**)\n- two traditional customs or events spectators witness during the celebration\n- a past experience (real or imagined) of attending a festival\n- a balanced evaluation (one advantage AND one drawback of big street festivals)",
           hints: [
             "Open with passive *se*: **Las Fallas se celebran en marzo en Valencia…** (or *El Día de los Muertos se celebra…*).",
             "Add plural passive *se* customs (*se queman monumentos, se tiran fuegos artificiales*) and Preterite **asistí a…**",

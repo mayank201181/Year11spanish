@@ -727,7 +727,7 @@ export const drills: Drill[] = [
       if (choice === 2) {
         const pp = rng.pick(RESTAURANT_PEDIR_PREGUNTAR);
         return {
-          prompt: `Paper 2 Q8 Precision — fill the gap (${pp.tenseNote}) choosing between **pedir** and **preguntar**:\n\n*${pp.sentence}*\n\n(Write ONLY the missing verb.)`,
+          prompt: `Paper 2 Verb Precision — fill the gap (${pp.tenseNote}) choosing between **pedir** and **preguntar**:\n\n*${pp.sentence}*\n\n(Write ONLY the missing verb.)`,
           answer: { type: "text", accept: pp.ans, display: pp.display },
           traps: [{ spec: { type: "text", accept: [pp.trap] }, feedback: pp.why }],
           hint: "Mind both verb choice (*pedir* = object/order vs *preguntar* = question) AND *-ir* sandal shift (*pidió / pidieron*).",
