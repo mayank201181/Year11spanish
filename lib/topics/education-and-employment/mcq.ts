@@ -55,7 +55,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Choose the grammatically accurate superlative for: **'Chemistry is the hardest subject in my school.'**",
         options: [
-          "La química es la asignatura más difícil en mi instituto.",
+          "La química es la asignatura la más difícil de mi instituto.",
           "La química es la asignatura más difícil que mi instituto.",
           "La química es la asignatura más difícil de mi instituto.",
           "La química es más difícil asignatura de mi instituto.",
@@ -66,7 +66,7 @@ export const mcqPapers: Paper[] = [
           "How does Spanish translate 'in' after a superlative — *en*, *que*, or *de*?",
         ],
         explanation:
-          "**La química es la asignatura más difícil de mi instituto** is right: Spanish places *más difícil* after *la asignatura* and ALWAYS uses **de** (never *en* or *que*) for 'in' after a superlative.",
+          "**La química es la asignatura más difícil de mi instituto** is right: Spanish places *más difícil* after *la asignatura* and uses **de** (never *que*, and with only one article before the noun) for 'in' after a superlative.",
       },
       {
         id: "education-and-employment-m1-q04",
@@ -504,7 +504,7 @@ export const mcqPapers: Paper[] = [
           "Choose the grammatically correct sentence when **'I'** is the subject of both 'hope' and 'get a scholarship':",
         options: [
           "Espero conseguir una beca el año que viene.",
-          "Espero que consiga una beca el año que viene.",
+          "Espero que consigo una beca el año que viene.",
           "Espero consiguiendo una beca el año que viene.",
           "Espero a consigo una beca el año que viene.",
         ],
@@ -514,7 +514,7 @@ export const mcqPapers: Paper[] = [
           "Same subject = *esperar + bare infinitive* (only use *espero que + subjunctive* when the subject changes!).",
         ],
         explanation:
-          "**Espero conseguir una beca el año que viene** is right: when there is **no change of subject**, *esperar* takes the **infinitive** directly (*espero conseguir*), not *que + subjunctive*.",
+          "**Espero conseguir una beca el año que viene** is right: when there is **no change of subject**, *esperar* takes the **infinitive** directly (*espero conseguir*), not *que* + a conjugated verb.",
       },
       {
         id: "education-and-employment-m2-q05",
@@ -1397,7 +1397,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "school-life-and-facilities",
         question:
-          "Complete the superlative accurately: *El laboratorio de química es la instalación más moderna _______ colegio.*",
+          "Complete the superlative with the correct form of **de + el**: *El laboratorio de química es la instalación más moderna _______ colegio.*",
         options: [
           "del",
           "en el",
@@ -1406,11 +1406,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "After a Spanish superlative, 'in' is ALWAYS translated by **de**, never *en*.",
+          "After a Spanish superlative, 'in' is normally translated by **de**.",
           "What mandatory contraction happens when **de** sits immediately before masculine singular **el**?",
         ],
         explanation:
-          "**del** is required because Spanish superlatives take **de** (never *en*), and **de + el** MUST contract to **del** (*del colegio*). Writing uncontracted *de el* or Anglicised *en el* are classic Paper 2 writing mark-losers.",
+          "**del** is required because Spanish superlatives normally take **de**, and **de + el** MUST contract to **del** (*del colegio*). Writing uncontracted *de el* or Anglicised *en el* are classic Paper 2 writing mark-losers.",
       },
       {
         id: "education-and-employment-m4-q07",
@@ -2522,7 +2522,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "part-time-jobs-and-work-experience",
         question:
-          "Complete with the **preterite** (*yo*) of **atender** plus any required preposition: *Durante mis prácticas en el hotel, el lunes _______ veinte turistas internacionales.*",
+          "Complete with the **preterite** (*yo*) of **atender** plus any required preposition: *Durante mis prácticas en el hotel, el lunes _______ los veinte turistas del grupo internacional.*",
         options: [
           "atendí a",
           "atiendí a",

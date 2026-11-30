@@ -1,8 +1,8 @@
 # Sitcom episodes — "¡Rumbo al Nueve!"
 
-Animated, voiced, bilingual sitcom (one episode per Year 11 IGCSE Spanish `4SP0` topic) rendered to MP4.
+Animated, voiced, bilingual sitcom (one episode per Year 11 IGCSE Spanish `4SP1` topic) rendered to MP4.
 A spin-off of the Maths app's "Totally Raotional": Pablo (from Sevilla) returns to help Vani and Dad
-prepare for Pearson Edexcel IGCSE Spanish (`4SP0`) alongside Lola, his sharp-tongued Sevillian examiner parrot.
+prepare for Pearson Edexcel IGCSE Spanish (`4SP1`) alongside Lola, his sharp-tongued Sevillian examiner parrot.
 
 | id | who | voice (Kokoro) | notes |
 |---|---|---|---|

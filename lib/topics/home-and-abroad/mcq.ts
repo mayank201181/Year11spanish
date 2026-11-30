@@ -359,7 +359,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Like *buscar*, the verbs **esperar** ('to wait for') and **pagar** ('to pay for') already include 'for' inside the verb.",
-          "Check every preposition: *pagar* takes the thing paid for as a direct object, with no *de*, *por* or *para*.",
+          "Check every preposition: *pagar* takes the thing paid for as a direct object, with no *de* or *para* (*pagar por* also exists, but the direct object is the safe exam choice).",
         ],
         explanation:
           "**Esperamos el autocar y pagamos la habitación doble en recepción** takes direct objects with no extra preposition. A very common IGCSE trap is inserting English-style *por* or *para* after *esperar* and *pagar* (*esperamos por / pagamos para*).",
@@ -1784,15 +1784,15 @@ export const mcqPapers: Paper[] = [
           "de la noche … por la tarde",
           "por la noche … en la tarde",
           "en la noche … de la tarde",
-          "de la noche … en la tarde",
+          "de la noche … de la tarde",
         ],
         answerIndex: 0,
         hints: [
           "After a specific clock hour (*a las nueve*), Spanish uses **de** (*de la noche*).",
-          "For a general part of the day with no clock hour, standard Edexcel Spanish uses **por** (*por la tarde*), never *en*!",
+          "For a general part of the day with no clock hour, standard Edexcel Spanish uses **por** (*por la tarde*), never *de*!",
         ],
         explanation:
-          "**A las nueve de la noche** uses **de** after a specific hour, while **por la tarde** uses **por** for a general part of the day. Writing *en la tarde* or *en la noche* is an English calque (*in the afternoon*) that drops accuracy marks.",
+          "**A las nueve de la noche** uses **de** after a specific hour, while **por la tarde** uses **por** for a general part of the day. Latin American Spanish also says *en la tarde*, but *de la tarde* is only possible straight after a clock hour.",
       },
       {
         id: "home-and-abroad-m5-q04",
@@ -2511,7 +2511,7 @@ export const mcqPapers: Paper[] = [
           "Si pudiera elegir cualquier hotel en España, me alojaría en el Parador de Granada.",
           "Si podría elegir cualquier hotel en España, me alojaría en el Parador de Granada.",
           "Si pueda elegir cualquier hotel en España, me alojaré en el Parador de Granada.",
-          "Si pudiera elegir cualquier hotel en España, alojaría en el Parador de Granada.",
+          "Si pudiera elegir cualquier hotel en España, me alojaré en el Parador de Granada.",
         ],
         answerIndex: 0,
         hints: [
@@ -2520,7 +2520,7 @@ export const mcqPapers: Paper[] = [
           "Don't forget that **alojarse** ('to stay') is reflexive and needs **me**!",
         ],
         explanation:
-          "**Si pudiera … me alojaría** pairs Imperfect Subjunctive *pudiera* with reflexive Conditional *me alojaría*. Candidates frequently write *Si podría…* (English calque) or drop the reflexive pronoun *me* before *alojaría*.",
+          "**Si pudiera … me alojaría** pairs Imperfect Subjunctive *pudiera* with reflexive Conditional *me alojaría*. Candidates frequently write *Si podría…* (English calque) or slip into the Future (*me alojaré*) in the main clause.",
       },
       {
         id: "home-and-abroad-m6-q18",

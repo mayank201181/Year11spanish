@@ -26,7 +26,7 @@ L("mum", "Area E asks how you stay healthy! [[Para llevar una vida sana, intento
   boardClear=True, board="[[llevar una vida sana · dieta equilibrada]]")
 L("vani", "Talk about avoiding unhealthy habits too! [[Evito comer comida basura y bebidas azucaradas porque contienen demasiada grasa y azúcar.]]", mood="happy", shot="close",
   board="[[evitar + inf. · la comida basura]]")
-L("pablo", "In Higher reading and writing, you also debate smoking, alcohol and exam stress!", mood="teach", shot="close")
+L("pablo", "In Paper Two reading and writing, you also debate smoking, alcohol and exam stress!", mood="teach", shot="close")
 L("pablo", "[[Fumar perjudica gravemente la salud, mancha los dientes y causa enfermedades pulmonares.]]", mood="worried", shot="close",
   board="[[perjudicar la salud]] = harm health")
 L("vani", "[[Cuando estoy estresada por los exámenes, hago yoga o salgo a caminar al aire libre para desconectar y despejar la mente.]]", mood="determined", shot="close",
@@ -49,7 +49,7 @@ L("vani", "[[La banda sonora era impresionante y los efectos especiales fueron e
 
 # ---------------- ACT 3: EATING OUT & RESTAURANT COMPLAINTS ----------------
 scene("hawker", [("uncle", 1000), ("dad", 280), ("mum", 600)], caption="TAPAS NIGHT · Ordering & Complaining")
-L("mum", "Let's practise a Paper Three restaurant role play! [[De primer plato voy a tomar la sopa de marisco, de segundo plato el pollo asado, y de postre el flan casero.]]", mood="happy", shot="close",
+L("mum", "Let's practise a restaurant role play! [[De primer plato voy a tomar la sopa de marisco, de segundo plato el pollo asado, y de postre el flan casero.]]", mood="happy", shot="close",
   boardClear=True, board="[[de primer plato · de segundo · de postre]]")
 L("uncle", "Any allergies or problems at the table?", mood="neutral", shot="close")
 L("dad", "Yes! [[¡Soy alérgico a los frutos secos, el tenedor está sucio y la sopa está fría!]] Wait — wait — earlier I nearly said la sopa es fría!", mood="annoyed", shot="close", prop="plate")
@@ -60,7 +60,7 @@ L("lola", "Good save! [[La sopa es fría]] means soup is inherently cold by natu
 # ---------------- EXAMINER GRADE-9 TRAP ----------------
 card("EXAMINER GRADE-9 TRAP", "'Pedir' vs 'Preguntar' — the classic restaurant trap!", 2.8)
 scene("classroom", [("teacher", 280), ("dad", 600), ("vani", 920)], caption="SEÑOR GARCÍA'S EXAM CLINIC")
-L("teacher", "In Paper Two Q Three C and Paper Three role plays, students always write: Pregunté por la cuenta y pregunté una paella.", mood="worried", shot="close",
+L("teacher", "In Paper Two Question Seven and Paper Three conversations, students always write: Pregunté por la cuenta y pregunté una paella.", mood="worried", shot="close",
   boardClear=True, board="Trap: preguntar vs pedir")
 L("vani", "Because English uses 'ask' for both! In Spanish, [[preguntar]] is ONLY to ask a question for information: [[Pregunté a qué hora cerraba el restaurante]].", mood="teach", shot="close",
   board="[[preguntar]] = ask a question (info)")

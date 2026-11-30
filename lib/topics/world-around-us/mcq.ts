@@ -180,7 +180,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "global-and-social-issues",
         question:
-          "Complete the sentence accurately: *«En mi ciudad, me _______ muchísimo el paro juvenil y la falta de vivienda.»*",
+          "Complete the sentence accurately: *«En mi ciudad, el paro juvenil y la falta de vivienda me _______ muchísimo.»*",
         options: [
           "preocupan",
           "preocupa",
@@ -193,7 +193,7 @@ export const mcqPapers: Paper[] = [
           "Look at the compound subject *el paro juvenil y la falta de vivienda* — two things together make a plural subject!",
         ],
         explanation:
-          "**preocupan** agrees with the plural compound subject (*el paro juvenil y la falta de vivienda*). *Preocupa* is only for a single noun or clause, and *preocupo* would make *yo* the subject (*me preocupo* = 'I get worried', which needs *por*).",
+          "**preocupan** agrees with the plural compound subject (*el paro juvenil y la falta de vivienda*). *Preocupa* would fit a single noun or clause, and *preocupo* would make *yo* the subject (*me preocupo* = 'I get worried', which needs *por*).",
       },
       {
         id: "world-around-us-m1-q10",
@@ -1503,7 +1503,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "global-and-social-issues",
         question:
-          "Complete the social-issue opinion with accurate *gustar*-type agreement: *«En nuestra sociedad, me _______ muchísimo el racismo y la discriminación.»*",
+          "Complete the social-issue opinion with accurate *gustar*-type agreement: *«En nuestra sociedad, el racismo y la discriminación me _______ muchísimo.»*",
         options: [
           "molesto",
           "molestas",
@@ -1994,7 +1994,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Which Spanish sentence accurately translates **'My family sponsors a girl in Colombia'**?",
         options: [
-          "Mi familia apadrina una niña en Colombia.",
+          "Mi familia apadrina de una niña en Colombia.",
           "Mi familia apadrina para una niña en Colombia.",
           "Mi familia recauda a una niña en Colombia.",
           "Mi familia apadrina a una niña en Colombia.",
@@ -2005,7 +2005,7 @@ export const mcqPapers: Paper[] = [
           "Second check the direct object *una niña*: because she is a specific person, *apadrinar* MUST be followed by the **personal *a***!",
         ],
         explanation:
-          "**Mi familia apadrina a una niña en Colombia.** combines the exact verb *apadrinar* ('to sponsor') with the mandatory personal *a* before a human direct object (*a una niña*). Dropping *a* (*apadrina una niña*) or inserting *para* (*apadrina para*) are common translation errors, while *recaudar* is for raising money, not sponsoring a child.",
+          "**Mi familia apadrina a una niña en Colombia.** combines the exact verb *apadrinar* ('to sponsor') with the mandatory personal *a* before a human direct object (*a una niña*). Inserting *de* (*apadrina de una niña*) or *para* (*apadrina para*) are common translation errors, while *recaudar* is for raising money, not sponsoring a child.",
       },
       {
         id: "world-around-us-m5-q15",

@@ -540,15 +540,15 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "pronouns-por-para-ser-estar",
         question:
-          "Select the accurate verb for *¿Tú _______ nadar en el mar, o prefieres la piscina?*",
+          "Select the accurate single-word verb for *¿Tú _______ nadar en el mar, o prefieres la piscina?*",
         options: ["conoces", "sabes cómo", "pides", "sabes"],
         answerIndex: 3,
         hints: [
           "How does Spanish express 'know how to + verb'?",
-          "Use **saber + infinitive** directly — never add *cómo* and never use *conocer*!",
+          "Use **saber + infinitive** directly — no *cómo* is needed for a skill, and never use *conocer*!",
         ],
         explanation:
-          "**sabes** (*¿Tú sabes nadar…?*) uses *saber + infinitive* to express a learned skill. *sabes cómo nadar* is an anglicism, and *conoces* is only for people/places.",
+          "**sabes** (*¿Tú sabes nadar…?*) uses *saber + infinitive* to express a learned skill. *sabes cómo nadar* would ask about the method rather than the skill, and *conoces* is only for people/places.",
       },
       {
         id: "subjunctive-grade9-m2-q14",
@@ -1497,7 +1497,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "cuando-and-time-clauses",
         question:
-          "Same subject again! Choose the accurate ending for *Entreno cuatro días a la semana _______ mi resistencia física* ('in order to improve my stamina').",
+          "Same subject again! Choose the accurate ending for *Entreno cuatro días a la semana _______ mis marcas personales* ('in order to improve my personal bests').",
         options: [
           "para que mejore",
           "para que mejoro",
@@ -1506,7 +1506,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Who trains (*yo*) and who wants to improve stamina (*yo*)? Same subject!",
+          "Who trains (*yo*) and who wants to improve those personal bests (*yo*)? Same subject!",
           "Purpose ('in order to') with the same subject uses **para + infinitive** (never *para que* and never *por + inf*!).",
         ],
         explanation:
@@ -1536,7 +1536,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Watch **aunque** with a **known present fact**! Which sentence accurately translates *'Although it is freezing cold today, we are going out for a walk'*?",
         options: [
-          "Aunque haga muchísimo frío hoy, salimos a pasear.",
+          "Aunque haría muchísimo frío hoy, salimos a pasear.",
           "Aunque hará muchísimo frío hoy, salimos a pasear.",
           "Aunque hiciera muchísimo frío hoy, salimos a pasear.",
           "Aunque hace muchísimo frío hoy, salimos a pasear.",
@@ -1547,7 +1547,7 @@ export const mcqPapers: Paper[] = [
           "Factual *aunque* ('although') takes the **indicative**!",
         ],
         explanation:
-          "**Aunque hace muchísimo frío hoy, salimos a pasear** uses indicative *hace* because the freezing cold today is a known fact ('although'). Using subjunctive *haga* changes the meaning to uncertain 'even if it should be cold'.",
+          "**Aunque hace muchísimo frío hoy, salimos a pasear** uses indicative *hace* because the freezing cold today is a known fact ('although'). Subjunctive *haga* is the usual choice for hypothetical 'even if it should be cold'.",
       },
       {
         id: "subjunctive-grade9-m5-q11",
@@ -1804,7 +1804,7 @@ export const mcqPapers: Paper[] = [
           "Remember also the contrast between *pedir* (requesting something) and *preguntar* (asking a question).",
         ],
         explanation:
-          "**Pedí ayuda y luego pagué la cena** omits *por/para* after both *pedir* and *pagar* + direct item (*por* only appears with a sum of money: *pagué 20 € por la cena*). Adding *por/para* translates English 'for' literally, and *preguntar* cannot mean 'to request'.",
+          "**Pedí ayuda y luego pagué la cena** omits *por/para* after both *pedir* and *pagar* + direct item (*pagar por* also exists, e.g. *pagué 20 € por la cena*, but *pedir por* and *pagar para* do not). Adding *por/para* translates English 'for' literally, and *preguntar* cannot mean 'to request'.",
       },
       {
         id: "subjunctive-grade9-m6-q06",

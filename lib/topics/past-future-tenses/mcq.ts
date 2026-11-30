@@ -624,17 +624,17 @@ export const mcqPapers: Paper[] = [
         guideRef: "grade9-verbal-idioms",
         question: "Translate idiomatically: '**We have been living** in Singapore for six years.'",
         options: [
-          "Hemos estado viviendo en Singapur por seis años.",
+          "Hemos estado vivir en Singapur por seis años.",
           "Llevamos seis años vivir en Singapur.",
           "Llevamos seis años viviendo en Singapur.",
           "Vivimos en Singapur hace seis años pasados.",
         ],
         answerIndex: 2,
         hints: [
-          "Avoid the word-for-word English calque *hemos estado viviendo*!",
+          "The most idiomatic Spanish structure here is built on *llevar*, not on *haber estado*.",
           "Check the formula **llevar (present) + time + gerund (-ando / -iendo)**.",
         ],
-        explanation: "**Llevamos seis años viviendo en Singapur.** uses *llevar* (*nosotros*) + duration + gerund (*viviendo*); *llevar* cannot take a bare infinitive (*vivir*), and *hemos estado viviendo por* is an unnatural calque.",
+        explanation: "**Llevamos seis años viviendo en Singapur.** uses *llevar* (*nosotros*) + duration + gerund (*viviendo*); *llevar* cannot take a bare infinitive (*vivir*), and *hemos estado vivir* wrongly puts an infinitive after *estar*.",
       },
       {
         id: "past-future-tenses-m3-q04",
@@ -642,7 +642,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "grade9-verbal-idioms",
         question: "Complete the equivalent duration structure with **desde hace**: *Mi primo _______ el violín desde hace ocho años.*",
-        options: ["ha tocado", "tocó", "tocando", "toca"],
+        options: ["tocará", "tocó", "tocando", "toca"],
         answerIndex: 3,
         hints: [
           "He started eight years ago and **still plays right now**.",
@@ -898,7 +898,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "*Soler* expresses recurring habits, so it works naturally in only TWO indicative tenses: Present (*suelo*) and Imperfect (*solía*).",
+          "*Soler* expresses recurring habits, so at IGCSE you meet it in TWO indicative tenses: Present (*suelo*) and Imperfect (*solía*).",
           "Avoid using *soler* in the Preterite or Future, and check what verb form must follow *soler*.",
           "Remember *soler* takes an **infinitive**, never a gerund!",
         ],

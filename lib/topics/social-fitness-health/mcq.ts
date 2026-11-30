@@ -437,18 +437,18 @@ export const mcqPapers: Paper[] = [
         question:
           "Which sentence expresses **'I have been swimming for eight years'** (and I still swim now) in natural Grade-9 Spanish?",
         options: [
-          "He estado nadando por ocho años.",
+          "He estado nadar por ocho años.",
           "Nadé desde hace ocho años.",
           "Llevo ocho años haciendo natación.",
           "Llevo ocho años hacer natación.",
         ],
         answerIndex: 2,
         hints: [
-          "Reject literal English *he estado -ndo por...*!",
+          "The most idiomatic structure is built on *llevar*, not on *haber estado*.",
           "Check the exact formula after *llevar + time*: does it take an infinitive or a gerund (*-ando / -iendo*)?",
         ],
         explanation:
-          "**Llevo ocho años haciendo natación** uses **llevar (present) + time + gerund** accurately. *Nadé* is preterite (clashing with *desde hace*), and *he estado nadando por...* is an Anglicism.",
+          "**Llevo ocho años haciendo natación** uses **llevar (present) + time + gerund** accurately. *Nadé* is preterite (clashing with *desde hace*), and *he estado nadar* wrongly puts an infinitive after *estar*.",
       },
       {
         id: "social-fitness-health-m2-q03",
@@ -722,7 +722,7 @@ export const mcqPapers: Paper[] = [
         question:
           "You want to ask a Spanish friend **'How long have you been doing athletics?'** Which question is grammatically accurate?",
         options: [
-          "¿Por cuánto tiempo has estado haciendo atletismo?",
+          "¿Por cuánto tiempo has estado hacer atletismo?",
           "¿Desde hace cuánto tiempo hiciste atletismo?",
           "¿Desde hace cuánto tiempo haces atletismo?",
           "¿Cuánto tiempo llevas hacer atletismo?",
@@ -730,10 +730,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "For an activity that started in the past and is still continuing now, Spanish uses the **present tense** with *desde hace*.",
-          "Remember *llevar* takes a gerund (*haciendo*), never an infinitive (*hacer*), and avoid literal *has estado haciendo por...*.",
+          "Remember *llevar* takes a gerund (*haciendo*), never an infinitive (*hacer*), and *estar* is never followed by an infinitive (*has estado hacer*).",
         ],
         explanation:
-          "**¿Desde hace cuánto tiempo haces atletismo?** pairs **desde hace cuánto tiempo** with the **present indicative** (*haces*) for an ongoing habit. Learners commonly fall into the English calque *por cuánto tiempo has estado haciendo...* or clash preterite *hiciste* with *desde hace*.",
+          "**¿Desde hace cuánto tiempo haces atletismo?** pairs **desde hace cuánto tiempo** with the **present indicative** (*haces*) for an ongoing habit. Learners commonly put an infinitive after *estar* (*has estado hacer*) or clash preterite *hiciste* with *desde hace*.",
       },
       {
         id: "social-fitness-health-m2-q18",

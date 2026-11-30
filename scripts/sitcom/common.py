@@ -1,4 +1,4 @@
-# Shared cast, season list and beat helpers for "¡Rumbo al Nueve!" — Year 11 IGCSE Spanish (4SP0).
+# Shared cast, season list and beat helpers for "¡Rumbo al Nueve!" — Year 11 IGCSE Spanish (4SP1).
 # build.py / lint_episode.py / asr.py exec this file, then the episode file, in one namespace.
 # Episode files set EP = dict(topic=..., logline=...) and call the helpers below.
 #
@@ -65,5 +65,5 @@ def title(dur=5.0):
 def end_card(dur=4.0):
     num = _ep()[0]
     nxt = next((r for r in SEASON if r[0] == num + 1), None)
-    sub = f"Next time: {nxt[2]} — “{nxt[3]}”" if nxt else "¡Rumbo al Nueve! Good luck on Edexcel 4SP0!"
+    sub = f"Next time: {nxt[2]} — “{nxt[3]}”" if nxt else "¡Rumbo al Nueve! Good luck on Edexcel 4SP1!"
     B.append(dict(type="card", text=SHOW, sub=sub, dur=dur))

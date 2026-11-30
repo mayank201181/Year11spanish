@@ -15,7 +15,7 @@ L("lola", "Two catastrophic accent blunders! [[Hablo]] without an accent means I
   boardClear=True, board="[[hablo]] (now) ≠ [[habló]] (he spoke!)")
 L("vani", "And [[fui]], [[fue]], [[di]], [[dio]], [[vi]], [[vio]], plus strong preterites [[tuve]], [[hice]], [[puse]], [[estuve]], [[pude]], [[supe]], [[dije]] take ZERO written accents!", mood="teach", shot="close",
   board="NO accent: [[fui · fue · tuve · hice · dije]]")
-freeze("ACCENTS CHANGE TENSE!", 2.4, narrator="Narrator: In Paper Two Q Three C, one missing accent costs the whole mark.")
+freeze("ACCENTS CHANGE TENSE!", 2.4, narrator="Narrator: In Paper Two Question Eight, one missing accent costs the whole mark.")
 
 title()
 
@@ -61,11 +61,11 @@ L("dad", "Plus [[volver a]] plus infinitive to say 'again'! [[¡No volveré a ol
 # ---------------- EXAMINER GRADE-9 TRAP ----------------
 card("EXAMINER GRADE-9 TRAP", "Duration, splitting 'haber' & regularised stems!", 2.8)
 scene("classroom", [("teacher", 280), ("dad", 600), ("vani", 920)], caption="SEÑOR GARCÍA'S EXAM CLINIC")
-L("teacher", "Spot the three errors here: He nunca visto Madrid, pero mañana haceré turismo porque he estado estudiando español por tres años.", mood="worried", shot="close",
+L("teacher", "Spot the two errors, and one upgrade, here: He nunca visto Madrid, pero mañana haceré turismo porque he estado estudiando español por tres años.", mood="worried", shot="close",
   boardClear=True, board="3 traps: he nunca · haceré · por tres años")
 L("vani", "First, [[haber]] and its participle are glued together! Put [[nunca]] in front: [[Nunca he visto Madrid]]. Second, [[hacer]] has the irregular stem [[har]]: [[mañana haré turismo]]!", mood="determined", shot="close",
   board="[[Nunca he visto · mañana haré]]")
-L("dad", "And third, ongoing duration up to now uses [[llevar]] plus gerund: [[¡Llevo tres años estudiando español!]]", mood="excited", shot="close",
+L("dad", "And the upgrade: ongoing duration up to now sounds best with [[llevar]] plus gerund: [[¡Llevo tres años estudiando español!]]", mood="excited", shot="close",
   board="[[Llevo tres años estudiando español]] ✔")
 sfx("ding")
 L("teacher", "Past, present duration, AND irregular future in one breath! That is pure Grade Nine architecture!", mood="happy", shot="wide", gap=0.5)

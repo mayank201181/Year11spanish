@@ -40,7 +40,7 @@ poof("dad", 1080)
 L("dad", "Look at this bargain! Five euros a night! The review says [[el aire acondicionado no funciona y la habitación está sucia]]. Sounds rustic!", mood="excited", shot="close", prop="tablet")
 sfx("buzzer")
 L("mum", "Vikram! [[No funciona]] means it doesn't work, and [[está sucia]] means it is dirty!", mood="shock", shot="close")
-L("pablo", "In the Paper Three role play, you always get an unexpected hotel problem! Say [[quiero cambiar de habitación]].", mood="teach", shot="close",
+L("pablo", "In a hotel role play, there is always an unexpected problem! Say [[quiero cambiar de habitación]].", mood="teach", shot="close",
   boardClear=True, board="[[Quiero cambiar de habitación]]")
 L("vani", "And give two concrete details! [[El ascensor está averiado, no hay papel higiénico y hay muchísimo ruido por la noche.]]", mood="teach", shot="close",
   board="[[está averiado · hay muchísimo ruido]]")
@@ -123,7 +123,7 @@ challenge(
     "[[Quiero cambiar de habitación]]",
     "[[cambiar de habitación · hay demasiado ruido]]",
     "Question two. How do you tell hotel reception: I want to change rooms?",
-    "[[Quiero cambiar de habitación]], and add [[porque hay demasiado ruido]] for your Paper Three role play!"
+    "[[Quiero cambiar de habitación]], and add [[porque hay demasiado ruido]] for your Paper Three conversation!"
 )
 challenge(
     3,

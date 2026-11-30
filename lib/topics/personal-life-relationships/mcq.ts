@@ -31,7 +31,7 @@ export const mcqPapers: Paper[] = [
         id: "personal-life-relationships-m1-q02",
         kind: "mcq",
         question:
-          "Complete the sentence accurately: *Me llevo de maravilla con **mi familia** porque _______.*",
+          "Complete the sentence accurately: *En casa, **mi familia** _______, así que me llevo de maravilla con todos.*",
         options: [
           "son muy comprensivos",
           "es muy comprensiva y unida",
@@ -504,7 +504,7 @@ export const mcqPapers: Paper[] = [
           "Which phrase accurately translates **'peer pressure influences young people'**?",
         options: [
           "La presión del grupo influye en los jóvenes.",
-          "La presión del grupo influye a los jóvenes.",
+          "La presión del grupo influyen en los jóvenes.",
           "El grupo de presión influya de los jóvenes.",
           "La presión de amigos influyen sobre el joven.",
         ],
@@ -1234,7 +1234,7 @@ export const mcqPapers: Paper[] = [
         id: "personal-life-relationships-m3-q16",
         kind: "mcq",
         question:
-          "Complete the biography of a Paralympic swimmer with the **preterite** of **rendirse** (*ella*): *Aunque sufrió una lesión grave a los diecinueve años, Teresa nunca _______ y ganó veintiocho medallas.*",
+          "Complete the biography of a Paralympic swimmer with the **preterite** of **rendirse** (*ella*): *Aunque perdió la movilidad de las piernas a los diecinueve años, Teresa nunca _______ y ganó veintiocho medallas.*",
         options: [
           "se rindió",
           "se rendió",
@@ -2007,7 +2007,7 @@ export const mcqPapers: Paper[] = [
         strategy: "Unpack idiom dejarse llevar por ('let oneself be swept along by')",
         hints: [
           "*Dejarse llevar por…* means 'to let yourself get carried away / swept along by…'.",
-          "Notice the negative command in the subjunctive: *no te dejes llevar*!",
+          "Notice the negative subjunctive after *te pedimos que*: *no te dejes llevar*!",
         ],
         explanation:
           "**Not to let herself be swept along by peer pressure even if others criticise her** accurately decodes *no te dejes llevar por la presión del grupo aunque otros compañeros te critiquen*. A common trap is misreading *dejarse llevar* as literally 'leave' or 'carry'.",
