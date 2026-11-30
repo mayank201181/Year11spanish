@@ -202,10 +202,10 @@ export function ProgressView({ summaries }: { summaries: TopicSummary[] }) {
       <div className="grid gap-6 md:grid-cols-2">
         <section aria-labelledby="cert-h" className="card flex flex-col p-4 sm:p-5">
           <h2 id="cert-h" className="section-title">
-            🎓 IGCSE Spanish (4SP0) certificate
+            🎓 IGCSE Spanish (4SP1) certificate
           </h2>
           <p className="mt-1 flex-1 text-sm text-ink-2">
-            A printable certificate showing your mastery of every Edexcel 4SP0 unit. Each unit also gets its own certificate once you reach {CERT_PCT}% mastery.
+            A printable certificate showing your mastery of every Edexcel 4SP1 unit. Each unit also gets its own certificate once you reach {CERT_PCT}% mastery.
           </p>
           <div className="mt-3">
             <Link href="/certificate/igcse" className="btn btn-secondary">

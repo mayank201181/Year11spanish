@@ -477,7 +477,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "sports-and-events",
         question:
-          "Complete the Paper 2 Q3c preterite gap: *El sábado pasado yo _______ (jugar) en la final del campeonato regional.*",
+          "Complete the Paper 2 Q8 preterite gap: *El sábado pasado yo _______ (jugar) en la final del campeonato regional.*",
         options: ["jugué", "jugé", "jugó", "juguaste"],
         answerIndex: 0,
         hints: [
@@ -683,7 +683,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "cinema-music-reading",
         question:
-          "Complete the Paper 2 Q3c gap with the **preterite** of **leer**: *Durante las vacaciones de verano, mis hermanos _______ tres novelas históricas.*",
+          "Complete the Paper 2 Q8 gap with the **preterite** of **leer**: *Durante las vacaciones de verano, mis hermanos _______ tres novelas históricas.*",
         options: ["leieron", "leyían", "leeron", "leyeron"],
         answerIndex: 3,
         hints: [
@@ -910,7 +910,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "eating-out-and-complaints",
         question:
-          "In a Paper 3 role-play with a waiter (formal *usted*), which is the most polite and accurate way to complain that a glass is missing?",
+          "In a speaking practice scene with a waiter (formal *usted*), which is the most polite and accurate way to complain that a glass is missing?",
         options: [
           "¡Oye, tú! Dame un vaso ahora mismo.",
           "Perdona, ¿me puedes traer un vaso?",
@@ -1176,7 +1176,7 @@ export const mcqPapers: Paper[] = [
           "The 3rd-person singular present tense of *estar* (**está**) ALWAYS carries an acute accent on the final **-á**.",
         ],
         explanation:
-          "**Esta tortilla española está riquísima hoy** puts NO accent on demonstrative **esta** ('this') and puts the mandatory acute accent on verb **está** ('is'). Dropping the accent on *está* in Paper 2 Q3c turns the verb 'is' into 'this' and loses the grammar mark.",
+          "**Esta tortilla española está riquísima hoy** puts NO accent on demonstrative **esta** ('this') and puts the mandatory acute accent on verb **está** ('is'). Dropping the accent on *está* in Paper 2 Q8 turns the verb 'is' into 'this' and loses the grammar mark.",
       },
       {
         id: "social-fitness-health-m3-q20",
@@ -1340,7 +1340,7 @@ export const mcqPapers: Paper[] = [
           "'To quit / stop doing' is **dejar + [preposition] + infinitive**.",
         ],
         explanation:
-          "**Empezar a + infinitive** means 'to start doing' (*empiezan a vapear*) and **dejar de + infinitive** means 'to quit / stop doing' (*dejar de hacerlo*). Swapping the two prepositions (*de … a*) is a common Paper 2 Q3c gap-fill error.",
+          "**Empezar a + infinitive** means 'to start doing' (*empiezan a vapear*) and **dejar de + infinitive** means 'to quit / stop doing' (*dejar de hacerlo*). Swapping the two prepositions (*de … a*) is a common Paper 2 writing error.",
       },
       {
         id: "social-fitness-health-m4-q08",
@@ -1545,7 +1545,7 @@ export const mcqPapers: Paper[] = [
           "Avoid *pedir por* (Anglicism) and *preguntar* (which only means asking a question!).",
         ],
         explanation:
-          "**De postre quisiera el flan casero, por favor** pairs idiomatic **de postre** with polite **quisiera** ('I would like'). Using *por/para/en postre*, adding *por* after *pedir*, or using *preguntar* to order food are classic restaurant role-play traps.",
+          "**De postre quisiera el flan casero, por favor** pairs idiomatic **de postre** with polite **quisiera** ('I would like'). Using *por/para/en postre*, adding *por* after *pedir*, or using *preguntar* to order food are classic restaurant-scene traps.",
       },
       {
         id: "social-fitness-health-m4-q18",
@@ -1614,7 +1614,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "social-fitness-health-m5",
-    title: "Area E MCQ Paper 5 — Verb Mastery, Cultural Reviews & Restaurant Role-Plays",
+    title: "Area E MCQ Paper 5 — Verb Mastery, Cultural Reviews & Restaurant Situations",
     questions: [
       {
         id: "social-fitness-health-m5-q01",
@@ -1785,7 +1785,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "sports-and-events",
         question:
-          "Complete the Paper 2 Q3c preterite gap: *«El verano pasado yo _______ ciclismo en los Pirineos y mi hermana _______ piragüismo en un lago.»*",
+          "Complete the Paper 2 Q8 preterite gap: *«El verano pasado yo _______ ciclismo en los Pirineos y mi hermana _______ piragüismo en un lago.»*",
         options: [
           "hice … hizo",
           "hací … hació",
@@ -1798,7 +1798,7 @@ export const mcqPapers: Paper[] = [
           "Strong irregular preterites (*hice, hizo, tuve, pude, trajo*) NEVER carry written accents!",
         ],
         explanation:
-          "**Hice … hizo** are the exact *yo* and *ella* preterite forms of *hacer* (note *c → z* in *hizo* to keep the soft sound before *o*, and NO accents!). Adding fake accents (*hicé / hizó*) or regularising to *hací / hació* are classic Paper 2 Q3c traps.",
+          "**Hice … hizo** are the exact *yo* and *ella* preterite forms of *hacer* (note *c → z* in *hizo* to keep the soft sound before *o*, and NO accents!). Adding fake accents (*hicé / hizó*) or regularising to *hací / hació* are classic Paper 2 Q8 traps.",
       },
       {
         id: "social-fitness-health-m5-q10",
@@ -1940,7 +1940,7 @@ export const mcqPapers: Paper[] = [
           "Vowel-stem *-er/-ir* verbs (*leer, oír*) change unstressed *i → y* in 3rd-person preterite AND keep the written accent on final **-ó**!",
         ],
         explanation:
-          "**Vi … leyó … oyó** combines unaccented monosyllabic **vi** with the mandatory *i → y* spelling shift plus acute accent on **-ó** for 3rd-person singular preterite of *leer* (**leyó**) and *oír* (**oyó**). Adding an accent to *vi* (*ví*), omitting *y* (*leió/oió*), or dropping *-ó* accents (*leyo/oyo*) all lose Q3c marks.",
+          "**Vi … leyó … oyó** combines unaccented monosyllabic **vi** with the mandatory *i → y* spelling shift plus acute accent on **-ó** for 3rd-person singular preterite of *leer* (**leyó**) and *oír* (**oyó**). Adding an accent to *vi* (*ví*), omitting *y* (*leió/oió*), or dropping *-ó* accents (*leyo/oyo*) all lose Q8 marks.",
       },
       {
         id: "social-fitness-health-m5-q17",
@@ -2403,7 +2403,7 @@ export const mcqPapers: Paper[] = [
           "After a *j*-stem (*dije, traje, conduje*), the 3rd-person plural ending drops the *i* (**-eron**, never *-ieron*) and takes NO written accent!",
         ],
         explanation:
-          "**Trajeron** follows the mandatory *j*-stem preterite rule: stem *traj-* + **-eron** (no *i* and no accent!). Writing *trajieron*, *traieron*, or adding an accent (*trajerón*) are the most frequent Paper 2 Q3c spelling errors on *traer*.",
+          "**Trajeron** follows the mandatory *j*-stem preterite rule: stem *traj-* + **-eron** (no *i* and no accent!). Writing *trajieron*, *traieron*, or adding an accent (*trajerón*) are the most frequent Paper 2 Q8 spelling errors on *traer*.",
       },
       {
         id: "social-fitness-health-m6-q19",

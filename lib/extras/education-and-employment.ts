@@ -8,7 +8,7 @@ export const extras: TopicExtras = {
     "**Marks Out of 10 & *Matrícula de Honor*:** Every exam in Spain is marked from 0 to 10 (*5 = aprobado, 7–8 = notable, 9–10 = sobresaliente*). The top 5% of *Bachillerato* graduates receive *Matrícula de Honor*, unlocking free first-year tuition at any Spanish public university.",
     "**The Oldest University in the Hispanic World:** Founded in **1218**, the *Universidad de Salamanca* in Spain is over 800 years old (and the *Universidad Nacional Mayor de San Marcos* in Lima, Peru, founded in 1551, is the oldest university in the Americas!). Students in Salamanca hunt for a tiny carved frog (*la rana*) on the plateresque facade for exam luck.",
     "**Argentina's Iconic White Lab Coat (*El guardapolvo blanco*):** Since the early 20th century, state school pupils across Argentina and Uruguay have worn a plain white smock over their clothes to erase visible wealth differences in the classroom — the ultimate real-world example of *fomentar la igualdad social*!",
-    "**Edexcel 4SP0 Grade-9 Secret:** Dropping just ONE *cuando + present subjunctive* (*Cuando termine mis exámenes, estudiaré…*) plus ONE *si + imperfect subjunctive + conditional* (*Si fuera la directora, cambiaría…*) in Paper 2 Q7 immediately signals top-band grammatical range.",
+    "**Edexcel 4SP1 Grade-9 Secret:** Dropping just ONE *cuando + present subjunctive* (*Cuando termine mis exámenes, estudiaré…*) plus ONE *si + imperfect subjunctive + conditional* (*Si fuera la directora, cambiaría…*) in Paper 2 Q7 immediately signals top-band grammatical range.",
   ],
   activities: [
     {

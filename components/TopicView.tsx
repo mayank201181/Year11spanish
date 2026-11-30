@@ -706,7 +706,7 @@ export function TopicView({
         {tab === "challenge" ? <ChallengeTab topic={topic} /> : null}
         {tab === "explore" ? <InteractiveTab topicId={topic.id} onGoTab={selectTab} /> : null}
         {tab === "revise" ? <LearnSmart topic={topic} /> : null}
-        {tab === "cram" ? <CramSheet packs={[buildTopicCramPack(topic)]} singleTopicMode subjectLabel="IGCSE Spanish (4SP0)" onPractise={() => selectTab("practise")} /> : null}
+        {tab === "cram" ? <CramSheet packs={[buildTopicCramPack(topic)]} singleTopicMode subjectLabel="IGCSE Spanish (4SP1)" onPractise={() => selectTab("practise")} /> : null}
       </div>
 
       {!focusMode && (neighbours.prev || neighbours.next) ? (

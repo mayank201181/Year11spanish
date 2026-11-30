@@ -6,7 +6,7 @@ export const extras: TopicExtras = {
     "Spain's **AVE** (*Alta Velocidad Española*) network is over 3,900 km long — the longest high-speed rail network in Europe and second in the world only to China, whisking passengers from Madrid to Barcelona in just 2 hours 30 minutes!",
     "Spain's **Paradores** are state-owned hotels housed inside medieval castles, Moorish fortresses, and former monasteries — founded in 1928 to preserve historic architecture while funding regional tourism.",
     "In **Las Fallas** (Valencia, 15–19 March), neighbourhood *fallero* guilds spend an entire year building towering papier-mâché and wooden monuments (*fallas*, made up of figures called *ninots*) worth hundreds of thousands of euros — only to set almost every single one ablaze on *La Nit de la Cremà*!",
-    "In Edexcel IGCSE Spanish (`4SP0`), writing *visité a Barcelona* loses a grammar mark because Spanish NEVER uses the personal *a* before cities or countries in modern usage — write **visité Barcelona** (save personal *a* for people: *visité a mis abuelos*!).",
+    "In Edexcel IGCSE Spanish (`4SP1`), writing *visité a Barcelona* loses a grammar mark because Spanish NEVER uses the personal *a* before cities or countries in modern usage — write **visité Barcelona** (save personal *a* for people: *visité a mis abuelos*!).",
     "Mexico's **Día de los Muertos** (1–2 November) is inscribed on UNESCO's Intangible Cultural Heritage list: families welcome departed loved ones back with marigold petals (*cempasúchil*), candles, sugar skulls (*calaveras*), and *pan de muerto*.",
   ],
   activities: [
@@ -20,10 +20,10 @@ export const extras: TopicExtras = {
         "In **green**, write 1 sentence using **acabar de + infinitive** or present continuous for right now (*Acabo de visitar la catedral y estoy tomando tapas…*).",
         "In **gold**, write 1 sentence in the **Simple Future** + a Grade-9 **si clause** (*Mañana subiremos a la Giralda; si tuviera más tiempo, iría también a Granada*).",
       ],
-      maths: "Hits all three Edexcel 4SP0 Paper 2 Q7 content & linguistic range bands: Preterite vs Imperfect contrast, idiomatic verbal periphrasis (*acabar de*), Simple Future, and Imperfect Subjunctive + Conditional.",
+      maths: "Hits all three Edexcel 4SP1 Paper 2 Q7 content & linguistic range bands: Preterite vs Imperfect contrast, idiomatic verbal periphrasis (*acabar de*), Simple Future, and Imperfect Subjunctive + Conditional.",
     },
     {
-      title: "Reception Desk Disaster Role-Play (Paper 3 Prep)",
+      title: "Reception Desk Disaster Role-Play (Speaking Prep)",
       emoji: "🛎️",
       materials: ["Your study partner or voice recorder", "Vocab list: Booking & Hotel Complaints"],
       steps: [
@@ -41,7 +41,7 @@ export const extras: TopicExtras = {
       steps: [
         "Place Counter A at a metro station and Counter B at a museum three streets away.",
         "Guide a listener from A to B in Spanish using **usted imperatives** ONLY (*Siga todo recto, cruce el puente, gire a la derecha en la segunda calle, pase el semáforo*).",
-        "Swap roles and repeat using informal **tú imperatives** (*Sigue todo recto, cruza el puente, gira a la izquierda*) so you never mix the two forms in Paper 2 Q3c!",
+        "Swap roles and repeat using informal **tú imperatives** (*Sigue todo recto, cruza el puente, gira a la izquierda*) so you never mix the two forms in Paper 2 Q8!",
       ],
       maths: "Contrasts *tú* imperatives (*sigue, gira, cruza*) with *usted* imperatives (*siga, gire, cruce* — identical to the Present Subjunctive!).",
     },

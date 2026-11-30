@@ -3,7 +3,7 @@ import type { Paper } from "../../types.ts";
 export const morePapers: Paper[] = [
   {
     id: "education-and-employment-p3",
-    title: "Written Paper 3 — School Life, Rules & Post-16 (Edexcel 4SP0 Paper 2 & 3)",
+    title: "Written Paper 3 — School Life, Rules & Post-16 (Edexcel 4SP1 Paper 2 & 3)",
     questions: [
       {
         id: "education-and-employment-p3-q01",
@@ -12,7 +12,7 @@ export const morePapers: Paper[] = [
         marks: 3,
         guideRef: "school-life-and-facilities",
         question:
-          "Translation into Spanish (Edexcel Paper 2 Style): Translate these three short sentences into accurate Spanish, avoiding every C-A-L-A false friend:\n1. I attend a demanding mixed secondary school.\n2. Every afternoon I revise in the library to pass my exams.\n3. Physics is the hardest subject in my school.",
+          "Translation into Spanish (Paper 2 accuracy practice): Translate these three short sentences into accurate Spanish, avoiding every C-A-L-A false friend:\n1. I attend a demanding mixed secondary school.\n2. Every afternoon I revise in the library to pass my exams.\n3. Physics is the hardest subject in my school.",
         modelAnswer:
           "1. Asisto a un instituto mixto muy exigente. 2. Todas las tardes repaso en la biblioteca para aprobar mis exámenes. 3. La física es la asignatura más difícil de mi instituto.",
         markScheme: [
@@ -255,7 +255,7 @@ export const morePapers: Paper[] = [
         marks: 4,
         guideRef: "school-rules-and-pressure",
         question:
-          "Edexcel Paper 3 Speaking Topic Card — Academic Pressure & Wellbeing (Spanish): Prepare a developed response in Spanish addressing student wellbeing at school. You MUST cover:\n1. Why teenagers feel overwhelmed (*agobiados*) during exam periods.\n2. How schools should tackle school bullying (*el acoso escolar*).\n3. One school rule you think is fair (*justa*) and why.\n4. What psychological or academic support you would introduce if you were the headteacher (*Si fuera…*).",
+          "Edexcel Paper 3 Conversation Practice — Academic Pressure & Wellbeing (Spanish): Prepare a developed response in Spanish addressing student wellbeing at school. You MUST cover:\n1. Why teenagers feel overwhelmed (*agobiados*) during exam periods.\n2. How schools should tackle school bullying (*el acoso escolar*).\n3. One school rule you think is fair (*justa*) and why.\n4. What psychological or academic support you would introduce if you were the headteacher (*Si fuera…*).",
         modelAnswer:
           "Hoy en día muchos estudiantes se sienten muy agobiados durante los exámenes porque hay demasiada presión académica y temen decepcionar a sus padres. Para combatir el acoso escolar, es imprescindible que los profesores escuchen a las víctimas y actúen enseguida. En cuanto al reglamento, creo que es justo que haya que respetar a todos los compañeros para crear un ambiente seguro. Si yo fuera la directora de mi instituto, daría más apoyo psicológico gratuito y reduciría el número de pruebas semanales.",
         markScheme: [
@@ -316,7 +316,7 @@ export const morePapers: Paper[] = [
         marks: 4,
         guideRef: "post-16-and-university",
         question:
-          "Translation into Spanish — Future Pathways (Edexcel Paper 2 Style): Translate this paragraph into accurate Spanish:\n*When I pass my exams next summer, I will do the International Baccalaureate. I intend to carry on studying foreign languages. My parents hope that I study law, and I hope to win a scholarship to go to university.*",
+          "Translation into Spanish — Future Pathways (Paper 2 accuracy practice): Translate this paragraph into accurate Spanish:\n*When I pass my exams next summer, I will do the International Baccalaureate. I intend to carry on studying foreign languages. My parents hope that I study law, and I hope to win a scholarship to go to university.*",
         modelAnswer:
           "Cuando apruebe mis exámenes el verano que viene, haré el Bachillerato Internacional. Tengo la intención de seguir estudiando idiomas extranjeros. Mis padres esperan que yo estudie derecho, y espero conseguir una beca para ir a la universidad.",
         markScheme: [
@@ -579,7 +579,7 @@ export const morePapers: Paper[] = [
   },
   {
     id: "education-and-employment-p4",
-    title: "Written Paper 4 — Part-Time Jobs, Work Experience & Careers (Edexcel 4SP0 Paper 2 & 3)",
+    title: "Written Paper 4 — Part-Time Jobs, Work Experience & Careers (Edexcel 4SP1 Paper 2 & 3)",
     questions: [
       {
         id: "education-and-employment-p4-q01",

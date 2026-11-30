@@ -11,7 +11,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Grade-9 Grammar & Marks-Savers Vault",
   description:
-    "Every Pearson Edexcel IGCSE Spanish (4SP0) Grade-9 grammar frame, subjunctive trigger, tense pattern and Paper 1/2/3 mark-saver in one printable vault.",
+    "Every Pearson Edexcel IGCSE Spanish (4SP1) Grade-9 grammar frame, subjunctive trigger, tense pattern and Paper 1/2/3 mark-saver in one printable vault.",
 };
 
 const STRAND_STYLE: Record<string, { text: string; border: string; dot: string }> = {
@@ -25,19 +25,19 @@ const formulasOf = (t: Topic): FormulaFact[] => t.learn?.formulas ?? [];
 
 const PAPER_BLUEPRINT = [
   {
-    paper: "Paper 1: Listening (25% · 35m + 5m)",
+    paper: "Paper 1: Listening (25% · 30m + 5m reading)",
     wins: "Spot negations (*no… nunca, tampoco, apenas*), time-frame shifts (*antes era… pero ahora es…*), and distractors where speakers change their mind (*iba a ir al cine, sin embargo decidí…*).",
     trap: "Latching onto the first noun you hear without listening for *pero / sin embargo / ya no*.",
   },
   {
-    paper: "Paper 2: Reading, Grammar & Writing (50% · 1h 45m)",
-    wins: "Q6 (60–75w): hit all 4 bullet points cleanly. Q7 (130–150w): weave 3+ time frames, 2 subjunctive triggers (*es imprescindible que*, *cuando sea mayor*), *si tuviera… haría…*, and varied opinions. Q3c: check person, tense & written accents!",
-    trap: "Writing *me gusta jugando*, *soy 16 años*, *la problema*, *buscar para*, or dropping the accent on *habló / estudió* in Q3c.",
+    paper: "Paper 2: Reading, Writing & Grammar (50% · 1h 45m)",
+    wins: "Q6 (60–75w): hit all 4 bullet points cleanly. Q7 (130–150w): weave 3+ time frames, 2 subjunctive triggers (*es imprescindible que*, *cuando sea mayor*), *si tuviera… haría…*, and varied opinions. Q8: check person, tense & written accents!",
+    trap: "Writing *me gusta jugando*, *soy 16 años*, *la problema*, *buscar para*, or dropping the accent on *habló / estudió* in Q8.",
   },
   {
-    paper: "Paper 3: Speaking (25% · ~10m)",
+    paper: "Paper 3: Speaking (25% · 8–10m)",
     wins: "Justify every opinion (*dado que, puesto que*), narrate past + future spontaneously, use idioms (*acabo de + inf*, *suelo + inf*, *llevo X años + gerund*), and ask natural follow-up questions.",
-    trap: "Giving one-word replies or sticking exclusively to the present tense when asked about past/future bullet prompts.",
+    trap: "Giving one-word replies or sticking exclusively to the present tense when asked past/future questions in the picture task or conversations.",
   },
 ];
 
@@ -55,7 +55,7 @@ export default function FormulasPage() {
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div className="min-w-0">
           <div className="no-print mb-2 flex flex-wrap gap-2">
-            <span className="chip border-0 bg-brand-soft text-brand">🏆 Edexcel 4SP0 Grade-9 Vault</span>
+            <span className="chip border-0 bg-brand-soft text-brand">🏆 Edexcel 4SP1 Grade-9 Vault</span>
             <Link href="/verbs" className="chip hover:border-brand hover:text-brand">
               🔤 Open 8-Tense Verb Conjugator →
             </Link>
@@ -67,20 +67,20 @@ export default function FormulasPage() {
             Grade-9 Grammar, Subjunctive &amp; Marks-Saver Vault
           </h1>
           <p className="mt-1 max-w-2xl text-ink-2 print:hidden">
-            Every high-scoring Edexcel 4SP0 structure, WEIRDO subjunctive frame, 3-time-frame connector and Paper 1–3 mark-saver in one place. Print for iPad or desk revision!
+            Every high-scoring Edexcel 4SP1 structure, WEIRDO subjunctive frame, 3-time-frame connector and Paper 1–3 mark-saver in one place. Print for iPad or desk revision!
           </p>
           {formulaCount ? (
             <p className="mt-1 text-sm font-bold text-ink-2 print:text-xs print:font-normal">
               {formulaCount} Grade-9 patterns across {topicCount} unit{topicCount === 1 ? "" : "s"}
-              <span className="hidden print:inline"> · Year 11 IGCSE Spanish (4SP0)</span>
+              <span className="hidden print:inline"> · Year 11 IGCSE Spanish (4SP1)</span>
             </p>
           ) : null}
         </div>
         {formulaCount ? <PrintButton label="Print Vault" /> : null}
       </header>
 
-      {/* Edexcel 4SP0 Paper-by-Paper Marks-Saver Blueprint */}
-      <section className="grid gap-3 md:grid-cols-3 print:grid-cols-3" aria-label="Edexcel 4SP0 Paper Blueprint">
+      {/* Edexcel 4SP1 Paper-by-Paper Marks-Saver Blueprint */}
+      <section className="grid gap-3 md:grid-cols-3 print:grid-cols-3" aria-label="Edexcel 4SP1 Paper Blueprint">
         {PAPER_BLUEPRINT.map((p) => (
           <div key={p.paper} className="card space-y-2 border-t-4 border-brand p-4">
             <h2 className="text-sm font-black text-brand">{p.paper}</h2>

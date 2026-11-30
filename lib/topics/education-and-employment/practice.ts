@@ -260,7 +260,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "education-and-employment-p1",
-      title: "Practice Paper 1 — School, Rules & Post-16 Grammar + Writing (4SP0 Paper 2 Style)",
+      title: "Practice Paper 1 — School, Rules & Post-16 Grammar + Writing (4SP1 Paper 2 Style)",
       questions: [
         {
           id: "education-and-employment-p1-q01",
@@ -292,7 +292,7 @@ export const practice: TopicPractice = {
           difficulty: "warmup",
           guideRef: "school-life-and-facilities",
           question:
-            "Paper 2 Q3c gap-fill — Complete with the **present indicative** form of **repasar** (*nosotros*): *Antes de los exámenes finales, mis amigos y yo _______ juntos en la biblioteca.* (Write ONLY the missing verb.)",
+            "Paper 2 Q8 gap-fill — Complete with the **present indicative** form of **repasar** (*nosotros*): *Antes de los exámenes finales, mis amigos y yo _______ juntos en la biblioteca.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("repasar", "present", "nosotros"),
@@ -361,7 +361,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "school-life-and-facilities",
           question:
-            "Paper 2 Q3c gap-fill — Write the **plural** of **examen** to complete: *En junio tenemos nueve _______ finales.* (Write ONLY the single missing plural noun, minding the accent!)",
+            "Grammar accuracy gap-fill — Write the **plural** of **examen** to complete: *En junio tenemos nueve _______ finales.* (Write ONLY the single missing plural noun, minding the accent!)",
           answer: {
             type: "text",
             accept: ["exámenes"],
@@ -383,7 +383,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "school-rules-and-pressure",
           question:
-            "Paper 2 Q3c gap-fill — Complete with the **present subjunctive** form of **llegar** (*nosotros*): *El reglamento exige que todos _______ puntuales a las ocho.* (Write ONLY the missing verb.)",
+            "Paper 2 Q8 gap-fill — Complete with the **present subjunctive** form of **llegar** (*nosotros*): *El reglamento exige que todos _______ puntuales a las ocho.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("llegar", "subjunctive", "nosotros"),
@@ -427,7 +427,7 @@ export const practice: TopicPractice = {
           solution: [
             "'School bullying' in Spanish is **el acoso escolar**.",
           ],
-        commonError: "Avoid Anglicisms — school bullying in Edexcel 4SP0 Spanish is *el acoso escolar*.",
+        commonError: "Avoid Anglicisms — school bullying in Edexcel 4SP1 Spanish is *el acoso escolar*.",
         },
         {
           id: "education-and-employment-p1-q08",
@@ -456,7 +456,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "post-16-and-university",
           question:
-            "Paper 2 Q3c gap-fill — Complete with the **simple future** form of **tener** (*yo*): *El año que viene _______ que elegir tres asignaturas para el bachillerato.* (Write ONLY the missing verb.)",
+            "Paper 2 Q8 gap-fill — Complete with the **simple future** form of **tener** (*yo*): *El año que viene _______ que elegir tres asignaturas para el bachillerato.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("tener", "future", "yo"),
@@ -483,7 +483,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "post-16-and-university",
           question:
-            "Paper 2 Q3c gap-fill — Complete with the **gerund** (*-ndo* form) of **estudiar**: *Después de los exámenes IGCSE, pienso seguir _______ idiomas extranjeros.* (Write ONLY the single missing word.)",
+            "Paper 2 Q8 gap-fill — Complete with the **gerund** (*-ndo* form) of **estudiar**: *Después de los exámenes IGCSE, pienso seguir _______ idiomas extranjeros.* (Write ONLY the single missing word.)",
           answer: {
             type: "text",
             accept: ["estudiando"],
@@ -509,7 +509,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "post-16-and-university",
           question:
-            "Paper 2 Q3c gap-fill — Complete the future time clause with the **present subjunctive** form of **ir** (*yo*): *Cuando _______ a la universidad, compartiré piso con otros estudiantes.* (Write ONLY the missing verb.)",
+            "Paper 2 Q8 gap-fill — Complete the future time clause with the **present subjunctive** form of **ir** (*yo*): *Cuando _______ a la universidad, compartiré piso con otros estudiantes.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("ir", "subjunctive", "yo"),
@@ -757,7 +757,7 @@ export const practice: TopicPractice = {
     },
     {
       id: "education-and-employment-p2",
-      title: "Practice Paper 2 — Part-Time Jobs, Work Experience & Careers (4SP0 Paper 2 Style)",
+      title: "Practice Paper 2 — Part-Time Jobs, Work Experience & Careers (4SP1 Paper 2 Style)",
       questions: [
         {
           id: "education-and-employment-p2-q01",
@@ -812,7 +812,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "part-time-jobs-and-work-experience",
           question:
-            "Paper 2 Q3c gap-fill — Complete with the **imperfect** form of **trabajar** (*yo*): *Durante mis prácticas en el hotel, todos los días _______ desde las nueve hasta las cinco.* (Write ONLY the missing verb.)",
+            "Paper 2 Q8 gap-fill — Complete with the **imperfect** form of **trabajar** (*yo*): *Durante mis prácticas en el hotel, todos los días _______ desde las nueve hasta las cinco.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("trabajar", "imperfect", "yo"),
@@ -839,7 +839,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "part-time-jobs-and-work-experience",
           question:
-            "Paper 2 Q3c gap-fill — Complete with the **preterite** form of **escribir** (*yo*): *El último día de mis prácticas _______ un informe sobre la empresa.* (Write ONLY the missing verb.)",
+            "Paper 2 Q8 gap-fill — Complete with the **preterite** form of **escribir** (*yo*): *El último día de mis prácticas _______ un informe sobre la empresa.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("escribir", "preterite", "yo"),
@@ -882,7 +882,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "part-time-jobs-and-work-experience",
           question:
-            "Paper 2 Q3c gap-fill — Complete with the **preterite** form of **ser** (*él/ella*) to give the overall verdict: *En conjunto, mi semana en la clínica veterinaria _______ muy enriquecedora.* (Write ONLY the single missing verb.)",
+            "Paper 2 Q8 gap-fill — Complete with the **preterite** form of **ser** (*él/ella*) to give the overall verdict: *En conjunto, mi semana en la clínica veterinaria _______ muy enriquecedora.* (Write ONLY the single missing verb.)",
           answer: {
             type: "text",
             accept: ["fue"],
@@ -963,7 +963,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "careers-and-interviews",
           question:
-            "Paper 2 Q3c gap-fill — Complete with the **feminine singular** form of **trabajador**: *En la entrevista expliqué que soy una persona _______ y organizada.* (Write ONLY the single missing adjective.)",
+            "Paper 2 Q8 gap-fill — Complete with the **feminine singular** form of **trabajador**: *En la entrevista expliqué que soy una persona _______ y organizada.* (Write ONLY the single missing adjective.)",
           answer: {
             type: "text",
             accept: ["trabajadora"],
@@ -989,7 +989,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "careers-and-interviews",
           question:
-            "Paper 2 Q3c gap-fill — Complete with the **conditional** form of **gustar** (3rd person singular) to say 'I would like to work abroad': *En el futuro me _______ trabajar en el extranjero.* (Write ONLY the missing verb.)",
+            "Paper 2 Q8 gap-fill — Complete with the **conditional** form of **gustar** (3rd person singular) to say 'I would like to work abroad': *En el futuro me _______ trabajar en el extranjero.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: ["gustaría"],
@@ -1036,7 +1036,7 @@ export const practice: TopicPractice = {
           difficulty: "challenge",
           guideRef: "careers-and-interviews",
           question:
-            "Paper 2 Q3c gap-fill — Complete the subjunctive relative clause with the **present subjunctive** of **ofrecer** (3rd person singular): *Busco una empresa que _______ formación continua y buen ambiente.* (Write ONLY the missing verb.)",
+            "Paper 2 Q8 gap-fill — Complete the subjunctive relative clause with the **present subjunctive** of **ofrecer** (3rd person singular): *Busco una empresa que _______ formación continua y buen ambiente.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("ofrecer", "subjunctive", "él"),
@@ -1211,7 +1211,7 @@ export const practice: TopicPractice = {
           marks: 3,
           guideRef: "part-time-jobs-and-work-experience",
           question:
-            "Edexcel Paper 3 Speaking Role-Play & Opinion (Spanish): Explain the pros and cons of teenagers having a weekend job while still at school:\n1. What weekend job you or your friends do.\n2. One financial or personal advantage.\n3. One drawback for schoolwork or rest.",
+            "Edexcel Paper 3 Conversation Practice & Opinion (Spanish): Explain the pros and cons of teenagers having a weekend job while still at school:\n1. What weekend job you or your friends do.\n2. One financial or personal advantage.\n3. One drawback for schoolwork or rest.",
           modelAnswer:
             "Los sábados trabajo de dependienta en una tienda de ropa durante cuatro horas. La mayor ventaja es que me permite ganar mi propio dinero y ahorrar para el futuro sin depender de mis padres. No obstante, a veces resulta agotador y me deja menos tiempo libre para descansar o hacer todos mis deberes.",
           markScheme: [

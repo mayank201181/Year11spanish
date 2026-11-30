@@ -662,7 +662,7 @@ export function GuideView({ topic, extras, onPractise }: { topic: Topic; extras:
   const core = sections.filter((s) => !stretchIds.has(s.id));
   const coreRead = core.filter((s) => isRead(s.id)).length;
   const allCoreRead = core.length > 0 && coreRead === core.length;
-  const askContext = `Year 11 IGCSE Spanish (Edexcel 4SP0) topic: ${topic.title}. Lesson sections: ${sections.map((s) => s.heading).join("; ")}.`;
+  const askContext = `Year 11 IGCSE Spanish (Edexcel 4SP1) topic: ${topic.title}. Lesson sections: ${sections.map((s) => s.heading).join("; ")}.`;
   const didYouKnow = extras.didYouKnow ?? [];
   const activities = extras.activities ?? [];
   const bonus = extras.bonusDiagrams ?? [];

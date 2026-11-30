@@ -1,13 +1,13 @@
 import type { MetadataRoute } from "next";
 
-// Web app manifest: makes Year 11 IGCSE Spanish (4SP0) installable on iPad ("Add to Home Screen").
+// Web app manifest: makes Year 11 IGCSE Spanish (4SP1) installable on iPad ("Add to Home Screen").
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "Year 11 IGCSE Spanish (4SP0)",
+    name: "Year 11 IGCSE Spanish (4SP1)",
     short_name: "IGCSE Spanish",
     description:
-      "Pearson Edexcel IGCSE Spanish (4SP0) — discovery lessons, 850+ audio vocab bank, Grade-9 marks-savers, 8-tense verb drills, mock papers and narrated sitcom episodes.",
+      "Pearson Edexcel IGCSE Spanish (4SP1) — discovery lessons, 850+ audio vocab bank, Grade-9 marks-savers, 8-tense verb drills, mock papers and narrated sitcom episodes.",
     lang: "en-GB",
     start_url: "/",
     scope: "/",

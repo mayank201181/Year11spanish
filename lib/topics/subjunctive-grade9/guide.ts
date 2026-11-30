@@ -6,9 +6,9 @@ export const guide: TopicGuide = {
   strand: "IGCSE Grammar Mastery",
   icon: "🏆",
   summary:
-    "Unlock top-band Linguistic Knowledge & Accuracy marks in Edexcel 4SP0 with the Present Subjunctive, WEIRDO triggers, future 'cuando', 'si tuviera… haría…' clauses, 'por vs para', and double object pronouns.",
+    "Unlock top-band Linguistic Knowledge & Accuracy marks in Edexcel 4SP1 with the Present Subjunctive, WEIRDO triggers, future 'cuando', 'si tuviera… haría…' clauses, 'por vs para', and double object pronouns.",
   intro:
-    "What separates a solid Grade 7 script from an unmistakable **Grade 9** in Pearson Edexcel IGCSE Spanish (`4SP0`)? Examiners looking at Paper 2 Question 8 (grammar manipulation), Paper 2 Question 7 (130–150-word extended writing), and Paper 3 (Speaking) explicitly hunt for **mood control** and **structural precision**: flipping cleanly from the indicative into the **subjunctive** after WEIRDO triggers and future *cuando*, building hypothetical **si tuviera… haría…** sentences, choosing **por** vs **para** by logic rather than guesswork, and snapping double object pronouns into **se lo**. Every rule in this unit is an algorithmic mark-winner you can deploy across Areas A–E.",
+    "What separates a solid Grade 7 script from an unmistakable **Grade 9** in Pearson Edexcel IGCSE Spanish (`4SP1`)? Examiners looking at Paper 2 Question 8 (grammar manipulation), Paper 2 Question 7 (130–150-word extended writing), and Paper 3 (Speaking) explicitly hunt for **mood control** and **structural precision**: flipping cleanly from the indicative into the **subjunctive** after WEIRDO triggers and future *cuando*, building hypothetical **si tuviera… haría…** sentences, choosing **por** vs **para** by logic rather than guesswork, and snapping double object pronouns into **se lo**. Every rule in this unit is an algorithmic mark-winner you can deploy across Areas A–E.",
   guide: [
     {
       id: "forming-present-subjunctive",
@@ -129,7 +129,7 @@ export const guide: TopicGuide = {
         "**[Trigger in Clause 1] + que + [New Subject + Present Subjunctive in Clause 2]**\n\n" +
         "- Same subject → **Infinitive** (NO *que*): *Espero **aprobar** todos mis exámenes.* ('I hope to pass all my exams.')\n" +
         "- Change of subject → **que + Subjunctive**: *Mis padres esperan **que** yo **apruebe** todos mis exámenes.*\n\n" +
-        "| WEIRDO Trigger | High-Frequency 4SP0 Starters | Grade-9 Model Sentence |\n" +
+        "| WEIRDO Trigger | High-Frequency 4SP1 Starters | Grade-9 Model Sentence |\n" +
         "|---|---|---|\n" +
         "| **W** — Wishes & Will | *quiero que, espero que, prefiero que, pido que* | *Mis profesores quieren que **saquemos** buenas notas.* |\n" +
         "| **E** — Emotions | *me alegra que, me molesta que, me preocupa que, temo que* | *Me preocupa mucho que **haya** tanta contaminación.* |\n" +
@@ -279,7 +279,7 @@ export const guide: TopicGuide = {
         "### Forming the Imperfect Subjunctive (Zero Exceptions!)\n\n" +
         "Every verb in Spanish — even *ser, ir, tener, hacer, haber, poder, saber, querer, decir* — obeys one 100% exception-free rule for the **imperfect subjunctive**:\n\n" +
         "**Step 1**: Take the **3rd person plural (*ellos*) preterite** (*hablaron, comieron, tuvieron, fueron, pudieron, hicieron, hubo → hubieron*).\n" +
-        "**Step 2**: Drop **-ron** and add **-ra** endings (or **-se** endings — both are 100% accepted in Edexcel `4SP0`!):\n\n" +
+        "**Step 2**: Drop **-ron** and add **-ra** endings (or **-se** endings — both are 100% accepted in Edexcel `4SP1`!):\n\n" +
         "| Infinitive | *Ellos* Preterite | Imperfect Subjunctive (*-ra* set) | Valid *-se* Twin | Watch the *Nosotros* Accent! |\n" +
         "|---|---|---|---|---|\n" +
         "| **hablar** | *hablaron* | *hablara, hablaras, hablara, habláramos, hablarais, hablaran* | *hablase…* | **habláramos** |\n" +

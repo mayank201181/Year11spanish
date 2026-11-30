@@ -12,7 +12,7 @@ export function generateStaticParams(): { id: string }[] {
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
-  if (id === "igcse") return { title: "IGCSE Spanish (4SP0) Certificate" };
+  if (id === "igcse") return { title: "IGCSE Spanish (4SP1) Certificate" };
   const meta = metaById(id);
   return { title: meta ? `${meta.title} certificate` : "Certificate" };
 }

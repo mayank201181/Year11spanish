@@ -6,8 +6,8 @@ import { ExamView } from "@/components/ExamView";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Edexcel 4SP0 Mock Exams",
-  description: "Four full cross-topic Pearson Edexcel IGCSE Spanish (4SP0) mock papers covering Paper 1, Paper 2 (Reading, Q3c Grammar & Q6/Q7 Writing) and Paper 3.",
+  title: "Edexcel 4SP1 Mock Exams",
+  description: "Four full cross-topic Pearson Edexcel IGCSE Spanish (4SP1) mock papers covering Paper 1, Paper 2 (Reading, Q6/Q7 Writing & Q8 Grammar) and Paper 3.",
 };
 
 export default function ExamPage() {

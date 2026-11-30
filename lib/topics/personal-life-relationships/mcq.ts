@@ -1014,7 +1014,7 @@ export const mcqPapers: Paper[] = [
         id: "personal-life-relationships-m3-q06",
         kind: "mcq",
         question:
-          "Read this Paper 2 passage about Vanishree's grandmother:\n*«La persona a quien más admiro es mi abuela materna. Cuando era joven, tuvo que dejar los estudios para cuidar a sus cinco hermanos menores. Sin embargo, a los cuarenta años volvió a estudiar por las noches y se licenció en enfermería.»*\nWhich statement is **TRUE** according to the text?",
+          "Read this Paper 2 passage about Lucía's grandmother:\n*«La persona a quien más admiro es mi abuela materna. Cuando era joven, tuvo que dejar los estudios para cuidar a sus cinco hermanos menores. Sin embargo, a los cuarenta años volvió a estudiar por las noches y se licenció en enfermería.»*\nWhich statement is **TRUE** according to the text?",
         options: [
           "She qualified as a nurse when she was a teenager.",
           "She was an only child with plenty of free time to study.",

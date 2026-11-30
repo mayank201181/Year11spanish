@@ -3,7 +3,7 @@ import type { Paper } from "../../types.ts";
 export const morePapers: Paper[] = [
   {
     id: "home-and-abroad-p3",
-    title: "Home & Abroad — Written Paper 3: Guided Translation, Role-Play & Short Writing",
+    title: "Home & Abroad — Written Paper 3: Guided Translation, Transactional Situations & Short Writing",
     questions: [
       {
         id: "home-and-abroad-p3-q01",
@@ -12,7 +12,7 @@ export const morePapers: Paper[] = [
         guideRef: "regions-and-towns",
         marks: 3,
         question:
-          "Edexcel Paper 2 Translation Practice — Translate these three sentences into accurate **Spanish**:\n1. My village is located in the north of Spain, in the mountains.\n2. It is very peaceful and picturesque.\n3. There are not as many skyscrapers as in the capital.",
+          "Translation Practice (Paper 2 accuracy) — Translate these three sentences into accurate **Spanish**:\n1. My village is located in the north of Spain, in the mountains.\n2. It is very peaceful and picturesque.\n3. There are not as many skyscrapers as in the capital.",
         hints: [
           "Sentence 1: Geographical location always uses **estar** (*está situado en…*), never *ser*.",
           "Sentence 2 & 3: Use **ser** for inherent character (*es*) and **tantos + masc. plural noun + como** for equality with nouns.",
@@ -43,7 +43,7 @@ export const morePapers: Paper[] = [
         guideRef: "holidays-and-accommodation",
         marks: 3,
         question:
-          "Edexcel Paper 2 Translation Practice — Translate these three sentences into idiomatic **Spanish**:\n1. Every August my family goes on holiday to the coast by train.\n2. We always stay in a small family guesthouse near the sea.\n3. Yesterday I looked for a cheap youth hostel online.",
+          "Translation Practice (Paper 2 accuracy) — Translate these three sentences into idiomatic **Spanish**:\n1. Every August my family goes on holiday to the coast by train.\n2. We always stay in a small family guesthouse near the sea.\n3. Yesterday I looked for a cheap youth hostel online.",
         hints: [
           "Sentence 1: Remember **ir de vacaciones** (never *en vacaciones*) and **en tren** with NO definite article.",
           "Sentence 2 & 3: Use reflexive **nos alojamos** / **nos quedamos**, and *-car → -qué* in **busqué** with NO *para*!",
@@ -74,7 +74,7 @@ export const morePapers: Paper[] = [
         guideRef: "transport-and-directions",
         marks: 4,
         question:
-          "Edexcel Paper 3 Role-Play — Giving Polite Directions (in **Spanish**, formal **usted**).\nA polite elderly visitor stops you outside Toledo station asking the way to the cathedral. Write four clear sentences in **Spanish** covering:\n- a polite greeting and telling them to go straight ahead\n- telling them to cross the bridge and go past the first traffic lights\n- telling them to turn left at the third crossroads\n- explaining that the cathedral is on the corner, opposite the main square",
+          "Transactional Speaking Practice — Giving Polite Directions (in **Spanish**, formal **usted**).\nA polite elderly visitor stops you outside Toledo station asking the way to the cathedral. Write four clear sentences in **Spanish** covering:\n- a polite greeting and telling them to go straight ahead\n- telling them to cross the bridge and go past the first traffic lights\n- telling them to turn left at the third crossroads\n- explaining that the cathedral is on the corner, opposite the main square",
         hints: [
           "Keep every command strictly in the **usted** imperative: **siga**, **cruce** (*-zar → -ce*), **pase**, **gire** / **tuerza**.",
           "Drop *-o* before masculine singular nouns: **el primer semáforo** and **el tercer cruce**.",
@@ -179,7 +179,7 @@ export const morePapers: Paper[] = [
         guideRef: "transport-and-directions",
         marks: 4,
         question:
-          "Edexcel Paper 3 Role-Play — At the Railway Ticket Office (*la taquilla*, formal **usted**).\nWrite four polite turns in **Spanish** that you would say to the clerk at Madrid's Atocha station:\n- ask politely for a return ticket to Seville leaving in the morning\n- ask which platform the high-speed train departs from\n- ask whether you have to change trains on the journey\n- thank the clerk and ask if the train is currently delayed",
+          "Transactional Speaking Practice — At the Railway Ticket Office (*la taquilla*, formal **usted**).\nWrite four polite turns in **Spanish** that you would say to the clerk at Madrid's Atocha station:\n- ask politely for a return ticket to Seville leaving in the morning\n- ask which platform the high-speed train departs from\n- ask whether you have to change trains on the journey\n- thank the clerk and ask if the train is currently delayed",
         hints: [
           "Use polite frames: **Quisiera un billete de ida y vuelta…** and formal *usted* verbs (**¿Tiene…?**, **¿Sabe…?**).",
           "Recall key railway terms: **por la mañana**, **el andén**, **hacer transbordo**, and **llevar retraso**.",
@@ -372,7 +372,7 @@ export const morePapers: Paper[] = [
         guideRef: "transport-and-directions",
         marks: 3,
         question:
-          "Edexcel Paper 2 Translation Practice — Translate these three airport and travel updates into accurate **Spanish**:\n1. We have just checked in our luggage and now we are going to security.\n2. Unluckily, the flight to Buenos Aires is forty minutes delayed.\n3. Yesterday I missed the bus because I arrived late at the station.",
+          "Translation Practice (Paper 2 accuracy) — Translate these three airport and travel updates into accurate **Spanish**:\n1. We have just checked in our luggage and now we are going to security.\n2. Unluckily, the flight to Buenos Aires is forty minutes delayed.\n3. Yesterday I missed the bus because I arrived late at the station.",
         hints: [
           "Sentence 1: Use Present **acabamos de + infinitive** (*facturar el equipaje*) and *el control de seguridad*.",
           "Sentence 2 & 3: Use **llevar retraso**, **perder** ('to miss transport'), and *-gar → -gué* in *yo* Preterite **llegué**.",
@@ -434,7 +434,7 @@ export const morePapers: Paper[] = [
         guideRef: "regions-and-towns",
         marks: 4,
         question:
-          "Edexcel Paper 2 Paragraph Translation — Translate this short passage into 100% accurate **Spanish**, watching out for personal *a*, *ser/estar*, noun gender, equality comparisons, and irregular comparatives:\n*«Last summer I visited Valencia, which is located on the east coast. I bought a tourist map and saw that there are as many parks as museums. Also, the metro is much better than in my village.»*",
+          "Paragraph Translation (Paper 2 accuracy) — Translate this short passage into 100% accurate **Spanish**, watching out for personal *a*, *ser/estar*, noun gender, equality comparisons, and irregular comparatives:\n*«Last summer I visited Valencia, which is located on the east coast. I bought a tourist map and saw that there are as many parks as museums. Also, the metro is much better than in my village.»*",
         hints: [
           "Drop personal *a* before cities (**visité Valencia**) and use **estar** for location (**está situada**).",
           "Check masculine **un mapa turístico**, noun equality **tantos parques como**, and irregular **mejor que** (never *más bueno que*).",

@@ -27,9 +27,9 @@ export function AuthGate() {
     <div className="mx-auto max-w-lg py-8">
       <div className="text-center">
         <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-brand to-brand-2 text-3xl font-black text-white shadow-lg" aria-hidden>
-          4SP0
+          4SP1
         </div>
-        <h1 className="mt-4 text-3xl font-black tracking-tight">Year 11 IGCSE Spanish (4SP0)</h1>
+        <h1 className="mt-4 text-3xl font-black tracking-tight">Year 11 IGCSE Spanish (4SP1)</h1>
         <p className="mt-2 text-ink-2">Pearson Edexcel IGCSE Spanish — discovery lessons, 850+ audio vocab items, Grade-9 marks-savers, 8-tense drills and mock papers.</p>
       </div>
 

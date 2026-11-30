@@ -1,6 +1,6 @@
 "use client";
 // Dedicated /vocab hub: search, browse, listen (🔊 normal + 🐢 slow), flip cards,
-// and test across the entire ~850-item Pearson Edexcel IGCSE Spanish (4SP0) vocabulary bank.
+// and test across the entire ~850-item Pearson Edexcel IGCSE Spanish (4SP1) vocabulary bank.
 import { useMemo, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import type { VocabItem } from "@/lib/types";
@@ -119,20 +119,20 @@ export function GlobalVocabHub() {
           <div>
             <div className="flex flex-wrap gap-2">
               <span className="chip border-0 bg-brand-soft text-brand">
-                🗣️ {allItems.length} Edexcel 4SP0 Words &amp; Idioms
+                🗣️ {allItems.length} Edexcel 4SP1 Words &amp; Idioms
               </span>
               <span className="chip border-0 bg-good-soft text-good">
                 🔊 Normal + 🐢 Slow Spanish Audio
               </span>
             </div>
             <h1 className="mt-2 text-2xl font-black tracking-tight sm:text-3xl">
-              IGCSE Spanish (4SP0) Vocabulary Bank
+              IGCSE Spanish (4SP1) Vocabulary Bank
             </h1>
             <p className="mt-1 max-w-2xl text-sm text-ink-2">
               {speech
                 ? "Tap 🔊 for native Spanish speed or 🐢 for slow listening practice. "
                 : "Open in Safari or Chrome for built-in Spanish Web Speech audio. "}
-              Every noun shows its article (<em lang="es">el / la</em>) — essential for Paper 2 Q3c agreement &amp; Q7 accuracy!
+              Every noun shows its article (<em lang="es">el / la</em>) — essential for Paper 2 Q8 agreement &amp; Q7 accuracy!
             </p>
           </div>
           <div className="flex flex-wrap gap-2" role="group" aria-label="Vocab study mode">
@@ -158,7 +158,7 @@ export function GlobalVocabHub() {
 
         {/* Topic Area Filter + Live Search */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-3">
-          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter by Edexcel 4SP0 Area">
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter by Edexcel 4SP1 Area">
             <button
               type="button"
               onClick={() => setTopicFilter("all")}

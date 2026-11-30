@@ -8,7 +8,7 @@ export const guide: TopicGuide = {
   summary:
     "Master reflexive & reciprocal relationship verbs, modern family debates, peer-pressure subjunctive triggers, childhood memories in the Imperfect, and Grade-9 role-model narratives.",
   intro:
-    "In Pearson Edexcel IGCSE Spanish (**4SP0**), Area C sits at the heart of Paper 1 Listening dialogues, Paper 2 Q6/Q7 extended essays, and Paper 3 Speaking picture cards and general conversation. Almost every candidate can write *mi madre es simpática*, which caps out around Band 3. To hit **Grade 9**, you need precision on the exact grammar points examiners lay as traps: **collective singular vs plural agreement** (*mi familia es unida* vs *mis padres son comprensivos*), **fixed verb prepositions** (*llevarse bien con*, *confiar en*, *casarse con*, *soñar con*), the **personal *a*** before people (*admirar a mi abuela*), **hypothetical subjunctive relatives** (*busco un amigo que me apoye*), and seamless **Imperfect vs Preterite** contrasts between childhood habits and inspiring life achievements.",
+    "In Pearson Edexcel IGCSE Spanish (**4SP1**), Area C sits at the heart of Paper 1 Listening dialogues, Paper 2 Q6/Q7 extended essays, and Paper 3 Speaking picture-based discussion and topic conversations. Almost every candidate can write *mi madre es simpática*, which caps out around Band 3. To hit **Grade 9**, you need precision on the exact grammar points examiners lay as traps: **collective singular vs plural agreement** (*mi familia es unida* vs *mis padres son comprensivos*), **fixed verb prepositions** (*llevarse bien con*, *confiar en*, *casarse con*, *soñar con*), the **personal *a*** before people (*admirar a mi abuela*), **hypothetical subjunctive relatives** (*busco un amigo que me apoye*), and seamless **Imperfect vs Preterite** contrasts between childhood habits and inspiring life achievements.",
   guide: [
     {
       id: "family-and-descriptions",
@@ -20,7 +20,7 @@ export const guide: TopicGuide = {
           "1) Age uses **tener**, never *ser*: **Tengo dieciséis años**. 2) *La familia* is a **grammatically singular feminine noun** in Spanish, so its verb and adjective stay singular feminine (*mi familia **es** muy **comprensiva / unida***) — switch to *mis padres* or *mis familiares* if you want plural *son comprensivos*! 3) 'To trust' is **confiar en** (never *confiar a*): **confío en ellos**.",
       },
       body:
-        "Describing relationships in Edexcel **4SP0** relies on **reflexive and reciprocal verbs** — verbs where people act on themselves or *each other* (*nos llevamos*, *nos peleamos*, *se parecen*). Whenever two or more people do something to one another, plural reflexive pronouns (**nos**, **os**, **se**) carry the meaning *'each other'* automatically.\n\n" +
+        "Describing relationships in Edexcel **4SP1** relies on **reflexive and reciprocal verbs** — verbs where people act on themselves or *each other* (*nos llevamos*, *nos peleamos*, *se parecen*). Whenever two or more people do something to one another, plural reflexive pronouns (**nos**, **os**, **se**) carry the meaning *'each other'* automatically.\n\n" +
         "| Spanish Structure | Meaning | Yo (Single Subject) | Nosotros (Reciprocal 'Each Other') | Preposition Trap |\n" +
         "|---|---|---|---|---|\n" +
         "| **llevarse bien / mal con** | to get along well / badly with | *me llevo bien con mi hermana* | *nos llevamos genial* | **con** (+ *mí → conmigo*, *ti → contigo*) |\n" +
@@ -57,7 +57,7 @@ export const guide: TopicGuide = {
         "Match singular feminine *la familia* with singular *es… -a*, and memorise each relationship verb together with its non-negotiable Spanish preposition.",
       workedExamples: [
         {
-          title: "Edexcel Paper 2 Q3c Grammar Manipulation — Reflexive & Stem-Shift Verbs",
+          title: "Edexcel Paper 2 Q8 Grammar Manipulation — Reflexive & Stem-Shift Verbs",
           problem:
             "Complete each gap with the **present indicative** form of the verb in brackets:\n1. Yo _______ (*parecerse*) mucho a mi abuelo paterno.\n2. Mi hermano menor y yo _______ (*llevarse*) fenomenal aunque a veces discutimos.",
           steps: [
@@ -245,7 +245,7 @@ export const guide: TopicGuide = {
           "The **Imperfect** (*era, vivía, jugaba*) paints the **ongoing background stage and repeated childhood habits** ('was', 'lived', 'used to play every day'). Moving to the capital at age ten (*nos mudamos*) is a **single, completed life change** that closed that chapter — so it demands the **Preterite**!",
       },
       body:
-        "Narrating childhood memories (*los recuerdos de la niñez*) and contrasting generations (*la brecha generacional*) is a favourite Edexcel **4SP0** way to test the **Imperfect tense** (*el pretérito imperfecto*).\n\n" +
+        "Narrating childhood memories (*los recuerdos de la niñez*) and contrasting generations (*la brecha generacional*) is a favourite Edexcel **4SP1** way to test the **Imperfect tense** (*el pretérito imperfecto*).\n\n" +
         "**1. The Imperfect Toolkit — Regulars + ONLY 3 Irregulars!**\n\n" +
         "The Imperfect is the most regular tense in Spanish: *-ar* verbs take **-aba, -abas, -aba, -ábamos, -abais, -aban** (accent on *nosotros*!), *-er/-ir* verbs take **-ía, -ías, -ía, -íamos, -íais, -ían** (accent on every *í*!), and ONLY **three** verbs are irregular in the entire language:\n\n" +
         "| Infinitive | Yo | Tú | Él / Ella | Nosotros | Vosotros | Ellos / Ellas |\n" +
@@ -307,7 +307,7 @@ export const guide: TopicGuide = {
       ],
       keyPoints: [
         "Trigger phrases like **cuando era niño/a**, **de pequeño/a**, **en aquella época**, and **todos los veranos** naturally call for the **Imperfect**.",
-        "Check accents on *nosotros* imperfect forms: **jugábamos**, **éramos**, **íbamos**, **veíamos** — omitting them loses accuracy marks in Paper 2 Q3c!",
+        "Check accents on *nosotros* imperfect forms: **jugábamos**, **éramos**, **íbamos**, **veíamos** — omitting them loses accuracy marks in Paper 2 Q8!",
         "Remember *yo* and *él/ella* share the exact same ending in the Imperfect (*era*, *iba*, *solía*, *jugaba*), so include *yo* or *mi abuelo* if context could be ambiguous.",
         "Use **solía + infinitive** (*solía leer cómics*) in the Imperfect for childhood habits and **suelo + infinitive** (*suelo estudiar*) in the Present for current routines.",
       ],
@@ -508,8 +508,8 @@ export const guide: TopicGuide = {
     ],
     examMistakes: [
       "**Paper 1 Listening — Negation & Nuance Distractors**: Speakers rarely say simply *me llevo mal con mi hermano*. Listen for softeners like *nos llevábamos fatal de pequeños, pero **ahora** nos llevamos de maravilla* — check **which time frame** the question asks about!",
-      "**Paper 2 Q3c Grammar Gap-Fill**: When conjugating reflexive verbs like *casarse* or *sentirse*, candidates write *casaron* or *siente* and forget the reflexive pronoun (**se casaron**, **se siente**). Always check whether the infinitive in brackets ends in **-se**!",
-      "**Paper 2 Q3c Accents**: Writing *eramos*, *ibamos*, or *supero* (for 'she overcame') loses the mark because **éramos**, **íbamos**, and **superó** require written accents.",
+      "**Paper 2 Q8 Grammar Gap-Fill**: When conjugating reflexive verbs like *casarse* or *sentirse*, candidates write *casaron* or *siente* and forget the reflexive pronoun (**se casaron**, **se siente**). Always check whether the infinitive in brackets ends in **-se**!",
+      "**Paper 2 Q8 Accents**: Writing *eramos*, *ibamos*, or *supero* (for 'she overcame') loses the mark because **éramos**, **íbamos**, and **superó** require written accents.",
       "**Paper 2 Q6 & Q7 Gender Trap on *-ista* Adjectives**: Writing *mi hermano es egoísto* — adjectives ending in **-ista** (*egoísta, optimista, realista*) NEVER change to *-isto* in the masculine!",
       "**Paper 2 Q7 Time-Frame Balance**: On a childhood or role-model essay, writing 140 words solely in the Present or Imperfect caps your Grammatical Range score. Deliberately weave in Imperfect (*cuando era joven*), Preterite (*un día decidió…*), Present (*hoy en día me inspira*), and Future/Conditional (*en el futuro intentaré…*).",
       "**Paper 3 Speaking Follow-Ups**: If the examiner asks *¿Qué cualidades debe tener un buen amigo?*, avoid listing bare adjectives (*simpático, leal*). Frame a full clause with *debe + inf* or the Grade-9 subjunctive: *Para mí, es imprescindible tener un amigo que **sea** leal y que **sepa** escuchar.*",

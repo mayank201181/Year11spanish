@@ -272,6 +272,11 @@ export const drills: Drill[] = [
       const yoInd = conjugate(inf, "present", "yo");
       const vInfo = verbInfo(inf)!;
       const isDishes = vInfo.tags.includes("dishes");
+      // Stem-changers do not follow the plain "yo stem + ending" recipe in nosotros/vosotros.
+      const bootReset =
+        (person === "nosotros" || person === "vosotros") &&
+        vInfo.tags.some((t) => t.startsWith("stem-")) &&
+        !form.startsWith(yoInd.slice(0, -1));
 
       const traps =
         indForm !== form
@@ -299,6 +304,9 @@ export const drills: Drill[] = [
               `Step 1: Present indicative *yo* of **${inf}** → **${yoInd}**.`,
               `Step 2: Drop *-o*${vInfo.group === "ar" && /[cgz]ar$/.test(inf) ? " and apply the *-car/-gar/-zar* spelling shift before *e*" : ""}.`,
               `Step 3: Attach the opposite **-${vInfo.group === "ar" ? "e" : "a"}** ending for **${PERSON_LABEL[person]}** → **${form}**.`,
+              ...(bootReset
+                ? [`Careful: boot verbs lose the stem change in *nosotros/vosotros* (*-ir* verbs keep only *e→i* / *o→u*), so the form is **${form}**.`]
+                : []),
             ],
       };
     },
@@ -421,20 +429,22 @@ export const drills: Drill[] = [
         };
       }
 
+      // The printed si-clause always uses tener: only *tuviera la oportunidad* makes sense.
+      const siRow = IMP_SUBJ_VERBS[0];
       const accept = acceptedForms(mainInf, "conditional", person);
       const futTrap = conjugate(mainInf, "future", person);
       return {
-        prompt: `Complete the main clause of this **Type 2 hypothetical 'si' sentence** with the **conditional** of **${mainInf}** (*${PERSON_LABEL[person]}*):\n\n*Si ${row.ra[person]} la oportunidad, _______ (${mainInf}) sin dudarlo.* (Write ONLY the missing verb.)`,
+        prompt: `Complete the main clause of this **Type 2 hypothetical 'si' sentence** with the **conditional** of **${mainInf}** (*${PERSON_LABEL[person]}*):\n\n*Si ${siRow.ra[person]} la oportunidad, _______ (${mainInf}) sin dudarlo.* (Write ONLY the missing verb.)`,
         answer: { type: "text", accept, display: condForm },
         traps: [
           {
             spec: { type: "text", accept: [futTrap] },
-            feedback: `*${futTrap}* is the simple future (used with Type 1 *Si tengo…*); after imperfect subjunctive *Si ${row.ra[person]}*, pair it with the **conditional** (*${condForm}*)!`,
+            feedback: `*${futTrap}* is the simple future (used with Type 1 *Si tengo…*); after imperfect subjunctive *Si ${siRow.ra[person]}*, pair it with the **conditional** (*${condForm}*)!`,
           },
         ],
-        hint: `Pair *Si + imperfect subjunctive (${row.ra[person]})* with the **conditional** (*-ía, -ías, -ía, -íamos, -íais, -ían*).`,
+        hint: `Pair *Si + imperfect subjunctive (${siRow.ra[person]})* with the **conditional** (*-ía, -ías, -ía, -íamos, -íais, -ían*).`,
         solution: [
-          `*Si ${row.ra[person]}* is imperfect subjunctive, so the consequence clause takes the **conditional**.`,
+          `*Si ${siRow.ra[person]}* is imperfect subjunctive, so the consequence clause takes the **conditional**.`,
           `Conditional of **${mainInf}** (*${PERSON_LABEL[person]}*) = **${condForm}**.`,
         ],
       };

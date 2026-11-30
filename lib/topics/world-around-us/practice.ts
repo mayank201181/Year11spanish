@@ -131,10 +131,10 @@ export const practice: TopicPractice = {
         },
       ],
       hints: [
-        "Either common 4SP0 masculine term (*el p…* or *el d…*) is accepted!",
+        "Either common 4SP1 masculine term (*el p…* or *el d…*) is accepted!",
       ],
       solution: [
-        "In Edexcel 4SP0, 'unemployment' is **el paro** or **el desempleo**.",
+        "In Edexcel 4SP1, 'unemployment' is **el paro** or **el desempleo**.",
       ],
     },
     {
@@ -227,7 +227,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "world-around-us-p1",
-      title: "Area D Practice Paper 1 — Paper 2 Reading, Q3c Grammar & Q6 Writing",
+      title: "Area D Practice Paper 1 — Paper 2 Reading, Q8 Grammar & Q6 Writing",
       questions: [
         {
           id: "world-around-us-p1-q01",
@@ -257,7 +257,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "climate-and-pollution",
           question:
-            "Edexcel Q3c Gender Agreement — Complete with the accurate singular feminine or masculine form of **limpio**: *«En algunas aldeas rurales todavía falta el agua _______ .»* (Write ONLY the missing adjective.)",
+            "Edexcel Q8 Gender Agreement — Complete with the accurate singular feminine or masculine form of **limpio**: *«En algunas aldeas rurales todavía falta el agua _______ .»* (Write ONLY the missing adjective.)",
           answer: { type: "text", accept: ["limpia"] },
           traps: [
             {
@@ -281,7 +281,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "climate-and-pollution",
           question:
-            "Edexcel Q3c Grammar — Complete the sentence with the **preterite** form of **destruir** (*ellos*): *«El año pasado los incendios forestales _______ muchos bosques.»* (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete the sentence with the **preterite** form of **destruir** (*ellos*): *«El año pasado los incendios forestales _______ muchos bosques.»* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: acceptedForms("destruir", "preterite", "ellos") },
           traps: [
             {
@@ -326,7 +326,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "sustainability-and-action",
           question:
-            "Edexcel Q3c Grammar — Complete with the **preterite** form of **reutilizar** (*yo*): *«Durante la campaña ecológica del colegio, _______ mis cuadernos viejos.»* (Write ONLY the missing verb, with its accent.)",
+            "Edexcel Q8 Grammar — Complete with the **preterite** form of **reutilizar** (*yo*): *«Durante la campaña ecológica del colegio, _______ mis cuadernos viejos.»* (Write ONLY the missing verb, with its accent.)",
           answer: { type: "text", accept: acceptedForms("reutilizar", "preterite", "yo") },
           traps: [
             {
@@ -373,7 +373,7 @@ export const practice: TopicPractice = {
           difficulty: "challenge",
           guideRef: "sustainability-and-action",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present subjunctive** of **apagar** (*nosotros*): *«El director nos pide que _______ el aire acondicionado al salir del aula.»* (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **present subjunctive** of **apagar** (*nosotros*): *«El director nos pide que _______ el aire acondicionado al salir del aula.»* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: acceptedForms("apagar", "subjunctive", "nosotros") },
           traps: [
             {
@@ -441,7 +441,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "charity-and-volunteering",
           question:
-            "Edexcel Q3c Grammar — Complete with the **simple future** of **hacer** (*yo*): *«El verano próximo _______ trabajo voluntario en un hospital infantil.»* (Write ONLY the missing verb, with its accent.)",
+            "Edexcel Q8 Grammar — Complete with the **simple future** of **hacer** (*yo*): *«El verano próximo _______ trabajo voluntario en un hospital infantil.»* (Write ONLY the missing verb, with its accent.)",
           answer: { type: "text", accept: acceptedForms("hacer", "future", "yo") },
           traps: [
             {
@@ -596,7 +596,7 @@ export const practice: TopicPractice = {
 
     {
       id: "world-around-us-p2",
-      title: "Area D Practice Paper 2 — Higher Inference, Subjunctive & Digital Ethics",
+      title: "Area D Practice Paper 2 — Advanced Inference, Subjunctive & Digital Ethics",
       questions: [
         {
           id: "world-around-us-p2-q01",
@@ -625,7 +625,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "climate-and-pollution",
           question:
-            "Edexcel Q3c Gender Agreement — Complete with the accurate masculine or feminine singular form of **extremo**: *«En el desierto de Atacama, el clima es _______ .»* (Write ONLY the missing adjective.)",
+            "Edexcel Q8 Gender Agreement — Complete with the accurate masculine or feminine singular form of **extremo**: *«En el desierto de Atacama, el clima es _______ .»* (Write ONLY the missing adjective.)",
           answer: { type: "text", accept: ["extremo"] },
           traps: [
             {
@@ -648,7 +648,7 @@ export const practice: TopicPractice = {
           difficulty: "challenge",
           guideRef: "sustainability-and-action",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present subjunctive** of **producir** (*ellas*): *«Es fundamental que las empresas _______ menos envases de plástico.»* (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **present subjunctive** of **producir** (*ellas*): *«Es fundamental que las empresas _______ menos envases de plástico.»* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: acceptedForms("producir", "subjunctive", "ellos") },
           traps: [
             {
@@ -672,7 +672,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "sustainability-and-action",
           question:
-            "Edexcel Q3c Grammar — Complete with the **conditional** form of **deber** (*nosotros*): *«Todos nosotros _______ usar bolsas reutilizables al hacer la compra.»* (Write ONLY the missing verb, with its accent.)",
+            "Edexcel Q8 Grammar — Complete with the **conditional** form of **deber** (*nosotros*): *«Todos nosotros _______ usar bolsas reutilizables al hacer la compra.»* (Write ONLY the missing verb, with its accent.)",
           answer: { type: "text", accept: acceptedForms("deber", "conditional", "nosotros") },
           traps: [
             {
@@ -761,7 +761,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "charity-and-volunteering",
           question:
-            "Edexcel Q3c Grammar — Complete with the **imperfect** form of **ser** (*ellos*): *«Cuando ayudaba en la residencia de ancianos, todos los residentes _______ muy agradecidos.»* (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **imperfect** form of **ser** (*ellos*): *«Cuando ayudaba en la residencia de ancianos, todos los residentes _______ muy agradecidos.»* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: acceptedForms("ser", "imperfect", "ellos") },
           traps: [
             {
@@ -827,7 +827,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "digital-media-and-tech",
           question:
-            "Edexcel Q3c Grammar — Complete with the **preterite** form of **descargar** (*yo*): *«Ayer _______ una aplicación gratuita para aprender vocabulario.»* (Write ONLY the missing verb, with its accent.)",
+            "Edexcel Q8 Grammar — Complete with the **preterite** form of **descargar** (*yo*): *«Ayer _______ una aplicación gratuita para aprender vocabulario.»* (Write ONLY the missing verb, with its accent.)",
           answer: { type: "text", accept: acceptedForms("descargar", "preterite", "yo") },
           traps: [
             {
@@ -850,7 +850,7 @@ export const practice: TopicPractice = {
           difficulty: "challenge",
           guideRef: "digital-media-and-tech",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present subjunctive** of **subir** (*tú*): *«Te recomiendo que no _______ fotos con el uniforme del colegio a Internet.»* (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **present subjunctive** of **subir** (*tú*): *«Te recomiendo que no _______ fotos con el uniforme del colegio a Internet.»* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: acceptedForms("subir", "subjunctive", "tú") },
           traps: [
             {

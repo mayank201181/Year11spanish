@@ -56,7 +56,7 @@ export function EpisodesHub() {
           </div>
           <h1 className="mt-2 text-2xl font-black sm:text-3xl">{SHOW_TITLE}</h1>
           <p className="text-sm text-ink-2">
-            One episode for every Pearson Edexcel IGCSE Spanish (4SP0) unit — featuring Examiner Grade-9 Traps, Lola&apos;s ruthless grammar checks, and three pause challenges.
+            One episode for every Pearson Edexcel IGCSE Spanish (4SP1) unit — featuring Examiner Grade-9 Traps, Lola&apos;s ruthless grammar checks, and three pause challenges.
           </p>
         </div>
         <label className="flex cursor-pointer items-center gap-2 text-sm font-bold">

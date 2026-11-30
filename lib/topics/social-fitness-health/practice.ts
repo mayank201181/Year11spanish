@@ -109,7 +109,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "sports-and-events",
       question:
-        "Complete the Paper 2 Q3c gap with the **preterite** form of **jugar** (*yo*): *El domingo pasado _______ al tenis con mi primo.* (Write ONLY the missing verb.)",
+        "Complete the Paper 2 Q8 gap with the **preterite** form of **jugar** (*yo*): *El domingo pasado _______ al tenis con mi primo.* (Write ONLY the missing verb.)",
       answer: {
         type: "text",
         accept: acceptedForms("jugar", "preterite", "yo"),
@@ -247,7 +247,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "social-fitness-health-p1",
-      title: "Area E Practice Paper 1 — Lifestyle, Addictions & Sports Grammar (4SP0 Style)",
+      title: "Area E Practice Paper 1 — Lifestyle, Addictions & Sports Grammar (4SP1 Style)",
       questions: [
         {
           id: "social-fitness-health-p1-q01",
@@ -281,7 +281,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "healthy-living-and-diet",
           question:
-            "Complete the Paper 2 Q3c gap with the **present tense** form of **soler** (*yo*): *Entre semana _______ desayunar fruta fresca y yogur natural.* (Write ONLY the missing verb.)",
+            "Complete the Paper 2 Q8 gap with the **present tense** form of **soler** (*yo*): *Entre semana _______ desayunar fruta fresca y yogur natural.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("soler", "present", "yo"),
@@ -444,7 +444,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "sports-and-events",
           question:
-            "Complete the Paper 2 Q3c gap with the **present tense** form of **hacer** (*yo*): *Para aliviar el estrés, _______ natación y artes marciales cada viernes.* (Write ONLY the missing verb.)",
+            "Complete the Paper 2 Q8 gap with the **present tense** form of **hacer** (*yo*): *Para aliviar el estrés, _______ natación y artes marciales cada viernes.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("hacer", "present", "yo"),
@@ -526,7 +526,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "sports-and-events",
           question:
-            "Complete the Paper 2 Q3c gap with the **preterite** form of **practicar** (*yo*): *Durante el campamento de verano _______ piragüismo por primera vez.* (Write ONLY the missing verb.)",
+            "Complete the Paper 2 Q8 gap with the **preterite** form of **practicar** (*yo*): *Durante el campamento de verano _______ piragüismo por primera vez.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("practicar", "preterite", "yo"),
@@ -574,7 +574,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "healthy-living-and-diet",
           question:
-            "Complete the Paper 2 Q3c gap with the **present subjunctive** form of **dormir** (*tú*): *Es imprescindible que _______ ocho horas antes del examen.* (Write ONLY the missing verb.)",
+            "Complete the Paper 2 Q8 gap with the **present subjunctive** form of **dormir** (*tú*): *Es imprescindible que _______ ocho horas antes del examen.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("dormir", "subjunctive", "tú"),
@@ -602,7 +602,7 @@ export const practice: TopicPractice = {
           guideRef: "healthy-living-and-diet",
           marks: 4,
           question:
-            "Edexcel 4SP0 Paper 2 Q6 Style (Short Writing — 4 marks):\nWrite 4–5 connected sentences **in Spanish** about healthy living for your school magazine, addressing ALL four bullet points:\n1. What you usually eat or drink to stay healthy.\n2. One sport or exercise you do (using an ongoing duration idiom if possible).\n3. One unhealthy habit young people should avoid (and why).\n4. What you will do next weekend to relax and recharge.",
+            "Edexcel 4SP1 Paper 2 Q6 Style (Short Writing — 4 marks):\nWrite 4–5 connected sentences **in Spanish** about healthy living for your school magazine, addressing ALL four bullet points:\n1. What you usually eat or drink to stay healthy.\n2. One sport or exercise you do (using an ongoing duration idiom if possible).\n3. One unhealthy habit young people should avoid (and why).\n4. What you will do next weekend to relax and recharge.",
           modelAnswer:
             "Para mantenerme en forma, suelo seguir una dieta equilibrada con mucha verdura, fruta fresca y agua mineral. Además, llevo cuatro años haciendo natación en el polideportivo municipal porque me relaja muchísimo. En mi opinión, es imprescindible que los adolescentes eviten fumar o tomar comida basura, ya que es muy perjudicial para los pulmones y el corazón. El próximo fin de semana voy a descansar y pasear por el parque con mis amigos para desconectar y recargar las pilas.",
           markScheme: [
@@ -638,7 +638,7 @@ export const practice: TopicPractice = {
           guideRef: "smoking-alcohol-stress",
           marks: 4,
           question:
-            "Edexcel 4SP0 Paper 3 Speaking Follow-Up (Written Practice — 4 marks):\nRespond **in Spanish** to your examiner's four-part prompt on teenage health & exam stress:\n- Why some teenagers start vaping or drinking alcohol.\n- A specific health consequence of tobacco or alcohol.\n- One past occasion when you felt exhausted or unwell during exams.\n- Subjunctive advice you would give a friend to manage academic stress.",
+            "Edexcel 4SP1 Paper 3 Speaking Follow-Up (Written Practice — 4 marks):\nRespond **in Spanish** to your examiner's four-part prompt on teenage health & exam stress:\n- Why some teenagers start vaping or drinking alcohol.\n- A specific health consequence of tobacco or alcohol.\n- One past occasion when you felt exhausted or unwell during exams.\n- Subjunctive advice you would give a friend to manage academic stress.",
           modelAnswer:
             "Muchos jóvenes empiezan a beber o a probar cigarrillos electrónicos por la presión del grupo y la curiosidad. Sin embargo, el tabaco es peligrosísimo porque daña los pulmones y crea una adicción muy fuerte. El trimestre pasado estuve completamente agotada y me dolía muchísimo la cabeza porque dormía apenas cinco horas. Por eso, aconsejo a mi mejor amigo que duerma ocho horas diarias y que haga ejercicio al aire libre.",
           markScheme: [
@@ -672,7 +672,7 @@ export const practice: TopicPractice = {
 
     {
       id: "social-fitness-health-p2",
-      title: "Area E Practice Paper 2 — Cinema, Music, Reading & Eating Out (4SP0 Style)",
+      title: "Area E Practice Paper 2 — Cinema, Music, Reading & Eating Out (4SP1 Style)",
       questions: [
         {
           id: "social-fitness-health-p2-q01",
@@ -700,7 +700,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "cinema-music-reading",
           question:
-            "Complete the Paper 2 Q3c gap with the **preterite** form of **ver** (*nosotros*): *El viernes por la noche _______ una comedia romántica en el cine.* (Write ONLY the missing verb.)",
+            "Complete the Paper 2 Q8 gap with the **preterite** form of **ver** (*nosotros*): *El viernes por la noche _______ una comedia romántica en el cine.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("ver", "preterite", "nosotros"),
@@ -727,7 +727,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "cinema-music-reading",
           question:
-            "Complete the Paper 2 Q3c gap with the **preterite** form of **leer** (*ella*): *Mi prima _______ la novela entera en dos días.* (Write ONLY the missing verb.)",
+            "Complete the Paper 2 Q8 gap with the **preterite** form of **leer** (*ella*): *Mi prima _______ la novela entera en dos días.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: ["leyó", "ella leyó"],
@@ -828,7 +828,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "eating-out-and-complaints",
           question:
-            "Complete the Paper 2 Q3c gap with the **preterite** form of **traer** (*él*): *El camarero nos _______ el menú del día enseguida.* (Write ONLY the missing verb.)",
+            "Complete the Paper 2 Q8 gap with the **preterite** form of **traer** (*él*): *El camarero nos _______ el menú del día enseguida.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: ["trajo", "él trajo"],
@@ -958,7 +958,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "eating-out-and-complaints",
           question:
-            "Complete the Paper 2 Q3c gap with the **conditional** form of **recomendar** (*yo*): *Sinceramente, no _______ ese restaurante porque el servicio fue pésimo.* (Write ONLY the missing verb.)",
+            "Complete the Paper 2 Q8 gap with the **conditional** form of **recomendar** (*yo*): *Sinceramente, no _______ ese restaurante porque el servicio fue pésimo.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("recomendar", "conditional", "yo"),
@@ -1013,7 +1013,7 @@ export const practice: TopicPractice = {
           guideRef: "cinema-music-reading",
           marks: 4,
           question:
-            "Edexcel 4SP0 Paper 2 Q7 Style (Cultural Review — 4 marks):\nWrite a short paragraph **in Spanish** reviewing a film, concert, or book for your school blog. Address ALL four points:\n1. What you watched, attended, or read recently (using the preterite).\n2. What the story/music was about (using *tratar de* or describing the style).\n3. A balanced opinion with two specific review adjectives (one positive, one critical or nuanced).\n4. What cultural activity you plan to enjoy next month.",
+            "Edexcel 4SP1 Paper 2 Q7 Style (Cultural Review — 4 marks):\nWrite a short paragraph **in Spanish** reviewing a film, concert, or book for your school blog. Address ALL four points:\n1. What you watched, attended, or read recently (using the preterite).\n2. What the story/music was about (using *tratar de* or describing the style).\n3. A balanced opinion with two specific review adjectives (one positive, one critical or nuanced).\n4. What cultural activity you plan to enjoy next month.",
           modelAnswer:
             "El sábado pasado fui al cine con mis primos y vimos una película de ciencia ficción española. La trama trata de una astronauta valiente que descubre un planeta misterioso. Por un lado, la banda sonora y los efectos especiales fueron inolvidables, pero por otro lado el final me pareció un poco predecible. El mes que viene asistiré a un concierto en directo de mi grupo favorito.",
           markScheme: [
@@ -1049,7 +1049,7 @@ export const practice: TopicPractice = {
           guideRef: "eating-out-and-complaints",
           marks: 4,
           question:
-            "Edexcel 4SP0 Paper 2 Q7 Style (Restaurant Narrative — 4 marks):\nWrite a short account **in Spanish** of eating out at a restaurant, covering ALL four bullet points:\n1. Who you went with and what dishes you ordered (*pedir*).\n2. One problem with the food or table (*estar* + state adjective).\n3. How you complained politely or how the staff responded.\n4. Whether you would recommend the place and where you will celebrate your next family meal.",
+            "Edexcel 4SP1 Paper 2 Q7 Style (Restaurant Narrative — 4 marks):\nWrite a short account **in Spanish** of eating out at a restaurant, covering ALL four bullet points:\n1. Who you went with and what dishes you ordered (*pedir*).\n2. One problem with the food or table (*estar* + state adjective).\n3. How you complained politely or how the staff responded.\n4. Whether you would recommend the place and where you will celebrate your next family meal.",
           modelAnswer:
             "El domingo pasado cené en un restaurante nuevo del centro con mis padres y de segundo plato pedí pescado asado. Por desgracia, la sopa estaba completamente fría y además un tenedor estaba sucio. Nos quejamos educadamente al camarero, quien nos pidió disculpas y nos trajo platos calientes enseguida. Aunque el postre casero estaba riquísimo, no recomendaría aquel local, así que el próximo mes iremos a una marisquería tradicional.",
           markScheme: [
@@ -1297,7 +1297,7 @@ export const practice: TopicPractice = {
       guideRef: "sports-and-events",
       marks: 4,
       question:
-        "Edexcel 4SP0 Paper 2 Q7 Stretch (130–150 Word Mini-Essay — 4 marks):\nWrite a cohesive Grade-9 response **in Spanish** evaluating the role of sport and leisure in young people's lives. Include ALL four elements:\n1. Your current weekly fitness/cultural routine using at least one idiom (*llevar + gerund*, *desde hace*, or *soler*).\n2. A specific past sporting tournament, match, or concert you took part in or attended (combining preterite and imperfect).\n3. One advantage AND one drawback of hosting major international sporting events.\n4. A hypothetical Grade-9 *si*-clause (*Si tuviera...*) OR a future resolution + subjunctive recommendation.",
+        "Edexcel 4SP1 Paper 2 Q7 Stretch (130–150 Word Mini-Essay — 4 marks):\nWrite a cohesive Grade-9 response **in Spanish** evaluating the role of sport and leisure in young people's lives. Include ALL four elements:\n1. Your current weekly fitness/cultural routine using at least one idiom (*llevar + gerund*, *desde hace*, or *soler*).\n2. A specific past sporting tournament, match, or concert you took part in or attended (combining preterite and imperfect).\n3. One advantage AND one drawback of hosting major international sporting events.\n4. A hypothetical Grade-9 *si*-clause (*Si tuviera...*) OR a future resolution + subjunctive recommendation.",
       modelAnswer:
         "Para desconectar de los estudios y mantenerme sana, llevo cinco años jugando al tenis y suelo tocar el piano cada tarde. El verano pasado asistí a un torneo regional impresionante donde hacía muchísimo calor, pero el ambiente era inolvidable y nuestro equipo ganó una medalla. Recuerdo que estaba muy nerviosa antes del primer partido, pero mis compañeras me animaron sin parar y al final celebramos la victoria juntas en la plaza del pueblo. Por un lado, los Juegos Olímpicos fomentan el deporte y atraen turismo; sin embargo, por otro lado cuestan millones y provocan atascos enormes; además, muchas veces los estadios nuevos quedan vacíos después del evento. Si tuviera más tiempo libre el año que viene, haría atletismo también, y recomiendo que todos los jóvenes practiquen algún deporte al aire libre para cuidar su salud mental.",
       markScheme: [

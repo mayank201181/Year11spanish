@@ -67,7 +67,7 @@ const TIPS = [
   {
     icon: "🎯",
     title: "Watch written accents (á é í ó ú ñ ü)",
-    text: "In Edexcel 4SP0 Paper 2 Q3c and Q7, a missing accent can change the tense or meaning (hablo vs habló, esta vs está). Use the on-screen accent keys every time.",
+    text: "In Edexcel 4SP1 Paper 2 Q8 and Q7, a missing accent can change the tense or meaning (hablo vs habló, esta vs está). Use the on-screen accent keys every time.",
   },
   {
     icon: "⏳",

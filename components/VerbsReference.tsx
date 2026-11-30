@@ -1,5 +1,5 @@
 "use client";
-// Dedicated /verbs interactive 8-Tense IGCSE Spanish (4SP0) Verb Conjugator & Reference.
+// Dedicated /verbs interactive 8-Tense IGCSE Spanish (4SP1) Verb Conjugator & Reference.
 import { useMemo, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import {
@@ -60,14 +60,14 @@ export function VerbsReference() {
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <div className="flex flex-wrap gap-2">
-              <span className="chip border-0 bg-brand-soft text-brand">🔤 {VERBS.length} IGCSE 4SP0 Verbs</span>
+              <span className="chip border-0 bg-brand-soft text-brand">🔤 {VERBS.length} IGCSE 4SP1 Verbs</span>
               <span className="chip border-0 bg-accent-soft text-warn">⏳ All 8 Tenses &amp; Subjunctive</span>
             </div>
             <h1 className="mt-2 text-2xl font-black tracking-tight sm:text-3xl">
               8-Tense IGCSE Verb Conjugator &amp; Reference
             </h1>
             <p className="mt-1 max-w-2xl text-sm text-ink-2">
-              In Edexcel 4SP0 Paper 2 Q3c (grammar gap-fill) and Q7 (130–150 word writing), accurate verb endings and written accents earn top-band Linguistic Knowledge &amp; Accuracy marks. Tap any form to hear it!
+              In Edexcel 4SP1 Paper 2 Q8 (grammar gap-fill) and Q7 (130–150 word writing), accurate verb endings and written accents earn top-band Linguistic Knowledge &amp; Accuracy marks. Tap any form to hear it!
             </p>
           </div>
           <div className="flex flex-wrap gap-2">

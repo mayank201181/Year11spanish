@@ -43,7 +43,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "holidays-and-accommodation",
       question:
-        "Edexcel Paper 2 Q3c style — Complete the sentence with the **preterite** form of **buscar** (*yo*): *Ayer _______ un albergue juvenil en Internet.* (Write ONLY the missing verb.)",
+        "Edexcel Paper 2 Q8 style — Complete the sentence with the **preterite** form of **buscar** (*yo*): *Ayer _______ un albergue juvenil en Internet.* (Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("buscar", "preterite", "yo") },
       traps: [
         {
@@ -101,7 +101,7 @@ export const practice: TopicPractice = {
         "Example: *El tren sale del ___ cuatro.*",
       ],
       solution: [
-        "'Train platform' in Edexcel `4SP0` station announcements is **el andén**.",
+        "'Train platform' in Edexcel `4SP1` station announcements is **el andén**.",
       ],
     },
     {
@@ -217,7 +217,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "home-and-abroad-p1",
-      title: "Home & Abroad — Practice Paper 1 (Reading, Q3c Grammar & Short Writing)",
+      title: "Home & Abroad — Practice Paper 1 (Reading, Q8 Grammar & Short Writing)",
       questions: [
         {
           id: "home-and-abroad-p1-q01",
@@ -237,7 +237,7 @@ export const practice: TopicPractice = {
           difficulty: "warmup",
           guideRef: "holidays-and-accommodation",
           question:
-            "Q3c Grammar — Complete with the **preterite** form of **ir** (*nosotros*): *El julio pasado _______ de vacaciones a Menorca.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete with the **preterite** form of **ir** (*nosotros*): *El julio pasado _______ de vacaciones a Menorca.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: acceptedForms("ir", "preterite", "nosotros") },
           traps: [
             {
@@ -259,7 +259,7 @@ export const practice: TopicPractice = {
           traps: [
             {
               spec: { type: "text", accept: ["en"] },
-              feedback: "Standard Edexcel `4SP0` Spanish uses **por la mañana**, never *en la mañana*!",
+              feedback: "Standard Edexcel `4SP1` Spanish uses **por la mañana**, never *en la mañana*!",
             },
           ],
           hints: ["Think of **___ la mañana / ___ la tarde / ___ la noche**."],
@@ -292,7 +292,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "holidays-and-accommodation",
           question:
-            "Q3c Grammar — Complete with the **imperfect** form of **estar** (*él/ella*) to describe the background state of the room: *Cuando entramos, la habitación _______ muy sucia.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete with the **imperfect** form of **estar** (*él/ella*) to describe the background state of the room: *Cuando entramos, la habitación _______ muy sucia.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: ["estaba", "ella estaba"] },
           traps: [
             {
@@ -314,7 +314,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "holidays-and-accommodation",
           question:
-            "Q3c Grammar — Complete with the **preterite** form of **quejarse** (*yo* — include the reflexive pronoun!): *Por eso, _______ inmediatamente al director del hotel.* (Write ONLY the reflexive pronoun + verb.)",
+            "Q8 Grammar — Complete with the **preterite** form of **quejarse** (*yo* — include the reflexive pronoun!): *Por eso, _______ inmediatamente al director del hotel.* (Write ONLY the reflexive pronoun + verb.)",
           answer: { type: "text", accept: acceptedForms("quejarse", "preterite", "yo") },
           traps: [
             {
@@ -336,7 +336,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "transport-and-directions",
           question:
-            "Q3c Grammar — Complete the polite **usted** direction with the **usted imperative** (same as present subjunctive, 3rd person singular) of **girar**: *Al llegar al semáforo, _______ a la izquierda.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete the polite **usted** direction with the **usted imperative** (same as present subjunctive, 3rd person singular) of **girar**: *Al llegar al semáforo, _______ a la izquierda.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: ["gire", "usted gire"] },
           traps: [
             {
@@ -358,7 +358,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "transport-and-directions",
           question:
-            "Q3c Grammar — Complete with the **preterite** form of **perder** (*nosotros*): *Por culpa del tráfico, _______ el avión a Lisboa.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete with the **preterite** form of **perder** (*nosotros*): *Por culpa del tráfico, _______ el avión a Lisboa.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: acceptedForms("perder", "preterite", "nosotros") },
           hints: [
             "*Perder* is a regular *-er* verb in the Preterite (*-í, -iste, -ió, -imos…*).",
@@ -375,7 +375,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "weather-and-climate",
           question:
-            "Q3c Grammar — Complete with the **preterite** (3rd person singular) of **hacer**: *El primer día _______ un tiempo maravilloso en Tenerife.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete with the **preterite** (3rd person singular) of **hacer**: *El primer día _______ un tiempo maravilloso en Tenerife.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: ["hizo"] },
           traps: [
             {
@@ -463,7 +463,7 @@ export const practice: TopicPractice = {
           difficulty: "challenge",
           guideRef: "festivals-and-customs",
           question:
-            "Q3c Grammar — Complete with the **preterite** form of **vestirse** (*ellos/ellas* — watch the *-ir* sandal stem change *e → i* and include **se**!): *En Pamplona todos los participantes _______ de blanco y rojo.* (Write ONLY the reflexive pronoun + verb.)",
+            "Q8 Grammar — Complete with the **preterite** form of **vestirse** (*ellos/ellas* — watch the *-ir* sandal stem change *e → i* and include **se**!): *En Pamplona todos los participantes _______ de blanco y rojo.* (Write ONLY the reflexive pronoun + verb.)",
           answer: { type: "text", accept: acceptedForms("vestirse", "preterite", "ellos") },
           traps: [
             {
@@ -520,7 +520,7 @@ export const practice: TopicPractice = {
           guideRef: "holidays-and-accommodation",
           marks: 4,
           question:
-            "Edexcel Paper 3 Section A Role-Play Simulation (in **Spanish**, formal **usted**).\nYou are speaking to a hotel receptionist in Málaga because your room has problems. Write four short sentences in **Spanish** covering:\n- a polite greeting explaining that there is a problem with your room\n- one fault inside the bedroom or bathroom right now\n- something that was missing when you arrived\n- a polite question asking to change rooms or speak to the manager",
+            "Transactional Speaking Practice (in **Spanish**, formal **usted**).\nYou are speaking to a hotel receptionist in Málaga because your room has problems. Write four short sentences in **Spanish** covering:\n- a polite greeting explaining that there is a problem with your room\n- one fault inside the bedroom or bathroom right now\n- something that was missing when you arrived\n- a polite question asking to change rooms or speak to the manager",
           hints: [
             "Open politely with **Perdone, buenas tardes: tengo un problema con mi habitación…**",
             "Use **está averiado / está sucio** for faults and singular **no había…** for what was missing.",
@@ -553,7 +553,7 @@ export const practice: TopicPractice = {
 
     {
       id: "home-and-abroad-p2",
-      title: "Home & Abroad — Practice Paper 2 (Higher Reading, Q3c Manipulation & Paper 2 Q7 Essay)",
+      title: "Home & Abroad — Practice Paper 2 (Advanced Reading, Q8 Manipulation & Paper 2 Q7 Essay)",
       questions: [
         {
           id: "home-and-abroad-p2-q01",
@@ -575,7 +575,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "transport-and-directions",
           question:
-            "Q3c Grammar — Complete with the **preterite** form of **llegar** (*yo* — watch the *-gar* spelling rule!): *Anoche _______ a la estación cinco minutos antes de la salida.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete with the **preterite** form of **llegar** (*yo* — watch the *-gar* spelling rule!): *Anoche _______ a la estación cinco minutos antes de la salida.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: acceptedForms("llegar", "preterite", "yo") },
           traps: [
             {
@@ -597,7 +597,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "transport-and-directions",
           question:
-            "Q3c Grammar — Complete the polite **usted** direction with the **usted imperative** of **cruzar** (watch *-zar → -ce*!): *Señora, _______ la avenida por el paso de peatones.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete the polite **usted** direction with the **usted imperative** of **cruzar** (watch *-zar → -ce*!): *Señora, _______ la avenida por el paso de peatones.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: ["cruce", "usted cruce"] },
           traps: [
             {
@@ -640,7 +640,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "holidays-and-accommodation",
           question:
-            "Q3c Grammar — Complete with the **perfect** tense (*pretérito perfecto*: *haber + participio*) of **descubrir** (*nosotros*): *Este verano _______ calas preciosas en Baleares.* (Write ONLY the 2-word verb form.)",
+            "Q8 Grammar — Complete with the **perfect** tense (*pretérito perfecto*: *haber + participio*) of **descubrir** (*nosotros*): *Este verano _______ calas preciosas en Baleares.* (Write ONLY the 2-word verb form.)",
           answer: { type: "text", accept: acceptedForms("descubrir", "perfect", "nosotros") },
           traps: [
             {
@@ -662,7 +662,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "weather-and-climate",
           question:
-            "Q3c Grammar — Complete with the **imperfect** (3rd person singular) of **llover**: *Mientras esperábamos el autobús, _______ sin parar.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete with the **imperfect** (3rd person singular) of **llover**: *Mientras esperábamos el autobús, _______ sin parar.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: ["llovía"] },
           traps: [
             {
@@ -684,7 +684,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "weather-and-climate",
           question:
-            "Q3c Grammar — Complete with the **simple future** (3rd person singular) of impersonal **haber**: *Según la radio, esta noche _______ una tormenta eléctrica.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete with the **simple future** (3rd person singular) of impersonal **haber**: *Según la radio, esta noche _______ una tormenta eléctrica.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: ["habrá"] },
           traps: [
             {
@@ -706,7 +706,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "regions-and-towns",
           question:
-            "Q3c Grammar — Complete the WEIRDO subjunctive trigger with the **present subjunctive** of **tener** (*él/ella*): *Es una lástima que mi pueblo no _______ estación de tren.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete the WEIRDO subjunctive trigger with the **present subjunctive** of **tener** (*él/ella*): *Es una lástima que mi pueblo no _______ estación de tren.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: ["tenga"] },
           traps: [
             {
@@ -769,7 +769,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "holidays-and-accommodation",
           question:
-            "Q3c Grammar — Complete with the **preterite** form of **conducir** (*mi padre* — 3rd person singular, irregular *-j-* stem!): *Mi padre _______ seis horas desde Madrid hasta Cádiz.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete with the **preterite** form of **conducir** (*mi padre* — 3rd person singular, irregular *-j-* stem!): *Mi padre _______ seis horas desde Madrid hasta Cádiz.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: ["condujo", "él condujo"] },
           traps: [
             {
@@ -791,7 +791,7 @@ export const practice: TopicPractice = {
           difficulty: "challenge",
           guideRef: "transport-and-directions",
           question:
-            "Q3c Grammar — Complete the future time clause with the **present subjunctive** of **volver** (*nosotros*): *Cuando _______ de nuestras vacaciones, os enseñaremos las fotos.* (Write ONLY the missing verb.)",
+            "Q8 Grammar — Complete the future time clause with the **present subjunctive** of **volver** (*nosotros*): *Cuando _______ de nuestras vacaciones, os enseñaremos las fotos.* (Write ONLY the missing verb.)",
           answer: { type: "text", accept: acceptedForms("volver", "subjunctive", "nosotros") },
           traps: [
             {

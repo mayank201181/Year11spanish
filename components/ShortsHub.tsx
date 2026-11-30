@@ -253,7 +253,7 @@ export function ShortsHub({
               <span className="chip">✓ {watchedCount}/{basePool.length} watched</span>
             </div>
             <h1 className="mt-2 text-2xl font-black sm:text-3xl">
-              {subjectLabel ?? "IGCSE Spanish (4SP0)"} Concept Shorts
+              {subjectLabel ?? "IGCSE Spanish (4SP1)"} Concept Shorts
             </h1>
             <p className="text-sm text-ink-2">
               Every key concept broken into a quick 60–90s vertical Short. Swipe up/down or use ↑/↓ keys to binge!

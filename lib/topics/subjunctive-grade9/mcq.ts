@@ -675,7 +675,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "subjunctive-grade9-m3",
-    title: "MCQ Paper 3 — Higher Paper 2 Q3c & Grade-9 Discourse Mastery",
+    title: "MCQ Paper 3 — Advanced Paper 2 Q8 & Grade-9 Discourse Mastery",
     questions: [
       {
         id: "subjunctive-grade9-m3-q01",
@@ -768,7 +768,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "cuando-and-time-clauses",
         question:
-          "Spot the difference between **sin + infinitive** and **sin que + subjunctive**: which option completes *Vanishree aprobó todo sin que nadie le _______ (ayudar)*?",
+          "Spot the difference between **sin + infinitive** and **sin que + subjunctive**: which option completes *Lucía aprobó todo sin que nadie le _______ (ayudar)*?",
         options: ["ayuda", "ayudar", "ayudará", "ayudara"],
         answerIndex: 3,
         hints: [
@@ -1103,7 +1103,7 @@ export const mcqPapers: Paper[] = [
           "Drop *-o* (*ofrezc-*) and add the *-er* opposite ending **-a**.",
         ],
         explanation:
-          "**ofrezca** carries the *-zc-* stem from *yo ofrezco* into the present subjunctive after *es imprescindible que*. Dropping the *z* (*ofreca*) or leaving indicative *ofrece* loses accuracy marks in Paper 2 Q3c.",
+          "**ofrezca** carries the *-zc-* stem from *yo ofrezco* into the present subjunctive after *es imprescindible que*. Dropping the *z* (*ofreca*) or leaving indicative *ofrece* loses accuracy marks in Paper 2 Q8.",
       },
       {
         id: "subjunctive-grade9-m4-q05",
@@ -1641,7 +1641,7 @@ export const mcqPapers: Paper[] = [
           "Replace *-ra* on *tuviera* with its twin imperfect subjunctive ending.",
         ],
         explanation:
-          "**tuviese** is the valid *-se* imperfect subjunctive twin of *tuviera* (both are 100% accepted in Edexcel 4SP0). *tendría* (conditional), *tenga* (present subjunctive), and *tenía* (imperfect indicative) are all ungrammatical here.",
+          "**tuviese** is the valid *-se* imperfect subjunctive twin of *tuviera* (both are 100% accepted in Edexcel 4SP1). *tendría* (conditional), *tenga* (present subjunctive), and *tenía* (imperfect indicative) are all ungrammatical here.",
       },
       {
         id: "subjunctive-grade9-m5-q17",
@@ -1710,7 +1710,7 @@ export const mcqPapers: Paper[] = [
           "Translate *reservar una habitación doble* carefully.",
         ],
         explanation:
-          "**Good afternoon, I would like to book a double room for two nights** captures the polite softening function of **quisiera** (used like 'I would like' in Edexcel Paper 3 role-plays). Translating *quisiera* as past 'I wanted' or 'I tried' misreads this polite idiom.",
+          "**Good afternoon, I would like to book a double room for two nights** captures the polite softening function of **quisiera** (used like 'I would like' in polite requests). Translating *quisiera* as past 'I wanted' or 'I tried' misreads this polite idiom.",
       },
     ],
   },

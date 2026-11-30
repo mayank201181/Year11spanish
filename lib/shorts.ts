@@ -1,4 +1,4 @@
-// Auto-generated concept Shorts manifest for IGCSE Spanish (4SP0).
+// Auto-generated concept Shorts manifest for IGCSE Spanish (4SP1).
 export interface ShortCaption {
   t: number;
   who: string;
@@ -101,7 +101,7 @@ export const SHORTS: ShortClip[] = [
     "index": 2,
     "totalInTopic": 2,
     "title": "5-Second Pause Challenge: Home & Abroad",
-    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP0 exam prompts.",
+    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP1 exam prompts.",
     "startSec": 308.8,
     "endSec": 367.9,
     "durationSec": 59,
@@ -176,7 +176,7 @@ export const SHORTS: ShortClip[] = [
     "index": 2,
     "totalInTopic": 2,
     "title": "5-Second Pause Challenge: Education & Work",
-    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP0 exam prompts.",
+    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP1 exam prompts.",
     "startSec": 249.3,
     "endSec": 306.7,
     "durationSec": 57,
@@ -251,7 +251,7 @@ export const SHORTS: ShortClip[] = [
     "index": 2,
     "totalInTopic": 2,
     "title": "5-Second Pause Challenge: Personal Life",
-    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP0 exam prompts.",
+    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP1 exam prompts.",
     "startSec": 236.2,
     "endSec": 296.9,
     "durationSec": 61,
@@ -321,7 +321,7 @@ export const SHORTS: ShortClip[] = [
     "index": 2,
     "totalInTopic": 2,
     "title": "5-Second Pause Challenge: The World Around Us",
-    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP0 exam prompts.",
+    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP1 exam prompts.",
     "startSec": 253.7,
     "endSec": 309.9,
     "durationSec": 56,
@@ -396,7 +396,7 @@ export const SHORTS: ShortClip[] = [
     "index": 2,
     "totalInTopic": 2,
     "title": "5-Second Pause Challenge: Fitness & Health",
-    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP0 exam prompts.",
+    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP1 exam prompts.",
     "startSec": 220.9,
     "endSec": 275.5,
     "durationSec": 55,
@@ -431,7 +431,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 186.4,
         "who": "teacher",
-        "text": "Spot the three errors here: He nunca visto Madrid, pero mañana haceré turismo porque he estado estudiando español por tres años."
+        "text": "Spot the two errors, and one upgrade, here: He nunca visto Madrid, pero mañana haceré turismo porque he estado estudiando español por tres años."
       },
       {
         "t": 194.86,
@@ -441,7 +441,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 206.91,
         "who": "dad",
-        "text": "And third, ongoing duration up to now uses llevar plus gerund: ¡Llevo tres años estudiando español!"
+        "text": "And the upgrade: ongoing duration up to now sounds best with llevar plus gerund: ¡Llevo tres años estudiando español!"
       },
       {
         "t": 217.02,
@@ -466,7 +466,7 @@ export const SHORTS: ShortClip[] = [
     "index": 2,
     "totalInTopic": 2,
     "title": "5-Second Pause Challenge: IGCSE Tense Mastery",
-    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP0 exam prompts.",
+    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP1 exam prompts.",
     "startSec": 236.4,
     "endSec": 295.4,
     "durationSec": 59,
@@ -536,7 +536,7 @@ export const SHORTS: ShortClip[] = [
     "index": 2,
     "totalInTopic": 2,
     "title": "5-Second Pause Challenge: Subjunctive & Grade 9",
-    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP0 exam prompts.",
+    "summary": "Test yourself against Lola's three rapid-fire Edexcel 4SP1 exam prompts.",
     "startSec": 232.3,
     "endSec": 295.4,
     "durationSec": 63,

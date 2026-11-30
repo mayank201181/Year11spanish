@@ -6,20 +6,20 @@ export const guide: TopicGuide = {
   strand: "People, World & Health",
   icon: "🌍",
   summary:
-    "Master Edexcel 4SP0 Area D — climate threats, deceptive Greek -ma & stressed a- noun genders, impersonal 'se debería' + WEIRDO subjunctive eco-action, global inequality, volunteering across 3 time frames, and balanced digital-media debates.",
+    "Master Edexcel 4SP1 Area D — climate threats, deceptive Greek -ma & stressed a- noun genders, impersonal 'se debería' + WEIRDO subjunctive eco-action, global inequality, volunteering across 3 time frames, and balanced digital-media debates.",
   intro:
-    "Area D (*El mundo que nos rodea*) is where Pearson Edexcel IGCSE Spanish (`4SP0`) rewards mature, globally aware argument. Whether you are decoding a Paper 1 Listening report on drought in Andalucía, completing Paper 2 Q8 grammar gaps on volunteering, writing a 130–150 word Paper 2 Q7 essay on sustainability, or debating social media in Paper 3 Speaking, top-band answers combine **high-precision vocabulary** (*la huella de carbono*, *los sin techo*, *la brecha digital*) with **flawless grammar** (*el problema grave*, *el agua limpia*, *se debería invertir*, *es imprescindible que reduzcamos*).",
+    "Area D (*El mundo que nos rodea*) is where Pearson Edexcel IGCSE Spanish (`4SP1`) rewards mature, globally aware argument. Whether you are decoding a Paper 1 Listening report on drought in Andalucía, completing Paper 2 Q8 grammar gaps on volunteering, writing a 130–150 word Paper 2 Q7 essay on sustainability, or debating social media in Paper 3 Speaking, top-band answers combine **high-precision vocabulary** (*la huella de carbono*, *los sin techo*, *la brecha digital*) with **flawless grammar** (*el problema grave*, *el agua limpia*, *se debería invertir*, *es imprescindible que reduzcamos*).",
   guide: [
     {
       id: "climate-and-pollution",
       heading: "Climate change, global warming & environmental threats",
       discovery: {
         problem:
-          "Spot the **three** grammar errors hiding in this student sentence before reading on: *«La problema más grande de nuestra planeta es la agua contaminado.»*",
+          "Spot the **three** gender traps hiding in this student sentence before reading on: *«La problema más grande de nuestra planeta es la agua contaminado.»*",
         idea:
           "Every noun in that sentence sets a classic IGCSE gender trap! **1)** *el problema* is a Greek-origin *-ma* masculine noun (*el problema más grande*). **2)** *el planeta* is also masculine despite ending in *-a* (*nuestro planeta*). **3)** *agua* IS feminine, so it takes *el* immediately before stressed *a-* (*el agua*), yet any adjective after it MUST stay feminine: **el agua contaminada**!",
       },
-      body: `To score full accuracy marks on environmental topics, you need both the core Edexcel 4SP0 climate lexicon and rock-solid command of **deceptive noun genders**.
+      body: `To score full accuracy marks on environmental topics, you need both the core Edexcel 4SP1 climate lexicon and rock-solid command of **deceptive noun genders**.
 
 ### 1. Core Climate & Pollution Lexicon
 
@@ -207,7 +207,7 @@ Watch the **yo** preterite and **present subjunctive** of high-frequency Area D 
       whyItWorks:
         "Using *haya* ('that there is/are') after *es injusto que* or *me molesta que* is one of the cleanest, shortest Grade-9 subjunctive structures in the entire IGCSE specification — four letters that work for both singular (*tanta pobreza*) and plural (*tantos problemas*)!",
       strategies: [
-        "Open Paper 3 photo-card or discussion answers on social issues with **Lo más preocupante es que…** or **Lo que más me indigna es…** to sound natural and emphatic.",
+        "Open Paper 3 picture-task or conversation answers on social issues with **Lo más preocupante es que…** or **Lo que más me indigna es…** to sound natural and emphatic.",
         "Always check whether the noun after *me preocupa(n)* / *me molesta(n)* is singular or plural before choosing *-a* vs *-an*.",
       ],
       thinkDeeper:
@@ -302,7 +302,7 @@ Watch the **yo** preterite and **present subjunctive** of high-frequency Area D 
 | *compartir contenidos y concienciar sobre causas* (share content & raise awareness) | *el robo de identidad y la falta de privacidad* (identity theft & lack of privacy) |
 | *facilitar el aprendizaje en línea* (facilitate online learning) | *la brecha digital* (the digital divide — unequal internet access) |
 
-### 2. Castilian vs Latin American Tech Synonyms (Both 100% Valid in 4SP0!)
+### 2. Castilian vs Latin American Tech Synonyms (Both 100% Valid in 4SP1!)
 
 - **Computer:** *el ordenador* (Spain) / *la computadora* or *el computador* (Latin America)
 - **Mobile phone:** *el móvil* (Spain) / *el celular* (Latin America)

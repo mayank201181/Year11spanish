@@ -4,7 +4,7 @@ import { EpisodesHub } from "@/components/EpisodesHub";
 
 export const metadata: Metadata = {
   title: "Sitcom Episodes — ¡Rumbo al Nueve!",
-  description: "Narrated bilingual sitcom episodes for every Pearson Edexcel IGCSE Spanish (4SP0) topic, featuring Examiner Grade-9 Traps and 3 pause challenges.",
+  description: "Narrated bilingual sitcom episodes for every Pearson Edexcel IGCSE Spanish (4SP1) topic, featuring Examiner Grade-9 Traps and 3 pause challenges.",
 };
 
 export default function EpisodesPage() {

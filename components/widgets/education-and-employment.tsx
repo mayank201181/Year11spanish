@@ -248,7 +248,7 @@ function SchoolRulesTransformer() {
         <div className="rounded-2xl border-2 border-brand/30 bg-surface-2 p-4 space-y-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="text-xs font-extrabold uppercase tracking-wider text-brand">
-              Live Edexcel 4SP0 Sentence ({gradeTag})
+              Live Edexcel 4SP1 Sentence ({gradeTag})
             </span>
             <div className="flex items-center gap-2">
               <SpeakButton text={spanishSentence} />

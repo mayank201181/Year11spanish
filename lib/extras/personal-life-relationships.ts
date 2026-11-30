@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "In Spain and almost all of Latin America, everyone has **dos apellidos** (two surnames): traditionally the father's first surname followed by the mother's first surname — and married women in Spain legally keep their own two birth surnames for life!",
     "Spain consistently records one of the highest average ages at first marriage in the world (around **35 for women and 37 for men**), making *convivir* (cohabiting) and *parejas de hecho* (registered civil partnerships) standard Paper 2 Area C themes.",
     "The Spanish word **sobremesa** has no single-word English translation: it describes the cherished hour spent chatting, debating, and laughing around the dining table *after* a family meal has finished.",
-    "Only **three verbs** out of more than ten thousand in Spanish are irregular in the Imperfect tense (**ser → era**, **ir → iba**, **ver → veía**) — making childhood memories one of the highest-accuracy ways to score past-tense marks in Edexcel 4SP0!",
+    "Only **three verbs** out of more than ten thousand in Spanish are irregular in the Imperfect tense (**ser → era**, **ir → iba**, **ver → veía**) — making childhood memories one of the highest-accuracy ways to score past-tense marks in Edexcel 4SP1!",
     "In Edexcel Paper 2 Q7 (130–150 words), adding a single hypothetical relative clause like *Busco un amigo en quien pueda confiar y que sepa escuchar* unlocks top-band Grammatical Range credit for spontaneous subjunctive use.",
   ],
   activities: [
@@ -45,7 +45,7 @@ export const extras: TopicExtras = {
         "Add one **Preterite** sentence narrating the exact day the photo was taken (*Aquel día celebramos… y lo pasamos bomba*).",
       ],
       maths:
-        "Trains the exact Imperfect background + Preterite event + Present contrast architecture tested in Paper 2 Q3c and Q7.",
+        "Trains the exact Imperfect background + Preterite event + Present contrast architecture tested in Paper 2 Q8 and Q7.",
     },
   ],
   bonusDiagrams: [

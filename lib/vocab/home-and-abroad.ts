@@ -145,7 +145,7 @@ export const vocab: VocabGroup[] = [
       { es: "el altar de muertos", en: "Day of the Dead altar (Mexico)" },
       { es: "se celebra", en: "it is celebrated", note: "passive se + singular noun" },
       { es: "se queman monumentos", en: "monuments are burned (Las Fallas)", note: "passive se + plural verb!" },
-      { es: "por la mañana", en: "in the morning", note: "NEVER en la mañana in standard 4SP0 Spanish!" },
+      { es: "por la mañana", en: "in the morning", note: "NEVER en la mañana in standard 4SP1 Spanish!" },
       { es: "acabar de llegar", en: "to have just arrived", note: "acabo de llegar = I have just arrived" },
       { es: "lo mejor de mi región es que", en: "the best thing about my region is that" },
       { es: "lo que más me gustó fue", en: "what I liked most was", note: "Grade-9 Paper 2 Q7 evaluation opener" },

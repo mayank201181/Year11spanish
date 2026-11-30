@@ -6,9 +6,9 @@ export const guide: TopicGuide = {
   title: "IGCSE Tense Mastery — Preterite, Imperfect, Perfect, Future & Conditional",
   strand: "IGCSE Grammar Mastery",
   icon: "⏳",
-  summary: "Master all 6 indicative tenses, conquer irregular stems and accent traps in Paper 2 Q3c, and weave 3+ time frames seamlessly into Grade-9 essays and speaking.",
+  summary: "Master all 6 indicative tenses, conquer irregular stems and accent traps in Paper 2 Q8, and weave 3+ time frames seamlessly into Grade-9 essays and speaking.",
   intro:
-    "Tense accuracy is the single highest-yield multiplier in Pearson Edexcel IGCSE Spanish (`4SP0`). In **Paper 2 Question 3c**, a single missing accent (*hablo* instead of *habló*) or regularised stem (*haceré* instead of *haré*) costs an instant mark. In **Paper 2 Question 7 (130–150 words)** and **Paper 3 Speaking**, moving effortlessly between **Past** (Preterite + Imperfect), **Present**, and **Future/Conditional** — enriched with idioms like *acabo de*, *solía*, and *llevo tres años estudiando* — unlocks the top Linguistic Knowledge & Accuracy band.",
+    "Tense accuracy is the single highest-yield multiplier in Pearson Edexcel IGCSE Spanish (`4SP1`). In **Paper 2 Question 8**, a single missing accent (*hablo* instead of *habló*) or regularised stem (*haceré* instead of *haré*) costs an instant mark. In **Paper 2 Question 7 (130–150 words)** and **Paper 3 Speaking**, moving effortlessly between **Past** (Preterite + Imperfect), **Present**, and **Future/Conditional** — enriched with idioms like *acabo de*, *solía*, and *llevo tres años estudiando* — unlocks the top Linguistic Knowledge & Accuracy band.",
   guide: [
     {
       id: "preterite-irregs-and-accents",
@@ -45,7 +45,7 @@ export const guide: TopicGuide = {
       diagram:
         '<svg viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Preterite decision map showing accented regular forms versus unaccented strong stems">' +
         '<rect x="8" y="8" width="624" height="204" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>' +
-        '<text x="320" y="32" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Edexcel Paper 2 Q3c — Preterite Accent &amp; Stem Map</text>' +
+        '<text x="320" y="32" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Edexcel Paper 2 Q8 — Preterite Accent &amp; Stem Map</text>' +
         '<rect x="22" y="48" width="188" height="150" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>' +
         '<text x="116" y="68" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">1. Regulars (ACCENT!)</text>' +
         '<text x="116" y="90" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1e293b">-AR: hablé / habló</text>' +
@@ -72,7 +72,7 @@ export const guide: TopicGuide = {
       diagramCaption: "Three families of Preterite verbs: regular accented endings, 3rd-person sandal/y-shifts, and unaccented strong or monosyllabic forms.",
       workedExamples: [
         {
-          title: "Edexcel Paper 2 Q3c — Spelling shift vs strong stem",
+          title: "Edexcel Paper 2 Q8 — Spelling shift vs strong stem",
           problem:
             "Complete both gaps in the Preterite: (a) *Ayer yo _______ (llegar) tarde al instituto.* (b) *Mi hermano _______ (hacer) la cena anoche.*",
           steps: [
@@ -345,7 +345,7 @@ export const guide: TopicGuide = {
           "Because the action is **still happening right now**, Spanish uses the **Present tense** with either **llevar + time + gerund** (*Llevo tres años estudiando español*) or **present + desde hace + time** (*Estudio español desde hace tres años*) — never a literal translation of English 'have been -ing'!",
       },
       body:
-        "Examiners marking Edexcel `4SP0` Paper 2 Q7 and Paper 3 Speaking look specifically for **idiomatic verbal structures** (*perífrasis verbales*) and smooth transitions across **past, present, and future**.\n\n" +
+        "Examiners marking Edexcel `4SP1` Paper 2 Q7 and Paper 3 Speaking look specifically for **idiomatic verbal structures** (*perífrasis verbales*) and smooth transitions across **past, present, and future**.\n\n" +
         "### 1. Seven High-Scoring IGCSE Verbal Idioms\n\n" +
         "| Idiom Formula | Meaning | Grade-9 Example (Present & Past Upgrades!) |\n" +
         "|---|---|---|\n" +
@@ -465,7 +465,7 @@ export const guide: TopicGuide = {
     misconceptions: [
       {
         wrong: "*Ayer mi padre hablo con el médico y compro medicinas.* ❌",
-        right: "**Ayer mi padre habló con el médico y compró medicinas.** ✅ — Without the accent on *-ó*, *hablo* and *compro* mean 'I speak' and 'I buy' in the Present tense, costing instant marks in Paper 2 Q3c!",
+        right: "**Ayer mi padre habló con el médico y compró medicinas.** ✅ — Without the accent on *-ó*, *hablo* and *compro* mean 'I speak' and 'I buy' in the Present tense, costing instant marks in Paper 2 Q8!",
       },
       {
         wrong: "*El verano pasado fuí a España, ví el museo y tuvó mucho éxito.* ❌",
@@ -497,8 +497,8 @@ export const guide: TopicGuide = {
       },
     ],
     examMistakes: [
-      "**Paper 2 Q3c (Grammar Gap-Fill)**: Ignoring the time marker at the start of the sentence (*El mes pasado…*, *Dentro de dos años…*, *De pequeña…*) and writing a Present tense form instead of Preterite, Future, or Imperfect.",
-      "**Paper 2 Q3c**: Confusing *nosotros* Present and Preterite in *-ar*/*-ir* verbs vs *-er* verbs (*comemos* = Present, **comimos** = Preterite!), or putting an accent on *hablaremos* (Future *nosotros* has NO accent).",
+      "**Paper 2 Q8 (Grammar Gap-Fill)**: Ignoring the time marker at the start of the sentence (*El mes pasado…*, *Dentro de dos años…*, *De pequeña…*) and writing a Present tense form instead of Preterite, Future, or Imperfect.",
+      "**Paper 2 Q8**: Confusing *nosotros* Present and Preterite in *-ar*/*-ir* verbs vs *-er* verbs (*comemos* = Present, **comimos** = Preterite!), or putting an accent on *hablaremos* (Future *nosotros* has NO accent).",
       "**Paper 1 Listening**: Missing future vs past meaning when hearing final-syllable stress — *trabajará* ('will work') and *trabajó* ('worked') are stressed on the **last** syllable, whereas *trabajo* ('I work') and *trabajaba* ('used to work') are stressed earlier!",
       "**Paper 2 Q6 (60–75w) & Q7 (130–150w)**: Answering a past bullet point entirely in the Imperfect (*iba a Madrid, comía paella*) so it reads 'I used to go every day' instead of 'I went last weekend' (*fui a Madrid, comí paella*).",
       "**Paper 2 Q7**: Using only *voy a + infinitive* four times in a row for the future bullet instead of mixing *espero + inf.*, Simple Future (*estudiaré, habrá*), and Conditional (*me encantaría*).",
@@ -549,7 +549,7 @@ export const guide: TopicGuide = {
       {
         title: "Polite Requests in Cafés & Hotels: Conditional & Quisiera",
         detail:
-          "Instead of blunt *Quiero una mesa*, Spanish speakers soften requests with the Conditional (*¿Podría traerme la carta?*, *Me gustaría reservar…*) or *Quisiera…* — an effortless Grade-9 upgrade for Paper 3 role-plays.",
+          "Instead of blunt *Quiero una mesa*, Spanish speakers soften requests with the Conditional (*¿Podría traerme la carta?*, *Me gustaría reservar…*) or *Quisiera…* — an effortless Grade-9 upgrade for polite requests in Paper 3 Speaking.",
         emoji: "🍽️",
       },
     ],

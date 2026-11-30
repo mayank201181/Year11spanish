@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Content data model for Year 11 IGCSE Spanish (Pearson Edexcel 4SP0).
+// Content data model for Year 11 IGCSE Spanish (Pearson Edexcel 4SP1).
 //
 // Audited exam content lives in lib/topics/<id>/{guide,mcq,practice}.ts.
 // Engagement extras live in lib/extras/<id>.ts and never touch audited files.
@@ -281,7 +281,7 @@ export interface TopicGuide {
 export interface TopicPractice {
   /** Quick-check quiz (mixed kinds, 10 questions). */
   quiz: Question[];
-  /** Practice papers: mostly short (auto-marked) with Edexcel Paper 2 Q3c / Q6 / Q7 written tasks. */
+  /** Practice papers: mostly short (auto-marked) with Edexcel Paper 2 Q8 / Q6 / Q7 written tasks. */
   papers: Paper[];
   /** AoPS-hard Grade-9 challenge problems with full hint ladders. */
   challenge: Question[];
@@ -298,7 +298,7 @@ export interface Topic extends TopicGuide {
 }
 
 // ---------------------------------------------------------------------------
-// Comprehensive cross-topic Edexcel 4SP0 mock exams
+// Comprehensive cross-topic Edexcel 4SP1 mock exams
 // ---------------------------------------------------------------------------
 
 export interface ExamPaper extends Paper {

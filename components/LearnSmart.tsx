@@ -344,7 +344,7 @@ export function LearnSmart({ topic }: { topic: Topic }) {
 
   const nav = [
     { id: "rv-myths", label: "❌ Never Write → ✅ Write Instead", show: myths.length > 0 },
-    { id: "rv-mistakes", label: "⚠️ 4SP0 Exam Traps", show: mistakes.length > 0 },
+    { id: "rv-mistakes", label: "⚠️ 4SP1 Exam Traps", show: mistakes.length > 0 },
     { id: "rv-canyou", label: "✅ Grade-9 Checklist", show: mustKnow.length > 0 },
     { id: "rv-formulas", label: "🧩 Grammar Frames", show: formulas.length > 0 },
     { id: "rv-cards", label: "🃏 Flashcards", show: flashcards.length > 0 },
@@ -411,7 +411,7 @@ export function LearnSmart({ topic }: { topic: Topic }) {
       ) : null}
 
       {myths.length ? (
-        <Block id="rv-myths" icon="🚨" title="Never Write This ❌ → Write This Instead ✅ (Edexcel 4SP0 Mark-Savers)" intro="Side-by-side comparison of mistakes that lose accuracy marks in Paper 2 & Paper 3 vs what earns Grade 9.">
+        <Block id="rv-myths" icon="🚨" title="Never Write This ❌ → Write This Instead ✅ (Edexcel 4SP1 Mark-Savers)" intro="Side-by-side comparison of mistakes that lose accuracy marks in Paper 2 & Paper 3 vs what earns Grade 9.">
           <ul className="space-y-3">
             {myths.map((m, i) => (
               <li key={i} className="card grid overflow-hidden sm:grid-cols-2">

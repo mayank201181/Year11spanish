@@ -222,7 +222,7 @@ function EcoSwitchboardWidget() {
 
         <div className="grid gap-2 sm:grid-cols-2">
           <Readout label="Target Verb Structure" value={frame === "es-urgente" || frame === "es-imprescindible" ? "Present Subjunctive" : frame === "si-clause" ? "Imp. Subj. (-ra) + Cond." : "Infinitive (+ -ar/-er/-ir)"} tone={badgeTone} />
-          <Readout label="Edexcel 4SP0 Band" value={frame === "es-urgente" || frame === "es-imprescindible" || frame === "si-clause" ? "Band 5 (Grade 8–9)" : "Band 4–5 Solid Core"} tone="ink" />
+          <Readout label="Edexcel 4SP1 Band" value={frame === "es-urgente" || frame === "es-imprescindible" || frame === "si-clause" ? "Band 5 (Grade 8–9)" : "Band 4–5 Solid Core"} tone="ink" />
         </div>
       </div>
     </WidgetFrame>

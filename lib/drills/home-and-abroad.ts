@@ -336,7 +336,7 @@ export const drills: Drill[] = [
 
       if (rng.bool(0.4)) {
         const s = rng.pick(siClauses);
-        const condTrap = conjugate(s.inf === "haber" ? "tener" : s.inf, "conditional", "yo");
+        const condTrap = s.inf === "haber" ? "habría" : conjugate(s.inf, "conditional", "yo");
         return {
           prompt: `Grade-9 *Si* Clause — Complete with the **imperfect subjunctive** (*-ra* or *-se*) of **${s.inf}**: *Si _______ ${s.main}.* (Write ONLY the missing verb.)`,
           answer: { type: "text", accept: [...s.impSubj] },

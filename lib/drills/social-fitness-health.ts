@@ -505,8 +505,10 @@ export const drills: Drill[] = [
         const pretPerson: Person = rng.pick(["yo", "él", "nosotros", "ellos"]);
         const ans = acceptedForms(pretInf, "preterite", pretPerson);
         const canon = conjugate(pretInf, "preterite", pretPerson);
+        // *hacer* needs an object (*hice atletismo*); the other verbs stand alone.
+        const pretObj = pretInf === "hacer" ? " atletismo" : "";
         return {
-          prompt: `Paper 2 Q8 Preterite — complete with the **preterite** of **${pretInf}** (*${pretPerson}*):\n\n*En el campeonato del sábado pasado, (${pretPerson}) _______ con mucho entusiasmo.*\n\n(Write ONLY the missing verb.)`,
+          prompt: `Paper 2 Q8 Preterite — complete with the **preterite** of **${pretInf}** (*${pretPerson}*):\n\n*En el campeonato del sábado pasado, (${pretPerson}) _______${pretObj} con mucho entusiasmo.*\n\n(Write ONLY the missing verb.)`,
           answer: { type: "text", accept: ans, display: canon },
           traps:
             pretInf === "jugar" && pretPerson === "yo"

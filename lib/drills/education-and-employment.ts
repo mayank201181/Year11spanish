@@ -102,26 +102,24 @@ const RULE_ACTIONS: readonly {
   inf: string;
   rest: string;
   gerundTrap: string;
+  /** true = something a school requires; false = something a school forbids. */
+  ok: boolean;
 }[] = [
-  { inf: "apagar", rest: "el móvil antes de entrar en el aula", gerundTrap: "apagando" },
-  { inf: "traer", rest: "el uniforme deportivo los martes", gerundTrap: "trayendo" },
-  { inf: "comer", rest: "chicle durante las clases", gerundTrap: "comiendo" },
-  { inf: "correr", rest: "por los pasillos del instituto", gerundTrap: "corriendo" },
-  { inf: "respetar", rest: "a todos los compañeros", gerundTrap: "respetando" },
-  { inf: "llegar", rest: "puntual por la mañana", gerundTrap: "llegando" },
-  { inf: "escuchar", rest: "las instrucciones en el laboratorio", gerundTrap: "escuchando" },
-  { inf: "salir", rest: "del colegio a la hora de comer", gerundTrap: "saliendo" },
-  { inf: "organizar", rest: "bien el tiempo de repaso", gerundTrap: "organizando" },
-  { inf: "hablar", rest: "en voz baja en la biblioteca", gerundTrap: "hablando" },
+  { inf: "apagar", rest: "el móvil antes de entrar en el aula", gerundTrap: "apagando", ok: true },
+  { inf: "traer", rest: "el uniforme deportivo los martes", gerundTrap: "trayendo", ok: true },
+  { inf: "comer", rest: "chicle durante las clases", gerundTrap: "comiendo", ok: false },
+  { inf: "correr", rest: "por los pasillos del instituto", gerundTrap: "corriendo", ok: false },
+  { inf: "respetar", rest: "a todos los compañeros", gerundTrap: "respetando", ok: true },
+  { inf: "llegar", rest: "puntual por la mañana", gerundTrap: "llegando", ok: true },
+  { inf: "escuchar", rest: "las instrucciones en el laboratorio", gerundTrap: "escuchando", ok: true },
+  { inf: "salir", rest: "del colegio a la hora de comer", gerundTrap: "saliendo", ok: false },
+  { inf: "organizar", rest: "bien el tiempo de repaso", gerundTrap: "organizando", ok: true },
+  { inf: "hablar", rest: "en voz baja en la biblioteca", gerundTrap: "hablando", ok: true },
 ];
 
-const IMPERSONAL_MODALS: readonly string[] = [
-  "Está prohibido",
-  "No se permite",
-  "Hay que",
-  "Se debe",
-  "Es obligatorio",
-];
+// Prohibitions pair only with forbidden actions, obligations only with required ones.
+const PROHIBITION_MODALS: readonly string[] = ["Está prohibido", "No se permite"];
+const OBLIGATION_MODALS: readonly string[] = ["Hay que", "Se debe", "Es obligatorio"];
 
 const SUBJUNCTIVE_TRIGGERS: readonly string[] = [
   "Es obligatorio que",
@@ -271,7 +269,7 @@ export const drills: Drill[] = [
           prompt: `Complete the relative superlative with the single correct Spanish preposition: *Es ${phrase} _______ ${place}.*`,
           answer: { type: "text", accept: ["de"], display: "de" },
           solution: [
-            ` relative superlatives (*${phrase}*) translate English 'in' with **de** (never *en*).`,
+            `Relative superlatives (*${phrase}*) translate English 'in' with **de** (never *en*).`,
             `Complete phrase: *${phrase} **de** ${place}*.`,
           ],
           hint: "After a Spanish superlative (*el/la más…*), 'in' is ALWAYS translated as 'of'.",
@@ -312,7 +310,7 @@ export const drills: Drill[] = [
       const useImpersonal = tier === 1 ? true : tier === 2 ? rng.bool(0.45) : rng.bool(0.25);
 
       if (useImpersonal) {
-        const modal = rng.pick(IMPERSONAL_MODALS);
+        const modal = rng.pick(action.ok ? OBLIGATION_MODALS : PROHIBITION_MODALS);
         return {
           prompt: `Complete the impersonal school rule using **${action.inf}**: *En mi instituto, ${modal.toLowerCase()} _______ ${action.rest}.* (Write ONLY the single missing verb form.)`,
           answer: { type: "text", accept: [action.inf], display: action.inf },
@@ -352,7 +350,7 @@ export const drills: Drill[] = [
       };
 
       return {
-        prompt: `Complete the rule opinion with the **present subjunctive** of **${action.inf}** (*${PERSON_LABEL[person]}*): *${trigger} ${subjLabel[person]} _______ ${action.rest}.* (Write ONLY the missing verb.)`,
+        prompt: `Complete the rule opinion with the **present subjunctive** of **${action.inf}** (*${PERSON_LABEL[person]}*): *${trigger} ${subjLabel[person]} ${action.ok ? "" : "no "}_______ ${action.rest}.* (Write ONLY the missing verb.)`,
         answer: { type: "text", accept, display: subjForm },
         solution: [
           `*${trigger}* introduces a WEIRDO obligation/judgement + *que* + specific subject (*${subjLabel[person]}*).`,

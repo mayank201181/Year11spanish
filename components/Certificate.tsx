@@ -138,7 +138,7 @@ const SEAL_EDGE = (() => {
 function Seal({ className }: { className?: string }) {
   const grad = `seal-${useId().replace(/[^a-zA-Z0-9_-]/g, "")}`;
   return (
-    <svg viewBox="0 0 120 120" className={className} role="img" aria-label="IGCSE Spanish 4SP0 seal">
+    <svg viewBox="0 0 120 120" className={className} role="img" aria-label="IGCSE Spanish 4SP1 seal">
       <defs>
         <linearGradient id={grad} x1="0" y1="0" x2="1" y2="1">
           <stop offset="0%" style={{ stopColor: "var(--brand)" }} />
@@ -188,9 +188,9 @@ function CertificateSheet({ heading, name, verb, subject, icon, strand, stats, d
 
         <div className="relative flex items-center gap-2 text-sm font-black tracking-tight text-ink-2">
           <span aria-hidden className="flex h-7 px-1.5 items-center justify-center rounded-lg bg-gradient-to-br from-brand to-brand-2 text-xs text-brand-ink">
-            4SP0
+            4SP1
           </span>
-          Year 11 IGCSE Spanish (4SP0)
+          Year 11 IGCSE Spanish (4SP1)
         </div>
         <p className="relative mt-5 text-xs font-extrabold uppercase tracking-[0.32em] text-warn sm:text-sm">{heading}</p>
         <p className="relative mt-5 text-ink-2">This certifies that</p>
@@ -225,7 +225,7 @@ function CertificateSheet({ heading, name, verb, subject, icon, strand, stats, d
           </div>
           <Seal className="h-16 w-16 sm:h-24 sm:w-24" />
           <div className="border-t-2 border-line pt-1.5 text-sm">
-            <div className="font-serif font-bold italic text-ink">Year 11 IGCSE Spanish (4SP0)</div>
+            <div className="font-serif font-bold italic text-ink">Year 11 IGCSE Spanish (4SP1)</div>
             <div className="text-xs text-ink-2">Awarded by</div>
           </div>
         </div>
@@ -441,7 +441,7 @@ export function Certificate({ kind, topic, summaries }: CertificateProps) {
           {printTip}
           <p className="no-print text-center text-sm">
             <Link href="/certificate/igcse" className="font-bold text-brand hover:underline">
-              The IGCSE Spanish (4SP0) certificate →
+              The IGCSE Spanish (4SP1) certificate →
             </Link>
           </p>
         </div>
@@ -496,7 +496,7 @@ export function Certificate({ kind, topic, summaries }: CertificateProps) {
         <p className="text-sm text-ink-2">
           Also working towards the{" "}
           <Link href="/certificate/igcse" className="font-bold text-brand hover:underline">
-            IGCSE Spanish (4SP0) certificate
+            IGCSE Spanish (4SP1) certificate
           </Link>
           .
         </p>
@@ -568,7 +568,7 @@ export function Certificate({ kind, topic, summaries }: CertificateProps) {
         <PrintStyles orientation="landscape" margin="10mm" />
         <div className="no-print space-y-3">
           <div>
-            <h1 className="text-2xl font-black tracking-tight">IGCSE Spanish (4SP0) certificate earned 🎓</h1>
+            <h1 className="text-2xl font-black tracking-tight">IGCSE Spanish (4SP1) certificate earned 🎓</h1>
             <p className="text-ink-2">
               {qualifying.length} units at {IGCSE_TOPIC_PCT}%+ mastery — Pearson Edexcel IGCSE Spanish. Print it, frame it, or save it as a PDF.
             </p>
@@ -579,7 +579,7 @@ export function Certificate({ kind, topic, summaries }: CertificateProps) {
           heading="Certificate of Achievement"
           name={printedName}
           verb="has successfully completed"
-          subject="Pearson Edexcel IGCSE Spanish (4SP0)"
+          subject="Pearson Edexcel IGCSE Spanish (4SP1)"
           date={date}
           stats={[
             { value: `${qualifying.length}/${rows.length}`, label: `Topics at ${IGCSE_TOPIC_PCT}%+` },
@@ -616,7 +616,7 @@ export function Certificate({ kind, topic, summaries }: CertificateProps) {
     <div className="space-y-5">
       <header>
         <span className="chip">🎓 Certificate of Achievement</span>
-        <h1 className="mt-2 text-2xl font-black tracking-tight sm:text-3xl">IGCSE Spanish (4SP0) certificate</h1>
+        <h1 className="mt-2 text-2xl font-black tracking-tight sm:text-3xl">IGCSE Spanish (4SP1) certificate</h1>
         <p className="mt-1 text-ink-2">
           Get any {IGCSE_TOPICS_NEEDED} of the {rows.length} units to {IGCSE_TOPIC_PCT}% mastery or more to unlock a printable IGCSE Spanish certificate.
         </p>

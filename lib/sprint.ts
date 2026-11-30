@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// 60-Second Fluency Sprint for IGCSE Spanish (4SP0) — verbs & vocabulary.
+// 60-Second Fluency Sprint for IGCSE Spanish (4SP1) — verbs & vocabulary.
 // Pure (no React) so it can be unit-tested and fuzzed directly by Node.
 // Preserves full AnswerSpec (including tolerance) and groups shared English
 // glosses so every valid Spanish synonym passes without collision.
@@ -80,15 +80,15 @@ export const SPRINT_MODE_INFO: Record<SprintMode, SprintModeInfo> = {
     example: "*tener* · tú (subjunctive) → tengas",
   },
   vocab: {
-    label: "IGCSE 4SP0 Vocabulary",
+    label: "IGCSE 4SP1 Vocabulary",
     icon: "🗣️",
-    description: "English → Spanish across all 5 Edexcel 4SP0 Topic Areas (include el / la for nouns).",
+    description: "English → Spanish across all 5 Edexcel 4SP1 Topic Areas (include el / la for nouns).",
     example: "climate change → el cambio climático",
   },
   mixed: {
     label: "Mixed Grade-9 Sprint",
     icon: "🎲",
-    description: "All IGCSE tenses, subjunctive triggers & 4SP0 vocabulary mixed at exam speed.",
+    description: "All IGCSE tenses, subjunctive triggers & 4SP1 vocabulary mixed at exam speed.",
     example: "*saber* · yo (subjunctive) · unemployment → …",
   },
 };

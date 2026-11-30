@@ -225,7 +225,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "subjunctive-grade9-p1",
-      title: "Practice Paper 1 — Edexcel 4SP0 Paper 2 Q3c Grammar, Reading & Q6 Writing",
+      title: "Practice Paper 1 — Edexcel 4SP1 Paper 2 Q8 Grammar, Reading & Q6 Writing",
       questions: [
         {
           id: "subjunctive-grade9-p1-q01",
@@ -233,7 +233,7 @@ export const practice: TopicPractice = {
           difficulty: "warmup",
           guideRef: "forming-present-subjunctive",
           question:
-            "**Paper 2 Q3c Gap-Fill:** Complete with the **present subjunctive** of **reciclar** (*nosotros*):\n\n*Es esencial que _______ el papel y el plástico en el instituto.* (Write ONLY the missing verb.)",
+            "**Paper 2 Q8 Gap-Fill:** Complete with the **present subjunctive** of **reciclar** (*nosotros*):\n\n*Es esencial que _______ el papel y el plástico en el instituto.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("reciclar", "subjunctive", "nosotros"),
@@ -258,7 +258,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "forming-present-subjunctive",
           question:
-            "**Paper 2 Q3c Gap-Fill:** Complete with the **present subjunctive** of **sacar** (*tú*):\n\n*Mis padres esperan que _______ muy buenas notas este trimestre.* (Write ONLY the missing verb.)",
+            "**Paper 2 Q8 Gap-Fill:** Complete with the **present subjunctive** of **sacar** (*tú*):\n\n*Mis padres esperan que _______ muy buenas notas este trimestre.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("sacar", "subjunctive", "tú"),
@@ -284,7 +284,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "forming-present-subjunctive",
           question:
-            "**Paper 2 Q3c Gap-Fill:** Complete with the **present subjunctive** of **saber** (*ellos*):\n\n*Es importante que los turistas _______ respetar las costumbres locales.* (Write ONLY the missing verb.)",
+            "**Paper 2 Q8 Gap-Fill:** Complete with the **present subjunctive** of **saber** (*ellos*):\n\n*Es importante que los turistas _______ respetar las costumbres locales.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: ["sepan", "ellos sepan"],
@@ -385,7 +385,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "cuando-and-time-clauses",
           question:
-            "**Paper 2 Q3c Gap-Fill:** Complete with the accurate form of **llegar** (*nosotros*):\n\n*Mañana, en cuanto _______ al hotel en Málaga, iremos directamente a la piscina.* (Write ONLY the missing verb.)",
+            "**Paper 2 Q8 Gap-Fill:** Complete with the accurate form of **llegar** (*nosotros*):\n\n*Mañana, en cuanto _______ al hotel en Málaga, iremos directamente a la piscina.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("llegar", "subjunctive", "nosotros"),
@@ -629,7 +629,7 @@ export const practice: TopicPractice = {
     },
     {
       id: "subjunctive-grade9-p2",
-      title: "Practice Paper 2 — Higher Grammar Precision, Inference & Paper 3 Speaking",
+      title: "Practice Paper 2 — Advanced Grammar Precision, Inference & Paper 3 Speaking",
       questions: [
         {
           id: "subjunctive-grade9-p2-q01",
@@ -637,7 +637,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "forming-present-subjunctive",
           question:
-            "**Paper 2 Q3c Gap-Fill:** Complete with the **present subjunctive** of **decir** (*ellos*):\n\n*Pido que todos los testigos _______ la verdad.* (Write ONLY the missing verb.)",
+            "**Paper 2 Q8 Gap-Fill:** Complete with the **present subjunctive** of **decir** (*ellos*):\n\n*Pido que todos los testigos _______ la verdad.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: ["digan", "ellos digan"],
@@ -663,7 +663,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "forming-present-subjunctive",
           question:
-            "**Paper 2 Q3c Gap-Fill:** Complete with the **present subjunctive** of **construir** (*él/ella*):\n\n*Es aconsejable que el ayuntamiento _______ un nuevo polideportivo.* (Write ONLY the missing verb.)",
+            "**Paper 2 Q8 Gap-Fill:** Complete with the **present subjunctive** of **construir** (*él/ella*):\n\n*Es aconsejable que el ayuntamiento _______ un nuevo polideportivo.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: ["construya", "él construya"],
@@ -795,7 +795,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "si-clauses-and-imperfect-subj",
           question:
-            "**Paper 2 Q3c Gap-Fill:** Complete with the **imperfect subjunctive** of **hacer** (*nosotros*):\n\n*Si nosotros _______ más ejercicio al aire libre, dormiríamos mucho mejor.* (Write ONLY the missing verb.)",
+            "**Paper 2 Q8 Gap-Fill:** Complete with the **imperfect subjunctive** of **hacer** (*nosotros*):\n\n*Si nosotros _______ más ejercicio al aire libre, dormiríamos mucho mejor.* (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: [

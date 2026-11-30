@@ -48,7 +48,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Impersonal haber in the simple future: habrá ('there will be')",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete the weather forecast with the **simple future** impersonal form of **haber** ('there will be'):\n\n*Según el pronóstico, mañana por la tarde _______ tormentas eléctricas en la costa.*\n\n(Write ONLY the single missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Manipulation — Complete the weather forecast with the **simple future** impersonal form of **haber** ('there will be'):\n\n*Según el pronóstico, mañana por la tarde _______ tormentas eléctricas en la costa.*\n\n(Write ONLY the single missing verb, with its written accent!)",
       answer: { type: "text", accept: ["habrá"] },
       traps: [
         {
@@ -113,7 +113,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "yo-go verb salir in polite/subjunctive frame",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **salir** (*nosotros*):\n\n*Mi padre insiste en que _______ hacia el aeropuerto tres horas antes del vuelo.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present subjunctive** of **salir** (*nosotros*):\n\n*Mi padre insiste en que _______ hacia el aeropuerto tres horas antes del vuelo.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("salir", "subjunctive", "nosotros") },
       traps: [
         {
@@ -166,7 +166,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "Reflexive -ar verb in future cuando subjunctive: licenciarse → me licencie",
       question:
-        "Paper 2 Q3c Higher Manipulation — Complete the future time clause with the **present subjunctive** of the reflexive verb **licenciarse** (*yo*):\n\n*Cuando _______ en medicina, trabajaré en un hospital público.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
+        "Paper 2 Q8 Advanced Manipulation — Complete the future time clause with the **present subjunctive** of the reflexive verb **licenciarse** (*yo*):\n\n*Cuando _______ en medicina, trabajaré en un hospital público.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
       answer: { type: "text", accept: acceptedForms("licenciarse", "subjunctive", "yo") },
       traps: [
         {
@@ -194,7 +194,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "saber + infinitive = 'to know how to do something' (never saber cómo + inf)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete the CV sentence with the **present indicative** of **saber** (*yo*):\n\n*Soy una candidata ideal para el puesto porque _______ programar en Python y hablar español con fluidez.*\n\n(Write ONLY the single missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Manipulation — Complete the CV sentence with the **present indicative** of **saber** (*yo*):\n\n*Soy una candidata ideal para el puesto porque _______ programar en Python y hablar español con fluidez.*\n\n(Write ONLY the single missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("saber", "present", "yo") },
       traps: [
         {
@@ -261,7 +261,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "antes de + infinitive (same subject) vs antes de que + subjunctive (new subject)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **casarse** (*ellos*):\n\n*Mis abuelos quieren conocer mejor a la familia del novio antes de que mi hermana y él _______ por lo civil.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present subjunctive** of **casarse** (*ellos*):\n\n*Mis abuelos quieren conocer mejor a la familia del novio antes de que mi hermana y él _______ por lo civil.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
       answer: { type: "text", accept: acceptedForms("casarse", "subjunctive", "ellos") },
       traps: [
         {
@@ -285,7 +285,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "-ir stem-changer sentirse → nos sintamos in present subjunctive!",
       question:
-        "Paper 2 Q3c Higher Manipulation — Complete with the **present subjunctive** of **sentirse** (*nosotros*):\n\n*Un verdadero amigo evita hacer comentarios crueles para que nunca _______ excluidos.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
+        "Paper 2 Q8 Advanced Manipulation — Complete with the **present subjunctive** of **sentirse** (*nosotros*):\n\n*Un verdadero amigo evita hacer comentarios crueles para que nunca _______ excluidos.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
       answer: { type: "text", accept: acceptedForms("sentirse", "subjunctive", "nosotros") },
       traps: [
         {
@@ -333,7 +333,7 @@ export const paper: ExamPaper = {
       marks: 4,
       strategy: "Combine present admiration + childhood background + preterite achievements + personal impact",
       question:
-        "Paper 3 Picture-Card / Paper 2 Q7 Task (90–110 words in Spanish): Write about **a person you admire (a family member, athlete, scientist or activist)**. Cover ALL FOUR bullet points in Spanish:\n\n1. Who this person is and what qualities make them special (present tense, remember personal *a*!).\n2. What difficulties they faced earlier in life (imperfect).\n3. One major achievement they accomplished (preterite).\n4. How they inspire your own goals for the future.",
+        "Paper 3 Conversation / Paper 2 Q7 Task (90–110 words in Spanish): Write about **a person you admire (a family member, athlete, scientist or activist)**. Cover ALL FOUR bullet points in Spanish:\n\n1. Who this person is and what qualities make them special (present tense, remember personal *a*!).\n2. What difficulties they faced earlier in life (imperfect).\n3. One major achievement they accomplished (preterite).\n4. How they inspire your own goals for the future.",
       hints: [
         "Start with *La persona a quien más admiro es…* or *Admiro muchísimo a…* + adjectives (*trabajadora, valiente, solidario*).",
         "Contrast imperfect background (*cuando era joven no tenía recursos*) with preterite triumph (*fundó, ganó, logró*) and future inspiration (*me inspira a luchar por…*).",
@@ -371,7 +371,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "-ger → -ja spelling shift in present subjunctive (proteger → protejamos)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **proteger** (*nosotros*):\n\n*Es urgente que _______ las especies marinas antes de que sea demasiado tarde.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present subjunctive** of **proteger** (*nosotros*):\n\n*Es urgente que _______ las especies marinas antes de que sea demasiado tarde.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("proteger", "subjunctive", "nosotros") },
       traps: [
         {
@@ -399,7 +399,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "Impersonal imperfect subjunctive hubiera / hubiese in Si clauses ('If there were…')",
       question:
-        "Paper 2 Q3c Grade-9 'Si' Clause — Complete with the **imperfect subjunctive** impersonal form of **haber** ('if there were'):\n\n*Si _______ más carriles bici seguros, menos gente conduciría al centro cada mañana.*\n\n(Write ONLY the single missing verb; either *-ra* or *-se* form is accepted.)",
+        "Paper 2 Q8 Grade-9 'Si' Clause — Complete with the **imperfect subjunctive** impersonal form of **haber** ('if there were'):\n\n*Si _______ más carriles bici seguros, menos gente conduciría al centro cada mañana.*\n\n(Write ONLY the single missing verb; either *-ra* or *-se* form is accepted.)",
       answer: { type: "text", accept: ["hubiera", "hubiese"] },
       traps: [
         {
@@ -489,7 +489,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "-ir stem-changer dormir → duermas / durmamos in present subjunctive",
       question:
-        "Paper 2 Q3c Higher Manipulation — Complete with the **present subjunctive** of **dormir** (*nosotros*):\n\n*Nuestra entrenadora quiere que _______ al menos ocho horas la noche antes del torneo.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Advanced Manipulation — Complete with the **present subjunctive** of **dormir** (*nosotros*):\n\n*Nuestra entrenadora quiere que _______ al menos ocho horas la noche antes del torneo.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("dormir", "subjunctive", "nosotros") },
       traps: [
         {
@@ -536,7 +536,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "-car → -que spelling shift in present subjunctive (tocar)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **tocar** (*ella*):\n\n*Ojalá mi cantante favorita _______ su nueva canción en el concierto de esta noche.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present subjunctive** of **tocar** (*ella*):\n\n*Ojalá mi cantante favorita _______ su nueva canción en el concierto de esta noche.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("tocar", "subjunctive", "él") },
       traps: [
         {
@@ -565,7 +565,7 @@ export const paper: ExamPaper = {
       marks: 4,
       strategy: "Duration idiom + past tournament + review opinion + future fitness goal",
       question:
-        "Edexcel Paper 2 Q7 / Paper 3 Topic Card (90–120 words in Spanish): Write about **sport, leisure and staying healthy during exam year**. Cover ALL FOUR points in Spanish:\n\n1. How long you have been doing a sport or hobby (use an idiomatic Spanish duration structure).\n2. A memorable match, concert or film you went to recently (past tense + review adjective).\n3. Why balancing leisure and study is vital for Year 11 students.\n4. A new sport or cultural activity you would try if you had more time.",
+        "Edexcel Paper 2 Q7 / Paper 3 Conversation Topic (90–120 words in Spanish): Write about **sport, leisure and staying healthy during exam year**. Cover ALL FOUR points in Spanish:\n\n1. How long you have been doing a sport or hobby (use an idiomatic Spanish duration structure).\n2. A memorable match, concert or film you went to recently (past tense + review adjective).\n3. Why balancing leisure and study is vital for Year 11 students.\n4. A new sport or cultural activity you would try if you had more time.",
       hints: [
         "Open with *Llevo cinco años jugando al bádminton* or *Toco el piano desde hace seis años*.",
         "Use a vivid review adjective (*inolvidable, emocionante, conmovedora*), a WEIRDO phrase (*es esencial que descansemos*), and *Si tuviera más tiempo, probaría…*.",
@@ -603,12 +603,12 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "j-stem preterites drop the 'i' in ellos (-jeron, NEVER -jieron!)",
       question:
-        "Paper 2 Q3c Higher Manipulation — Complete with the **preterite** form of **traer** (*ellos*):\n\n*Mis tíos _______ una tarta casera para celebrar el cumpleaños de mi madre.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Advanced Manipulation — Complete with the **preterite** form of **traer** (*ellos*):\n\n*Mis tíos _______ una tarta casera para celebrar el cumpleaños de mi madre.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("traer", "preterite", "ellos") },
       traps: [
         {
           spec: { type: "text", accept: ["trajieron", "ellos trajieron"] },
-          feedback: "Classic Paper 2 Q3c trap! Verbs with a **j-stem** in the preterite (*decir → dij-, traer → traj-, conducir → conduj-, producir → produj-*) DROP the *i* in *ellos*: *-eron* (**trajeron**), NEVER *-ieron*!",
+          feedback: "Classic Paper 2 Q8 trap! Verbs with a **j-stem** in the preterite (*decir → dij-, traer → traj-, conducir → conduj-, producir → produj-*) DROP the *i* in *ellos*: *-eron* (**trajeron**), NEVER *-ieron*!",
         },
         {
           spec: { type: "text", accept: ["traeron"] },
@@ -654,7 +654,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "NEVER split haber and the past participle; reflexive pronoun goes BEFORE haber!",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **perfect tense** (*pretérito perfecto*) of the reflexive verb **levantarse** (*yo*):\n\n*Hoy es sábado, pero _______ a las siete para repasar vocabulario.*\n\n(Write ONLY the three-word `pronoun + haber + participle` form.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **perfect tense** (*pretérito perfecto*) of the reflexive verb **levantarse** (*yo*):\n\n*Hoy es sábado, pero _______ a las siete para repasar vocabulario.*\n\n(Write ONLY the three-word `pronoun + haber + participle` form.)",
       answer: { type: "text", accept: acceptedForms("levantarse", "perfect", "yo") },
       traps: [
         {
@@ -678,7 +678,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Double-r stem in querer: querré / querría",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **conditional** form of **querer** (*nosotros*):\n\n*En las vacaciones de Pascua, _______ recorrer Andalucía en tren.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **conditional** form of **querer** (*nosotros*):\n\n*En las vacaciones de Pascua, _______ recorrer Andalucía en tren.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("querer", "conditional", "nosotros") },
       traps: [
         {
@@ -702,7 +702,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "seguir + gerund with -ir stem-changer (pedir → pidiendo, decir → diciendo)",
       question:
-        "Paper 2 Q3c Higher Manipulation — Complete the idiom *seguir + gerund* ('keep on asking for') using the **gerund** of **pedir**:\n\n*Los científicos siguen _______ medidas urgentes contra la contaminación plástica.*\n\n(Write ONLY the single gerund word.)",
+        "Paper 2 Q8 Advanced Manipulation — Complete the idiom *seguir + gerund* ('keep on asking for') using the **gerund** of **pedir**:\n\n*Los científicos siguen _______ medidas urgentes contra la contaminación plástica.*\n\n(Write ONLY the single gerund word.)",
       answer: { type: "text", accept: ["pidiendo"] },
       traps: [
         {
@@ -732,7 +732,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "Diacritical accent on dé (present subjunctive of dar) vs preposition de",
       question:
-        "Paper 2 Q3c Precision Check — Complete with the **present subjunctive** of **dar** (*él*, referring to *el ayuntamiento*):\n\n*Esperamos que el ayuntamiento _______ más ayudas económicas a las familias jóvenes.*\n\n(Write ONLY the missing verb — watch the diacritical accent!)",
+        "Paper 2 Q8 Precision Check — Complete with the **present subjunctive** of **dar** (*él*, referring to *el ayuntamiento*):\n\n*Esperamos que el ayuntamiento _______ más ayudas económicas a las familias jóvenes.*\n\n(Write ONLY the missing verb — watch the diacritical accent!)",
       answer: { type: "text", accept: acceptedForms("dar", "subjunctive", "él") },
       traps: [
         {
@@ -806,7 +806,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "Type 1 real Si clause vs Type 2 hypothetical Si clause",
       question:
-        "Paper 2 Q3c Grade-9 'Si' Clause — Complete with the **imperfect subjunctive** of **poder** (*nosotros*):\n\n*Si _______ viajar a cualquier país hispanohablante este verano, elegiríamos Argentina.*\n\n(Write ONLY the missing verb, with its written accent! Either *-ra* or *-se* form is accepted.)",
+        "Paper 2 Q8 Grade-9 'Si' Clause — Complete with the **imperfect subjunctive** of **poder** (*nosotros*):\n\n*Si _______ viajar a cualquier país hispanohablante este verano, elegiríamos Argentina.*\n\n(Write ONLY the missing verb, with its written accent! Either *-ra* or *-se* form is accepted.)",
       answer: { type: "text", accept: impSubjAccept("pudiéramos", "pudiésemos", "nosotros") },
       traps: [
         {
@@ -842,7 +842,7 @@ export const paper: ExamPaper = {
         "Double-check accents (*éramos, estudiaré, gustaría*), gender (*el problema*), *por desgracia / para siempre*, and *se lo conté*!",
       ],
       modelAnswer:
-        "Querido Mateo: Este curso llevo una rutina bastante intensa, pero me llevo genial con mi hermana mayor porque siempre confío en ella. Cuando éramos niñas solíamos cocinar postres los domingos; ayer preparé una tarta y se la di por su cumpleaños. Por otro lado, me preocupa muchísimo el cambio climático, así que es imprescindible que todos reduzcamos los residuos plásticos. En cuanto apruebe mis exámenes en junio, solicitaré una plaza para estudiar ciencias ambientales. Por desgracia los vuelos son caros, pero si tuviera suficientes ahorros, viajaría por Latinoamérica durante todo el verano.",
+        "Querido Mateo: Este curso llevo una rutina bastante intensa: me levanto a las seis y media, voy al instituto en metro y por la tarde repaso en la biblioteca. Me llevo genial con mi hermana mayor porque siempre confío en ella. Cuando éramos niñas solíamos cocinar postres los domingos; ayer preparé una tarta y se la di por su cumpleaños. Por otro lado, me preocupa muchísimo el cambio climático, así que es imprescindible que todos reduzcamos los residuos plásticos. En mi opinión, es injusto que los jóvenes paguemos las consecuencias. En cuanto apruebe mis exámenes en junio, solicitaré una plaza para estudiar ciencias ambientales en la universidad. Por desgracia los vuelos son caros, pero si tuviera suficientes ahorros, viajaría por Latinoamérica durante todo el verano. Escríbeme pronto y cuéntame tus planes. Un abrazo, Sofía.",
       markScheme: [
         {
           point: "Combines present family/routine detail with a past memory (imperfect + preterite)",

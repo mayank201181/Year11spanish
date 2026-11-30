@@ -1,13 +1,13 @@
 import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
-  hook: "In 2022, Costa Rica generated over 98% of its electricity from renewable sources while Spain became Europe's wind-and-solar powerhouse — yet both nations face severe drought (*la sequía*). How do you debate global crises and digital ethics like a Grade-9 Edexcel 4SP0 candidate?",
+  hook: "In 2022, Costa Rica generated over 98% of its electricity from renewable sources while Spain became Europe's wind-and-solar powerhouse — yet both nations face severe drought (*la sequía*). How do you debate global crises and digital ethics like a Grade-9 Edexcel 4SP1 candidate?",
   didYouKnow: [
     "Why is it *el problema*, *el planeta*, *el clima*, and *el sistema*? Words ending in *-ma* borrowed from ancient Greek neuters (plus *el planeta*, another Greek loan) entered Spanish as **masculine** nouns — so adjectives MUST be masculine too: *un problema gravísimo*, *el planeta entero*!",
     "Why do we say *el agua limpia* and *mucha hambre*? Both *agua* and *hambre* are **100% feminine** nouns! Spanish swaps singular *la/una* to *el/un* immediately before a stressed initial *a-/ha-* strictly to avoid an awkward double-a sound, so any adjective after the noun stays feminine (*el agua fría*, *las aguas contaminadas*).",
     "Spain's colour-coded street recycling (*los contenedores*) is an IGCSE cultural classic: **amarillo** for plastic packaging & cans (*envases y latas*), **azul** for paper & cardboard (*papel y cartón*), **verde** (*iglú*) for glass (*vidrio*), and **marrón/gris** for organic & general waste.",
     "The idiom *aportar mi granito de arena* ('to contribute my tiny grain of sand' = 'to do my bit') is pure Grade-9 gold in Paper 2 Q7 essays and Paper 3 Speaking on environment or volunteering!",
-    "In Edexcel 4SP0 Paper 2 Q3c and Writing, *se debería* + infinitive ('one/people should…') lets you give sophisticated impersonal policy advice without ever conjugating a second verb: *Se debería invertir más en las energías renovables*.",
+    "In Edexcel 4SP1 Paper 2 Writing (Q6/Q7), *se debería* + infinitive ('one/people should…') lets you give sophisticated impersonal policy advice without ever conjugating a second verb: *Se debería invertir más en las energías renovables*.",
   ],
   activities: [
     {

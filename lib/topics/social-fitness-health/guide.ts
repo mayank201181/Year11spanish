@@ -103,9 +103,9 @@ export const guide: TopicGuide = {
   strand: "People, World & Health",
   icon: "🏃",
   summary:
-    "Master Edexcel 4SP0 Area E: healthy lifestyles, addictions & doler, sports & duration idioms, cultural reviews, and polite restaurant complaints.",
+    "Master Edexcel 4SP1 Area E: healthy lifestyles, addictions & doler, sports & duration idioms, cultural reviews, and polite restaurant complaints.",
   intro:
-    "Area E (*Ocio, deporte y salud*) appears across every paper in Pearson Edexcel IGCSE Spanish (`4SP0`): listening to teenagers debate vaping or cinema genres in Paper 1, filling Q3c grammar gaps and writing 130–150 words on healthy living in Paper 2, and handling spontaneous restaurant or leisure follow-ups in Paper 3. This guide turns every classic English-interference trap—gerunds after prepositions, *doler/gustar* agreement, *jugar a* vs *hacer* vs *tocar*, and *pedir* vs *preguntar*—into automatic Grade-9 precision.",
+    "Area E (*Ocio, deporte y salud*) appears across every paper in Pearson Edexcel IGCSE Spanish (`4SP1`): listening to teenagers debate vaping or cinema genres in Paper 1, filling Q8 grammar gaps and writing 130–150 words on healthy living in Paper 2, and handling spontaneous restaurant or leisure follow-ups in Paper 3. This guide turns every classic English-interference trap—gerunds after prepositions, *doler/gustar* agreement, *jugar a* vs *hacer* vs *tocar*, and *pedir* vs *preguntar*—into automatic Grade-9 precision.",
   guide: [
     {
       id: "healthy-living-and-diet",
@@ -117,7 +117,7 @@ export const guide: TopicGuide = {
           "In Spanish, **every preposition** (*para, sin, antes de, después de, en vez de*) and **preference/control verb** (*gustar, encantar, evitar, intentar, decidir, querer, poder, soler*) MUST be followed by the **infinitive** (*-ar / -er / -ir*), never the gerund (*-ndo*). Correct Grade-9 Spanish: *«Para **mantenerme** en forma, evito **comer** comida basura y me gusta **correr** por el parque.»*",
       },
       body:
-        "To score top marks on Edexcel `4SP0` Paper 2 Q6/Q7 essays about *la vida sana*, pair precise nutritional vocabulary with infinitive purpose and contrast frames.\n\n" +
+        "To score top marks on Edexcel `4SP1` Paper 2 Q6/Q7 essays about *la vida sana*, pair precise nutritional vocabulary with infinitive purpose and contrast frames.\n\n" +
         "**1. Core Nutrition & Routine Vocabulary**\n\n" +
         "| Healthy Habits (*Hábitos saludables*) | Unhealthy Traps (*Malos hábitos*) |\n" +
         "|---|---|\n" +
@@ -185,7 +185,7 @@ export const guide: TopicGuide = {
           "*Doler* (*o→ue*) works backwards like *gustar*: literally *\"the throat hurts to me\"* vs *\"the lungs hurt to me\"*. The verb agrees with the **body part** (singular → *duele*, plural → *duelen*), while the person in pain is expressed by the indirect object pronoun (*me, te, le, nos, os, les*).",
       },
       body:
-        "Edexcel Area E frequently tests the health risks of *el tabaco*, *el vapeo*, *el alcohol* and exam stress (*el estrés escolar*), alongside pharmacy/doctor role-plays using **doler**.\n\n" +
+        "Edexcel Area E frequently tests the health risks of *el tabaco*, *el vapeo*, *el alcohol* and exam stress (*el estrés escolar*), alongside pharmacy/doctor situations using **doler**.\n\n" +
         "**1. Mastering *Doler* & Illness Expressions**\n\n" +
         "| Indirect Pronoun | + Singular Body Part / Infinitive | + Plural Body Part |\n" +
         "|---|---|---|\n" +
@@ -203,7 +203,7 @@ export const guide: TopicGuide = {
         "Doler & gustar agree rightwards with the grammatical subject: singular noun/infinitive → duele/gusta; plural noun → duelen/gustan.",
       workedExamples: [
         {
-          title: "Solving Paper 2 Q3c gaps with doler and dejar de",
+          title: "Solving Paper 2 Q8 gaps with doler and dejar de",
           problem:
             "Complete both gaps accurately: (a) *A mi abuelo le _______ (doler, present) las rodillas.* (b) *El médico recomienda dejar de _______ (fumar).* ",
           steps: [
@@ -377,7 +377,7 @@ export const guide: TopicGuide = {
           "1) **Pedir** = to ask for / order an object (*Pedí la cuenta* — with NO *por*!); **preguntar** = to ask a question for information. 2) *La sopa **está** fría* (it is cold right now — an unwanted temporary state, whereas *el gazpacho **es** frío* by nature!). 3) *El tenedor **está** sucio* (temporary condition of cleanliness always takes **estar**).",
       },
       body:
-        "Restaurant role-plays and holiday meal narratives combine high-frequency transactional phrases with two of Spanish's sharpest grammar distinctions.\n\n" +
+        "Restaurant situations and holiday meal narratives combine high-frequency transactional phrases with two of Spanish's sharpest grammar distinctions.\n\n" +
         "**1. Ordering Polite Meals (*En el restaurante*)**\n" +
         "- **Starter / Main / Dessert**: **De primer plato** *voy a tomar la sopa de marisco*; **de segundo plato** *quisiera el pollo asado*; **de postre** *me gustaría el flan casero*.\n" +
         "- **Polite requests** (use *usted* with strangers in service roles!): *Perdone, ¿me **puede traer** otro vaso / un cuchillo limpio / la carta, por favor?*\n" +
@@ -426,7 +426,7 @@ export const guide: TopicGuide = {
       whyItWorks:
         "Spanish separates essence (*ser*, from Latin *esse*) from state (*estar*, from Latin *stare*, 'to stand'). Calling *la paella es buena* merely classifies paella as a good dish in general; saying *¡la paella está buenísima!* praises the chef for how this exact plate turned out tonight!",
       strategies: [
-        "In Paper 3 Speaking role-plays, combine *Perdone* + polite *usted* (*¿Me puede traer...?*) + *quisiera* for full politeness & register credit.",
+        "When you practise restaurant situations aloud for Paper 3 Speaking, combine *Perdone* + polite *usted* (*¿Me puede traer...?*) + *quisiera* for full politeness & register credit.",
         "When narrating a past restaurant disaster in Paper 2 Q7, pair **Preterite events** (*reservamos, pedí, tardó una hora, nos quejamos*) with **Imperfect states** (*había mucho ruido, el plato estaba frío*).",
       ],
       thinkDeeper:
@@ -548,11 +548,11 @@ export const guide: TopicGuide = {
     ],
     examMistakes: [
       "**Paper 1 Listening Negation & Duration Traps**: *«Llevo tres meses sin comer carne»* means the speaker has **NOT** eaten meat for three months (*llevar + time + sin + inf*), whereas *«Antes fumaba, pero lo dejé»* means they **used to** smoke and no longer do!",
-      "**Paper 2 Q3c Gap-Fill Spelling**: Forgetting *g → gu* in *yo jugué* or *e → i* in *él pidió / ellos pidieron* costs the full mark even if you chose the right tense.",
-      "**Paper 2 Q3c Accent Trap**: Writing *esta fría* without the accent on **está** turns 'is' into 'this' (*esta*) and loses the grammar mark.",
+      "**Paper 2 Q8 Gap-Fill Spelling**: Forgetting *g → gu* in *yo jugué* or *e → i* in *él pidió / ellos pidieron* costs the full mark even if you chose the right tense.",
+      "**Paper 2 Q8 Accent Trap**: Writing *esta fría* without the accent on **está** turns 'is' into 'this' (*esta*) and loses the grammar mark.",
       "**Paper 2 Q6/Q7 Preposition Errors**: Writing *por estar sano* instead of **para estar sano** ('in order to be healthy') or omitting **al** after *jugar* (*juego fútbol* instead of *juego al fútbol*).",
       "**Paper 2 Q7 Word-Count & Time-Frame Balance**: Spending 110 words listing foods in the present tense and forgetting a specific past meal/sporting experience (*El domingo pasado pedí... / participé en...*) plus a future health resolution (*A partir de mañana voy a reducir...*).",
-      "**Paper 3 Speaking Restaurant Role-Play**: Using informal *tú* (*¿Me traes...?*) when the prompt specifies speaking to a waiter — play it safe with polite *usted* (*¿Me puede traer...? / Quisiera...*).",
+      "**Restaurant Register Slip (Speaking Practice)**: Using informal *tú* (*¿Me traes...?*) when speaking to a waiter — play it safe with polite *usted* (*¿Me puede traer...? / Quisiera...*).",
       "**False Friends in Area E**: *sano* = healthy (NOT 'sane' = *cuerdo*); *decepcionante* = disappointing (NOT 'deceptive' = *engañoso*); *la lectura* = reading (NOT 'lecture' = *la conferencia*).",
     ],
     mnemonics: [

@@ -64,7 +64,7 @@ export function SiteHeader() {
       <div className="mx-auto flex h-14 max-w-5xl items-center gap-2.5 px-4">
         <Link href="/" className="flex items-center gap-2 font-black tracking-tight">
           <span className="flex h-8 min-w-8 items-center justify-center rounded-xl bg-gradient-to-br from-brand to-brand-2 px-1.5 text-sm text-white" aria-hidden>
-            4SP0
+            4SP1
           </span>
           <span className="hidden sm:inline">IGCSE Spanish</span>
         </Link>
@@ -88,7 +88,7 @@ export function SiteHeader() {
           <Link href="/watch" className="chip border-brand/30 bg-brand-soft text-brand text-xs sm:text-sm lg:hidden" title="Watch by topic">
             🎬 <span className="hidden sm:inline">Watch</span>
           </Link>
-          <Link href="/cram" className="chip border-bad/30 bg-bad-soft text-bad text-xs sm:text-sm lg:hidden" title="Edexcel 4SP0 Exam Marks-Savers">
+          <Link href="/cram" className="chip border-bad/30 bg-bad-soft text-bad text-xs sm:text-sm lg:hidden" title="Edexcel 4SP1 Exam Marks-Savers">
             🚨 <span className="hidden sm:inline">Marks-Savers</span>
           </Link>
 
@@ -123,7 +123,7 @@ export function SiteHeader() {
                   {mode === "guest" ? `${activeProfile?.name ?? "Vanishree"} — saved automatically on this device` : `${account?.name ?? ""} family`}
                 </div>
                 <Link role="menuitem" href="/cram" className="block rounded-lg px-3 py-2 font-bold text-bad hover:bg-surface-2">
-                  🚨 4SP0 Exam Cram &amp; Marks-Savers
+                  🚨 4SP1 Exam Cram &amp; Marks-Savers
                 </Link>
                 <Link role="menuitem" href="/vocab" className="block rounded-lg px-3 py-2 font-bold text-brand hover:bg-surface-2">
                   🗣️ 850+ IGCSE Vocab Bank
@@ -147,7 +147,7 @@ export function SiteHeader() {
                   🧩 Skills &amp; Mastery
                 </Link>
                 <Link role="menuitem" href="/exam" className="block rounded-lg px-3 py-2 hover:bg-surface-2">
-                  📝 Edexcel 4SP0 Mock Papers
+                  📝 Edexcel 4SP1 Mock Papers
                 </Link>
                 {mode === "cloud" ? (
                   <>

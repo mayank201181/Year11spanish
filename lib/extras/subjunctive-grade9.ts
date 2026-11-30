@@ -5,8 +5,8 @@ export const extras: TopicExtras = {
     "Why does one tiny word — *no* — flip *creo que es verdad* into *no creo que sea verdad*, and how can three subjunctive sentences catapult your Edexcel Paper 2 essay straight into the top mark band?",
   didYouKnow: [
     "The word **ojalá** comes from Andalusi Arabic *law shā' Allāh* ('if God wills'), absorbed into Spanish during nearly eight centuries of Al-Andalus (711–1492) — which is why it ALWAYS expresses a wish and ALWAYS triggers the subjunctive!",
-    "Spanish actually has **two completely interchangeable imperfect subjunctive sets**: *-ra* (*tuviera, fuera, pudiera*) from the Latin pluperfect indicative, and *-se* (*tuviese, fuese, pudiese*) from the Latin pluperfect subjunctive. Edexcel 4SP0 accepts both 100% equally!",
-    "In the official Pearson Edexcel 4SP0 Paper 2 Question 7 mark scheme (Linguistic Knowledge & Accuracy), examiners explicitly reward 'complex structures' — a single accurate *si tuviera… haría…* clause plus a future *cuando + subjunctive* sentence signals top-band mastery immediately.",
+    "Spanish actually has **two completely interchangeable imperfect subjunctive sets**: *-ra* (*tuviera, fuera, pudiera*) from the Latin pluperfect indicative, and *-se* (*tuviese, fuese, pudiese*) from the Latin pluperfect subjunctive. Edexcel 4SP1 accepts both 100% equally!",
+    "In the official Pearson Edexcel 4SP1 Paper 2 Question 7 mark scheme (Linguistic Knowledge & Accuracy), examiners explicitly reward 'complex structures' — a single accurate *si tuviera… haría…* clause plus a future *cuando + subjunctive* sentence signals top-band mastery immediately.",
     "Why can't Spanish say **le lo di**? In medieval Castilian, Latin *illi illum* evolved phonetically into *ge lo* and then *se lo* to avoid the awkward tongue-twister of two consecutive *l-* syllables — a rule that still governs every double object pronoun today!",
     "There actually IS a third subjunctive in Spanish — the *futuro de subjuntivo* (*fuere, tuviere*), once used by Cervantes in *Don Quijote* — yet today it survives almost exclusively in legal texts and proverbs like *Adonde fueres, haz lo que vieres* ('When in Rome, do as the Romans do').",
   ],
@@ -22,7 +22,7 @@ export const extras: TopicExtras = {
         "Play back your recording and check that you NEVER said *si tendría* or *cuando tendremos*!",
       ],
       maths:
-        "Automates the three highest-scoring complex grammar frames across all five Edexcel 4SP0 topic areas so you can deploy them spontaneously in Paper 3 Speaking and Paper 2 Question 7.",
+        "Automates the three highest-scoring complex grammar frames across all five Edexcel 4SP1 topic areas so you can deploy them spontaneously in Paper 3 Speaking and Paper 2 Question 7.",
     },
     {
       title: "Switchboard Snap: Indicative vs Subjunctive",
@@ -34,7 +34,7 @@ export const extras: TopicExtras = {
         "Flip one card every 5 seconds and say the complete sentence aloud, switching instantly between indicative (*Creo que va a Madrid*) and subjunctive (*No creo que vaya a Madrid*).",
       ],
       maths:
-        "Trains instant mood switching on *creo que* vs *no creo que* and DISHES irregulars — one of the most frequent Paper 2 Question 3c grammar gap-fill traps.",
+        "Trains instant mood switching on *creo que* vs *no creo que* and DISHES irregulars — one of the most frequent Paper 2 Question 8 grammar gap-fill traps.",
     },
     {
       title: "Double-Pronoun Relay ('¡Se lo di!')",

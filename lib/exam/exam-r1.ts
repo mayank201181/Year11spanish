@@ -3,7 +3,7 @@ import { acceptedForms } from "../spanish/verbs.ts";
 
 export const paper: ExamPaper = {
   id: "exam-r1",
-  title: "Mock Paper 1A — Reading & Grammar (4SP0 Paper 2A)",
+  title: "Mock Paper 1A — Reading & Grammar (4SP1 Paper 2 style)",
   calculator: false,
   minutes: 45,
   questions: [
@@ -166,7 +166,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Impersonal prohibitions take a direct infinitive",
       question:
-        "Which sentence is grammatically accurate for an Edexcel 4SP0 essay about school rules?",
+        "Which sentence is grammatically accurate for an Edexcel 4SP1 essay about school rules?",
       options: [
         "En mi instituto está prohibido para usar el móvil en los pasillos.",
         "En mi instituto no se permite usando el móvil en los pasillos.",
@@ -655,7 +655,7 @@ export const paper: ExamPaper = {
         "*Volver a + infinitive* means 'to do something again' (with *nunca*, 'never … again').",
       ],
       explanation:
-        "*Acaba de aprobar* = 'she has just passed'; *nunca volverá a perder* = 'she will never miss … again'. Both verbal idioms are top-band Edexcel 4SP0 structures.",
+        "*Acaba de aprobar* = 'she has just passed'; *nunca volverá a perder* = 'she will never miss … again'. Both verbal idioms are top-band Edexcel 4SP1 structures.",
     },
 
     // ---------------- GRADE-9 SUBJUNCTIVE & PRECISION (Q27–Q30) ----------------

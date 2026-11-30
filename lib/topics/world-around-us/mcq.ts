@@ -201,7 +201,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "global-and-social-issues",
         question:
-          "Which word is an exact Edexcel 4SP0 synonym for **el desempleo**?",
+          "Which word is an exact Edexcel 4SP1 synonym for **el desempleo**?",
         options: [
           "el desarrollo",
           "el paro",
@@ -859,7 +859,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "world-around-us-m3",
-    title: "Area D MCQ Paper 3 — Higher Grammar Precision & Exam Distractors",
+    title: "Area D MCQ Paper 3 — Advanced Grammar Precision & Exam Distractors",
     questions: [
       {
         id: "world-around-us-m3-q01",
@@ -1111,7 +1111,7 @@ export const mcqPapers: Paper[] = [
           "*El teclado* is keyboard and *la pantalla* is screen.",
         ],
         explanation:
-          "**el ordenador / la computadora** both mean 'computer' and are equally accepted in Pearson Edexcel 4SP0.",
+          "**el ordenador / la computadora** both mean 'computer' and are equally accepted in Pearson Edexcel 4SP1.",
       },
       {
         id: "world-around-us-m3-q13",
@@ -1638,11 +1638,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Both Spain and Latin America have their own everyday word for 'mobile phone', and both are valid in Edexcel 4SP0.",
+          "Both Spain and Latin America have their own everyday word for 'mobile phone', and both are valid in Edexcel 4SP1.",
           "Eliminate *ordenador* (Castilian for computer), *archivo* (file), and *enlace* (link).",
         ],
         explanation:
-          "**celular** (*el celular*) is the standard Latin American synonym for Castilian *el móvil* ('mobile phone'), and both are 100% accepted in Edexcel 4SP0. Confusing *el celular* with *el ordenador* ('computer' in Spain) or *el archivo* ('file') is a common regional-vocabulary slip in Paper 1 Listening.",
+          "**celular** (*el celular*) is the standard Latin American synonym for Castilian *el móvil* ('mobile phone'), and both are 100% accepted in Edexcel 4SP1. Confusing *el celular* with *el ordenador* ('computer' in Spain) or *el archivo* ('file') is a common regional-vocabulary slip in Paper 1 Listening.",
       },
       {
         id: "world-around-us-m4-q18",
@@ -2137,7 +2137,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "world-around-us-m6",
-    title: "Area D MCQ Paper 6 — Grade-9 Synthesis, Idioms & Higher Reading",
+    title: "Area D MCQ Paper 6 — Grade-9 Synthesis, Idioms & Advanced Reading",
     questions: [
       {
         id: "world-around-us-m6-q01",
@@ -2263,7 +2263,7 @@ export const mcqPapers: Paper[] = [
           "Apply the *g → j* shift to BOTH *yo* present indicative and *él* present subjunctive after *es esencial que*.",
         ],
         explanation:
-          "**protejo … proteja** preserves the soft /x/ sound of *proteger* before *-o* and *-a* by shifting *g → j* in both verbs. Writing *protego* or *protega* drops the consonant shift and loses easy Paper 2 Q3c grammar marks.",
+          "**protejo … proteja** preserves the soft /x/ sound of *proteger* before *-o* and *-a* by shifting *g → j* in both verbs. Writing *protego* or *protega* drops the consonant shift and loses easy Paper 2 Q8 grammar marks.",
       },
       {
         id: "world-around-us-m6-q07",

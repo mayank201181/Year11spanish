@@ -1,8 +1,8 @@
 // ---------------------------------------------------------------------------
-// Topic registry for Pearson Edexcel IGCSE Spanish (4SP0) — Year 11.
-// Covers all 5 Official Edexcel 4SP0 Topic Areas (A–E) + 2 IGCSE Grammar
+// Topic registry for Pearson Edexcel IGCSE Spanish (4SP1) — Year 11.
+// Covers all 5 Official Edexcel 4SP1 Topic Areas (A–E) + 2 IGCSE Grammar
 // Mastery Units for Grade 9 in Paper 1 (Listening), Paper 2 (Reading, Grammar
-// Q3c & Writing Q6/Q7), and Paper 3 (Speaking).
+// Q8 & Writing Q6/Q7), and Paper 3 (Speaking).
 // Pure data — safe to import from Node scripts.
 // ---------------------------------------------------------------------------
 import type { Strand } from "../types.ts";
@@ -25,7 +25,7 @@ export interface TopicMeta {
   courseYear: 10 | 11;
   /** Teaching order used when ?year=10 is active (1..N). */
   courseOrder: number;
-  /** Edexcel 4SP0 syllabus area + assessment objectives. */
+  /** Edexcel 4SP1 syllabus area + assessment objectives. */
   curriculum: string;
   sections: SectionPlan[];
 }
@@ -52,7 +52,7 @@ export const TOPIC_META: TopicMeta[] = [
     icon: "✈️",
     courseYear: 10,
     courseOrder: 1,
-    curriculum: "Edexcel 4SP0 Area A: Regions & towns, accommodation, holidays, transport, weather, Hispanic festivals & directions",
+    curriculum: "Edexcel 4SP1 Area A: Regions & towns, accommodation, holidays, transport, weather, Hispanic festivals & directions",
     sections: [
       S(
         "regions-and-towns",
@@ -89,7 +89,7 @@ export const TOPIC_META: TopicMeta[] = [
     icon: "🎓",
     courseYear: 11,
     courseOrder: 5,
-    curriculum: "Edexcel 4SP0 Area B: School life/rules, post-16 & university plans, part-time jobs, work experience & future careers",
+    curriculum: "Edexcel 4SP1 Area B: School life/rules, post-16 & university plans, part-time jobs, work experience & future careers",
     sections: [
       S(
         "school-life-and-facilities",
@@ -128,7 +128,7 @@ export const TOPIC_META: TopicMeta[] = [
     icon: "🤝",
     courseYear: 10,
     courseOrder: 2,
-    curriculum: "Edexcel 4SP0 Area C: Family dynamics, marriage & partnerships, peer pressure, childhood memories in Imperfect & role models",
+    curriculum: "Edexcel 4SP1 Area C: Family dynamics, marriage & partnerships, peer pressure, childhood memories in Imperfect & role models",
     sections: [
       S(
         "family-and-descriptions",
@@ -165,7 +165,7 @@ export const TOPIC_META: TopicMeta[] = [
     icon: "🌍",
     courseYear: 11,
     courseOrder: 6,
-    curriculum: "Edexcel 4SP0 Area D: Climate change, pollution, sustainability, global social issues, volunteering & digital media",
+    curriculum: "Edexcel 4SP1 Area D: Climate change, pollution, sustainability, global social issues, volunteering & digital media",
     sections: [
       S(
         "climate-and-pollution",
@@ -202,7 +202,7 @@ export const TOPIC_META: TopicMeta[] = [
     icon: "🏃",
     courseYear: 10,
     courseOrder: 3,
-    curriculum: "Edexcel 4SP0 Area E: Healthy/unhealthy lifestyles, smoking/alcohol/stress, sports, cinema/music/reading & eating out",
+    curriculum: "Edexcel 4SP1 Area E: Healthy/unhealthy lifestyles, smoking/alcohol/stress, sports, cinema/music/reading & eating out",
     sections: [
       S(
         "healthy-living-and-diet",
@@ -241,7 +241,7 @@ export const TOPIC_META: TopicMeta[] = [
     icon: "⏳",
     courseYear: 10,
     courseOrder: 4,
-    curriculum: "Edexcel 4SP0 Grammar List & Paper 2 Q3c / Q6 / Q7: Mastering 6 indicative tenses & narrating across 3+ time frames",
+    curriculum: "Edexcel 4SP1 Grammar List & Paper 2 Q8 / Q6 / Q7: Mastering 6 indicative tenses & narrating across 3+ time frames",
     sections: [
       S(
         "preterite-irregs-and-accents",
@@ -278,7 +278,7 @@ export const TOPIC_META: TopicMeta[] = [
     icon: "🏆",
     courseYear: 11,
     courseOrder: 7,
-    curriculum: "Edexcel 4SP0 Top-Band Structures: Present Subjunctive, Imperfect Subjunctive 'Si' Clauses, Pronouns & Confusable Pairs",
+    curriculum: "Edexcel 4SP1 Top-Band Structures: Present Subjunctive, Imperfect Subjunctive 'Si' Clauses, Pronouns & Confusable Pairs",
     sections: [
       S(
         "forming-present-subjunctive",

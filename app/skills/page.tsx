@@ -5,8 +5,8 @@ import { TOPICS } from "@/lib/server/content";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "IGCSE 4SP0 Skills Map",
-  description: "Every Pearson Edexcel IGCSE Spanish (4SP0) grammar, conjugation and translation skill — from New to Mastered — with one-tap adaptive drills.",
+  title: "IGCSE 4SP1 Skills Map",
+  description: "Every Pearson Edexcel IGCSE Spanish (4SP1) grammar, conjugation and translation skill — from New to Mastered — with one-tap adaptive drills.",
 };
 
 export default function SkillsPage() {

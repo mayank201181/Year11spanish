@@ -355,7 +355,7 @@ export const morePapers: Paper[] = [
   },
   {
     id: "subjunctive-grade9-p4",
-    title: "Written Paper 4 — Extended Writing (Paper 2 Q7), Role-Play & Paper 3 Speaking",
+    title: "Written Paper 4 — Extended Writing (Paper 2 Q7), Transactional Situations & Paper 3 Speaking",
     questions: [
       {
         id: "subjunctive-grade9-p4-q01",
@@ -395,7 +395,7 @@ export const morePapers: Paper[] = [
         guideRef: "forming-present-subjunctive",
         marks: 4,
         question:
-          "**Paper 2 Q3c *Nosotros* Subjunctive Master Drill:** Write four complete **Spanish** sentences completing each prompt with the accurate *nosotros* **present subjunctive**:\n1. *Es mejor que nosotros* + **empezar** (the revision early).\n2. *Es necesario que nosotros* + **jugar** (more sport outdoors).\n3. *Es lógico que nosotros* + **preferir** (healthy food).\n4. *Dudo que nosotros* + **estar** (tired after the holiday).",
+          "**Paper 2 Q8 *Nosotros* Subjunctive Master Drill:** Write four complete **Spanish** sentences completing each prompt with the accurate *nosotros* **present subjunctive**:\n1. *Es mejor que nosotros* + **empezar** (the revision early).\n2. *Es necesario que nosotros* + **jugar** (more sport outdoors).\n3. *Es lógico que nosotros* + **preferir** (healthy food).\n4. *Dudo que nosotros* + **estar** (tired after the holiday).",
         hints: [
           "Sentences 1 & 2 (*-ar* boot + spelling shift): DROP the boot diphthong in *nosotros*, but KEEP **z → c** (*empecemos*) and **g → gu** (*juguemos*)!",
           "Sentence 3 (*-ir* stem-changer): KEEP the reduced single-vowel shift **e → i** (*prefiramos*)! Sentence 4 (DISHES *estar*): NO written accent on *nosotros* (**estemos**)!",
@@ -430,7 +430,7 @@ export const morePapers: Paper[] = [
         guideRef: "weirdo-and-impersonal",
         marks: 4,
         question:
-          "**Edexcel Paper 3 Role-Play (Area A — Hotel Reception in Granada):**\nYou are checking into a hotel in Granada. Write four polite sentences in **Spanish** (formal *usted* register) covering:\n1. Politely stating you would like (`quisiera`) a quiet double room for three nights.\n2. Asking whether they know (`saber`) where tonight's concert takes place (`ser` for events!).\n3. Requesting (`le pido que` / `espero que`) that they give (`dar` — DISHES with accent!) you a city map.\n4. Thanking them warmly for their help (`gracias por`).",
+          "**Transactional Speaking Practice (Area A — Hotel Reception in Granada):**\nYou are checking into a hotel in Granada. Write four polite sentences in **Spanish** (formal *usted* register) covering:\n1. Politely stating you would like (`quisiera`) a quiet double room for three nights.\n2. Asking whether they know (`saber`) where tonight's concert takes place (`ser` for events!).\n3. Requesting (`le pido que` / `espero que`) that they give (`dar` — DISHES with accent!) you a city map.\n4. Thanking them warmly for their help (`gracias por`).",
         hints: [
           "Prompt 1 & 2: Use polite **quisiera** + *para tres noches* (or *por tres noches* — duration), and **¿Sabe usted dónde es el concierto?** (*ser* for event venue!).",
           "Prompt 3 & 4: Remember the mandatory accent on DISHES **dé** (*me dé un plano de la ciudad*) and backward-cause **gracias por su ayuda**!",
@@ -605,13 +605,13 @@ export const morePapers: Paper[] = [
         guideRef: "cuando-and-time-clauses",
         marks: 5,
         question:
-          "**Edexcel Paper 2 Q7 Extended Writing (Area A — Holidays & Future Travel, 90–120 words in Spanish):**\nWrite an extended Spanish article comparing your past holidays with your future travel dreams. You MUST demonstrate all five Grade-9 targets:\n1. Contrast a past/habitual `cuando` clause (indicative) with a future `cuando` / `en cuanto` clause (+ present subjunctive + simple future).\n2. An ESCAPA conjunction (`antes de que`, `sin que`, `a menos que`, `con tal de que`, or `en caso de que`) + subjunctive.\n3. A Type 2 hypothetical `si` clause (`si tuviera…` / `si pudiera…` + conditional).\n4. Accurate travel uses of BOTH `por` (e.g. `viajar por`, `por avión`, `por fin`) AND `para` (e.g. `salir para`, `para descansar`).\n5. Balanced essay connectors (`por un lado… por otro lado`, `sin embargo`, `además`, `en conclusión`).",
+          "**Edexcel Paper 2 Q7 Extended Writing (Area A — Holidays & Future Travel, 90–120 words in Spanish):**\nWrite an extended Spanish article comparing your past holidays with your future travel dreams. You MUST demonstrate all five Grade-9 targets:\n1. Contrast a past/habitual `cuando` clause (indicative) with a future `cuando` / `en cuanto` clause (+ present subjunctive + simple future).\n2. An ESCAPA conjunction (`antes de que`, `sin que`, `a menos que`, `con tal de que`, or `en caso de que`) + subjunctive.\n3. A Type 2 hypothetical `si` clause (`si tuviera…` / `si pudiera…` + conditional).\n4. Accurate travel uses of BOTH `por` (e.g. `viajar por`, `por la costa`, `por fin`) AND `para` (e.g. `salir para`, `para descansar`).\n5. Balanced essay connectors (`por un lado… por otro lado`, `sin embargo`, `además`, `en conclusión`).",
         hints: [
           "Paragraph 1 (Past vs Future): Contrast *Cuando era pequeño, íbamos…* with *Sin embargo, en cuanto termine mis exámenes, saldré para México…*.",
           "Paragraph 2 (ESCAPA + Hypothetical): Add *Llevaré una guía en caso de que necesite…* or *Iré a menos que los vuelos sean demasiado caros*, and finish with *Si tuviera un año sabático, viajaría por toda Sudamérica…*.",
         ],
         modelAnswer:
-          "Cuando era pequeño, siempre pasaba las vacaciones en la costa con mi familia. Por un lado me encantaba ir a la playa para descansar; por otro lado, ahora quiero descubrir culturas nuevas. En cuanto termine mis exámenes IGCSE, saldré para Andalucía con mis amigos, a menos que los billetes de tren sean demasiado caros. Reservaremos el albergue antes de que suban los precios y llevaremos una cámara para sacar fotos memorables. Además, si tuviera suficiente dinero, viajaría por todo Perú por avión y visitaría Machu Picchu. En conclusión, aunque viajar cuesta dinero, creo que por fin ha llegado el momento de vivir grandes aventuras.",
+          "Cuando era pequeño, siempre pasaba las vacaciones en la costa con mi familia. Por un lado me encantaba ir a la playa para descansar; por otro lado, ahora quiero descubrir culturas nuevas. En cuanto termine mis exámenes IGCSE, saldré para Andalucía con mis amigos, a menos que los billetes de tren sean demasiado caros. Reservaremos el albergue antes de que suban los precios y llevaremos una cámara para sacar fotos memorables. Además, si tuviera suficiente dinero, viajaría por todo Perú en avión y visitaría Machu Picchu. En conclusión, aunque viajar cuesta dinero, creo que por fin ha llegado el momento de vivir grandes aventuras.",
         markScheme: [
           {
             point: "Contrasts past/habitual cuando + indicative (cuando era / cuando iba / cuando viajo) with future cuando / en cuanto + present subjunctive + simple future.",
@@ -626,8 +626,8 @@ export const morePapers: Paper[] = [
             keywords: ["si tuviera", "si tuviese", "si pudiera", "si pudiese", "viajaría", "visitaría", "iría"],
           },
           {
-            point: "Uses accurate travel por (viajar por, por avión, por fin, por el centro) AND para (salir para, para descansar, para sacar).",
-            keywords: ["saldré para", "para descansar", "para sacar", "viajaría por", "por avión", "por fin"],
+            point: "Uses accurate travel por (viajar por, por la costa, por fin, por el centro) AND para (salir para, para descansar, para sacar).",
+            keywords: ["saldré para", "para descansar", "para sacar", "viajaría por", "por todo", "por fin"],
           },
           {
             point: "Frames the article with balanced Band-5 connectors (por un lado, por otro lado, sin embargo, además, en conclusión).",

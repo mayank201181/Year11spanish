@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Auto-marking for typed IGCSE Spanish (4SP0) & numeric answers.
+// Auto-marking for typed IGCSE Spanish (4SP1) & numeric answers.
 //
 //   correct   — right value / Spanish or English form
 //   close     — accent slip (hablo vs habló, ano vs año) or unsimplified form;
@@ -39,7 +39,7 @@ export interface CheckResult {
 }
 
 // ---------------------------------------------------------------------------
-// Spanish IGCSE 4SP0 Antonym & Confusable Guards (Layer 2 Hardening)
+// Spanish IGCSE 4SP1 Antonym & Confusable Guards (Layer 2 Hardening)
 // ---------------------------------------------------------------------------
 
 export const ANTONYM_PAIRS: ReadonlyArray< readonly [string, string] > = [
@@ -595,7 +595,7 @@ function checkText(spec: Extract<AnswerSpec, { type: "text" }>, input: string): 
     }
   }
 
-  // 4. Accent-only difference → "close" nudge (NEVER marked correct, because hablo ≠ habló in Paper 2 Q3c!)
+  // 4. Accent-only difference → "close" nudge (NEVER marked correct, because hablo ≠ habló in Paper 2 Q8!)
   const bare = stripAccents(n);
   const subBare = stripLeadingSubjectBare(bare);
   const accentMatch =

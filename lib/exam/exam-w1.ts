@@ -25,7 +25,7 @@ export const paper: ExamPaper = {
       difficulty: "warmup",
       strategy: "Location on a map ALWAYS takes estar (PLACE), agreed in gender",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present indicative** of **estar** (*ella*, referring to *Granada*) + the feminine past-participle adjective **situada** is already printed:\n\n*Granada _______ situada en el sur de España, cerca de Sierra Nevada.*\n\n(Write ONLY the single missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present indicative** of **estar** (*ella*, referring to *Granada*) + the feminine past-participle adjective **situada** is already printed:\n\n*Granada _______ situada en el sur de España, cerca de Sierra Nevada.*\n\n(Write ONLY the single missing verb, with its written accent!)",
       answer: { type: "text", accept: ["está", "ella está"] },
       traps: [
         {
@@ -52,7 +52,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Reflexive verb in the preterite: reflexive pronoun + regular -ar endings (-é, -aste, -ó, -amos)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **preterite** form of the reflexive verb **alojarse** (*nosotros*):\n\n*Durante nuestras vacaciones en Tenerife, _______ en un parador histórico.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **preterite** form of the reflexive verb **alojarse** (*nosotros*):\n\n*Durante nuestras vacaciones en Tenerife, _______ en un parador histórico.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
       answer: { type: "text", accept: acceptedForms("alojarse", "preterite", "nosotros") },
       traps: [
         {
@@ -139,7 +139,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Boot verb o→ue in present indicative (aprobar)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present indicative** form of **aprobar** (*yo*):\n\n*Siempre repaso mis apuntes cada tarde, así que normalmente _______ todos los exámenes.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present indicative** form of **aprobar** (*yo*):\n\n*Siempre repaso mis apuntes cada tarde, así que normalmente _______ todos los exámenes.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("aprobar", "present", "yo") },
       traps: [
         {
@@ -163,7 +163,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Impersonal evaluation es justo/injusto que + present subjunctive",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **deber** (*nosotros*):\n\n*En mi opinión, es injusto que nosotros los alumnos _______ llevar corbata cuando hace tanto calor.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present subjunctive** of **deber** (*nosotros*):\n\n*En mi opinión, es injusto que nosotros los alumnos _______ llevar corbata cuando hace tanto calor.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("deber", "subjunctive", "nosotros") },
       traps: [
         {
@@ -249,7 +249,7 @@ export const paper: ExamPaper = {
       difficulty: "warmup",
       strategy: "Reciprocal llevarse bien/mal con in present tense",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present indicative** form of the reflexive verb **llevarse** (*yo*):\n\n*Por suerte, _______ muy bien con mis abuelos maternos.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present indicative** form of the reflexive verb **llevarse** (*yo*):\n\n*Por suerte, _______ muy bien con mis abuelos maternos.*\n\n(Write ONLY the two-word reflexive pronoun + verb form.)",
       answer: { type: "text", accept: acceptedForms("llevarse", "present", "yo") },
       traps: [
         {
@@ -295,7 +295,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Irregular imperfect of ser: era, eras, era, éramos, erais, eran",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **imperfect** form of **ser** (*nosotros*):\n\n*Cuando _______ niños, pasábamos todo el mes de julio en el pueblo de mis tíos.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **imperfect** form of **ser** (*nosotros*):\n\n*Cuando _______ niños, pasábamos todo el mes de julio en el pueblo de mis tíos.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("ser", "imperfect", "nosotros") },
       traps: [
         {
@@ -323,7 +323,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Regular -ar preterite of ganar / fundar / superar with accented endings (-é, -ó)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **preterite** form of **superar** (*ella*):\n\n*Admiro a esta deportista paralímpica porque _______ muchas dificultades desde joven.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **preterite** form of **superar** (*ella*):\n\n*Admiro a esta deportista paralímpica porque _______ muchas dificultades desde joven.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("superar", "preterite", "él") },
       traps: [
         {
@@ -349,7 +349,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "-zco / -uya spelling shifts in present subjunctive (destruir → destruya)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **destruir** (*ellos*, referring to *los incendios*):\n\n*Me preocupa mucho que los incendios forestales _______ tantos bosques cada verano.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present subjunctive** of **destruir** (*ellos*, referring to *los incendios*):\n\n*Me preocupa mucho que los incendios forestales _______ tantos bosques cada verano.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("destruir", "subjunctive", "ellos") },
       traps: [
         {
@@ -373,7 +373,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Conditional advice with deber (deberíamos + inf)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete the eco-advice sentence with the **conditional** form of **deber** (*nosotros*):\n\n*Para reducir la huella de carbono, todos nosotros _______ usar más el transporte público.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Manipulation — Complete the eco-advice sentence with the **conditional** form of **deber** (*nosotros*):\n\n*Para reducir la huella de carbono, todos nosotros _______ usar más el transporte público.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("deber", "conditional", "nosotros") },
       traps: [
         {
@@ -420,7 +420,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "-gar → -gue spelling shift in present subjunctive (descargar)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **descargar** (*tú*):\n\n*Te aconsejo que no _______ aplicaciones desconocidas en tu ordenador.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present subjunctive** of **descargar** (*tú*):\n\n*Te aconsejo que no _______ aplicaciones desconocidas en tu ordenador.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("descargar", "subjunctive", "tú") },
       traps: [
         {
@@ -487,7 +487,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "para + infinitive expresses 'in order to'",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with **por** or **para**:\n\n*_______ mantenerme en forma, voy a nadar al polideportivo tres veces por semana.*\n\n(Write ONLY `por` or `para`.)",
+        "Grammar Accuracy Check (Paper 2 writing) — Complete with **por** or **para**:\n\n*_______ mantenerme en forma, voy a nadar al polideportivo tres veces por semana.*\n\n(Write ONLY `por` or `para`.)",
       answer: { type: "text", accept: ["para"] },
       traps: [
         {
@@ -511,7 +511,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "WEIRDO recommendation + negative present subjunctive",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **fumar** (*ellos*, referring to *los jóvenes*):\n\n*Los médicos recomiendan que los jóvenes nunca _______ cigarrillos electrónicos.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present subjunctive** of **fumar** (*ellos*, referring to *los jóvenes*):\n\n*Los médicos recomiendan que los jóvenes nunca _______ cigarrillos electrónicos.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("fumar", "subjunctive", "ellos") },
       traps: [
         {
@@ -557,7 +557,7 @@ export const paper: ExamPaper = {
       kind: "written",
       difficulty: "core",
       marks: 3,
-      strategy: "Paper 3 Role-Play / Short Complaint: polite request + estar for dish state + past detail",
+      strategy: "Speaking-Style Short Complaint: polite request + estar for dish state + past detail",
       question:
         "Paper 3 Speaking-Style Practice Task (Restaurant — 40–60 words in Spanish): You are having dinner in a restaurant in Madrid and there is a problem with your meal. Write what you say to the waiter covering ALL THREE points in Spanish:\n\n1. Explain what you ordered earlier (past tense).\n2. Explain what is wrong with the food or plate right now (use *estar*).\n3. Politely ask the waiter to bring a replacement or the bill.",
       hints: [
@@ -593,7 +593,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "i→y spelling change in 3rd-person preterite (leer → leyó / leyeron)",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **preterite** form of **leer** (*ella*):\n\n*Durante el vuelo a Buenos Aires, Lucía _______ una novela policíaca entera.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **preterite** form of **leer** (*ella*):\n\n*Durante el vuelo a Buenos Aires, Lucía _______ una novela policíaca entera.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("leer", "preterite", "él") },
       traps: [
         {
@@ -621,7 +621,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Irregular imperfect of ir: iba, ibas, iba, íbamos, ibais, iban",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **imperfect** form of **ir** (*yo*):\n\n*De pequeña, todos los domingos _______ al mercado con mi abuelo.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **imperfect** form of **ir** (*yo*):\n\n*De pequeña, todos los domingos _______ al mercado con mi abuelo.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("ir", "imperfect", "yo") },
       traps: [
         {
@@ -649,7 +649,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Irregular past participle: escribir → escrito",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **perfect tense** (*pretérito perfecto*) of **escribir** (*nosotros*):\n\n*Hoy en clase _______ un ensayo sobre las energías renovables.*\n\n(Write ONLY the two-word auxiliary + past participle verb form.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **perfect tense** (*pretérito perfecto*) of **escribir** (*nosotros*):\n\n*Hoy en clase _______ un ensayo sobre las energías renovables.*\n\n(Write ONLY the two-word auxiliary + past participle verb form.)",
       answer: { type: "text", accept: acceptedForms("escribir", "perfect", "nosotros") },
       traps: [
         {
@@ -674,7 +674,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Irregular future stem saldr- + accented ending",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **simple future** form of **salir** (*ellos*):\n\n*Mis primos _______ temprano mañana para no encontrar tráfico en la autopista.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **simple future** form of **salir** (*ellos*):\n\n*Mis primos _______ temprano mañana para no encontrar tráfico en la autopista.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("salir", "future", "ellos") },
       traps: [
         {
@@ -704,7 +704,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Yo-go stem in present subjunctive: hacer → yo hago → haga",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **hacer** (*nosotros*):\n\n*Es imprescindible que _______ más deporte al aire libre después de las clases.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present subjunctive** of **hacer** (*nosotros*):\n\n*Es imprescindible que _______ más deporte al aire libre después de las clases.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("hacer", "subjunctive", "nosotros") },
       traps: [
         {
@@ -732,7 +732,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "DISHES irregular saber → sepa in negative doubt clause",
       question:
-        "Paper 2 Q3c Grammar Manipulation — Complete with the **present subjunctive** of **saber** (*él*):\n\n*Dudo que el nuevo empleado _______ hablar tres idiomas extranjeros.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Manipulation — Complete with the **present subjunctive** of **saber** (*él*):\n\n*Dudo que el nuevo empleado _______ hablar tres idiomas extranjeros.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("saber", "subjunctive", "él") },
       traps: [
         {
@@ -756,7 +756,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "Si + imperfect subjunctive (tuviera / tuviese) → conditional",
       question:
-        "Paper 2 Q3c Grade-9 'Si' Clause — Complete with the **imperfect subjunctive** of **tener** (*yo*):\n\n*Si _______ más tiempo libre entre semana, aprendería a tocar la guitarra española.*\n\n(Write ONLY the missing verb; either *-ra* or *-se* imperfect subjunctive is accepted.)",
+        "Paper 2 Q8 Grade-9 'Si' Clause — Complete with the **imperfect subjunctive** of **tener** (*yo*):\n\n*Si _______ más tiempo libre entre semana, aprendería a tocar la guitarra española.*\n\n(Write ONLY the missing verb; either *-ra* or *-se* imperfect subjunctive is accepted.)",
       answer: { type: "text", accept: impSubjAccept("tuviera", "tuviese", "yo") },
       traps: [
         {

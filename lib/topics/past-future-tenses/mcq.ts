@@ -88,7 +88,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "preterite-irregs-and-accents",
-        question: "Choose the correct Preterite form of **leer**: *Anoche Vanishree _______ dos capítulos de una novela policíaca.*",
+        question: "Choose the correct Preterite form of **leer**: *Anoche Lucía _______ dos capítulos de una novela policíaca.*",
         options: ["leió", "leía", "leyó", "leyo"],
         answerIndex: 2,
         hints: [

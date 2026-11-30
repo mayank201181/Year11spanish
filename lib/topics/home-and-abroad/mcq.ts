@@ -1019,7 +1019,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "holidays-and-accommodation",
         question:
-          "In an Edexcel Paper 3 Role-Play at a tourist office, the card says: **'Ask politely if there is a map of the city.'** Which question is completely accurate in the formal **usted** register?",
+          "In a speaking practice scene at a tourist office, your task is: **'Ask politely if there is a map of the city.'** Which question is completely accurate in the formal **usted** register?",
         options: [
           "¿Tienes una mapa de la ciudad, por favor?",
           "¿Tiene un mapa de la ciudad, por favor?",
@@ -1635,7 +1635,7 @@ export const mcqPapers: Paper[] = [
           "Gap 3 states existence ('there is a traditional market') → impersonal **hay**.",
         ],
         explanation:
-          "**Es … está … hay** nails all three core existential/copula verbs in one sentence: *es* for enduring identity, *está* for today's temporary state (*lleno*), and *hay* for existence ('there is'). Treating *lleno* as permanent (*es lleno*) or confusing *está* with *hay* is a classic Paper 2 Q3c trap.",
+          "**Es … está … hay** nails all three core existential/copula verbs in one sentence: *es* for enduring identity, *está* for today's temporary state (*lleno*), and *hay* for existence ('there is'). Treating *lleno* as permanent (*es lleno*) or confusing *está* with *hay* is a classic Paper 2 writing trap.",
       },
       {
         id: "home-and-abroad-m4-q17",
@@ -1968,7 +1968,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "holidays-and-accommodation",
         question:
-          "In a Paper 3 Role-Play you are phoning a hotel in Seville to book a stay. Which pair of questions keeps accurate **usted** register and gender agreement?",
+          "In a speaking practice scene you are phoning a hotel in Seville to book a stay. Which pair of questions keeps accurate **usted** register and gender agreement?",
         options: [
           "¿Tienes una habitación doble libre? ¿Está incluida el desayuno?",
           "¿Tiene una habitación doble libre? ¿Está incluido el desayuno?",
@@ -1977,7 +1977,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "In formal **usted** hotel Role-Plays, use 3rd-person singular **¿Tiene…?** (not *tú* *¿Tienes…?*).",
+          "In formal **usted** hotel situations, use 3rd-person singular **¿Tiene…?** (not *tú* *¿Tienes…?*).",
           "Check gender: *la habitación* is feminine (**una habitación**), while *el desayuno* is masculine (**está incluido**).",
         ],
         explanation:
@@ -2154,7 +2154,7 @@ export const mcqPapers: Paper[] = [
           "Ignore *critican que se desperdicie comida* — that is the critics' claim, not the council's defence!",
         ],
         explanation:
-          "The town council (*el ayuntamiento*) explains that only unsellable overripe tomatoes are used (*tomates demasiado maduros que no se pueden vender*) and that the festival brings essential income (*ingresos esenciales*). Confusing the critics' point with the council's defence is a classic Higher Reading trap.",
+          "The town council (*el ayuntamiento*) explains that only unsellable overripe tomatoes are used (*tomates demasiado maduros que no se pueden vender*) and that the festival brings essential income (*ingresos esenciales*). Confusing the critics' point with the council's defence is a classic advanced reading trap.",
       },
     ],
   },
@@ -2202,7 +2202,7 @@ export const mcqPapers: Paper[] = [
           "Rule out *la cuenta* (bill), *la tarjeta de embarque* (boarding pass), and *el equipaje* (luggage).",
         ],
         explanation:
-          "**Un folleto** means a printed brochure or leaflet. Candidates occasionally confuse *folleto* with *cuenta* ('bill') or *tarjeta de embarque* ('boarding pass') in tourist-office Role-Plays.",
+          "**Un folleto** means a printed brochure or leaflet. Candidates occasionally confuse *folleto* with *cuenta* ('bill') or *tarjeta de embarque* ('boarding pass') in tourist-office situations.",
       },
       {
         id: "home-and-abroad-m6-q03",
@@ -2370,7 +2370,7 @@ export const mcqPapers: Paper[] = [
           "Match reflexive *reunirse* and passive *se* verbs carefully to each noun's number.",
         ],
         explanation:
-          "**Se reúnen … cantan … prepara** agrees plural *se reúnen* with *los vecinos*, plural passive *se cantan* with *canciones tradicionales*, and singular passive *se prepara* with singular *paella*. Over-correcting by making *preparan* plural after two plural verbs is a classic Q3c trap.",
+          "**Se reúnen … cantan … prepara** agrees plural *se reúnen* with *los vecinos*, plural passive *se cantan* with *canciones tradicionales*, and singular passive *se prepara* with singular *paella*. Over-correcting by making *preparan* plural after two plural verbs is a classic Q8 trap.",
       },
       {
         id: "home-and-abroad-m6-q11",
@@ -2564,7 +2564,7 @@ export const mcqPapers: Paper[] = [
           "Notice *ya* ('already') reinforces that the road was closed prior to waking up.",
         ],
         explanation:
-          "The Pluperfect verbs **había nevado** ('had snowed') and **ya habían cerrado** ('had already closed') took place BEFORE the Preterite **nos despertamos** ('we woke up'). Misreading Pluperfect as simultaneous or later reverses the timeline in Higher Reading.",
+          "The Pluperfect verbs **había nevado** ('had snowed') and **ya habían cerrado** ('had already closed') took place BEFORE the Preterite **nos despertamos** ('we woke up'). Misreading Pluperfect as simultaneous or later reverses the timeline in advanced reading texts.",
       },
       {
         id: "home-and-abroad-m6-q20",

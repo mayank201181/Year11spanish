@@ -3,7 +3,7 @@ import type { Paper } from "../../types.ts";
 export const morePapers: Paper[] = [
   {
     id: "social-fitness-health-p3",
-    title: "Area E Written Paper 3 — Guided Translation, Role-Plays & Short Writing",
+    title: "Area E Written Paper 3 — Guided Translation, Transactional Situations & Short Writing",
     questions: [
       {
         id: "social-fitness-health-p3-q01",
@@ -12,7 +12,7 @@ export const morePapers: Paper[] = [
         guideRef: "healthy-living-and-diet",
         marks: 3,
         question:
-          "Edexcel Paper 2 Translation Practice — Translate these three sentences into accurate **Spanish**:\n1. In order to keep fit, I try to follow a balanced diet and drink two litres of water a day.\n2. Instead of eating junk food, I usually have fresh fruit and wholemeal cereals for breakfast.\n3. Before going to bed, I avoid looking at my mobile phone.",
+          "Translation Practice (Paper 2 accuracy) — Translate these three sentences into accurate **Spanish**:\n1. In order to keep fit, I try to follow a balanced diet and drink two litres of water a day.\n2. Instead of eating junk food, I usually have fresh fruit and wholemeal cereals for breakfast.\n3. Before going to bed, I avoid looking at my mobile phone.",
         hints: [
           "Sentence 1 & 2: Use **para mantenerme en forma** (never *por* or *-ndo*), **en vez de comer**, and stem-changing **suelo desayunar**.",
           "Sentence 3: Attach the *yo* reflexive pronoun to the infinitive after *antes de* (**antes de acostarme**) and follow *evito* with the infinitive **mirar**.",
@@ -43,7 +43,7 @@ export const morePapers: Paper[] = [
         guideRef: "sports-and-events",
         marks: 3,
         question:
-          "Edexcel Paper 2 Translation Practice — Translate these three sentences into idiomatic **Spanish**:\n1. I have been playing tennis for five years, and my sister has been doing swimming for three years.\n2. Yesterday I played basketball at the sports centre, and I also played the guitar at home.\n3. I haven't trained for two weeks because I injured my leg.",
+          "Translation Practice (Paper 2 accuracy) — Translate these three sentences into idiomatic **Spanish**:\n1. I have been playing tennis for five years, and my sister has been doing swimming for three years.\n2. Yesterday I played basketball at the sports centre, and I also played the guitar at home.\n3. I haven't trained for two weeks because I injured my leg.",
         hints: [
           "Sentence 1: Use **llevo cinco años jugando al tenis** and **hace natación desde hace tres años** (never *he estado… por*!).",
           "Sentence 2 & 3: Watch *-gar/-car* preterites (**jugué al baloncesto**, **toqué la guitarra**) and negative duration **llevo dos semanas sin entrenar**.",
@@ -74,7 +74,7 @@ export const morePapers: Paper[] = [
         guideRef: "smoking-alcohol-stress",
         marks: 4,
         question:
-          "Edexcel Paper 3 Role-Play — At the Pharmacy in Madrid (in **Spanish**, formal **usted**).\nYou walk into a chemist's feeling unwell during a school trip. Write four clear sentences in **Spanish** covering:\n- a polite greeting and TWO aches using **doler** (one singular body part and one plural body part, with definite articles)\n- TWO additional symptoms using **tener** and **estar** (e.g. fever/cough + having a cold/dizzy/exhausted)\n- how long you have felt unwell\n- a polite formal **usted** request asking the pharmacist to recommend medicine or advice",
+          "Transactional Speaking Practice — At the Pharmacy in Madrid (in **Spanish**, formal **usted**).\nYou walk into a chemist's feeling unwell during a school trip. Write four clear sentences in **Spanish** covering:\n- a polite greeting and TWO aches using **doler** (one singular body part and one plural body part, with definite articles)\n- TWO additional symptoms using **tener** and **estar** (e.g. fever/cough + having a cold/dizzy/exhausted)\n- how long you have felt unwell\n- a polite formal **usted** request asking the pharmacist to recommend medicine or advice",
         hints: [
           "Match *doler* to each body part: **me duele la garganta / la cabeza** (singular) and **me duelen los oídos / las muelas / las piernas** (plural), using *el/la/los/las*, never *mi/mis*.",
           "Pair **tengo fiebre / tos** with **estoy resfriado/a / mareado/a / agotado/a**, and close with formal **¿Me puede recomendar…?** or **¿Qué me aconseja?**",
@@ -145,7 +145,7 @@ export const morePapers: Paper[] = [
         guideRef: "eating-out-and-complaints",
         marks: 4,
         question:
-          "Edexcel Paper 3 Role-Play — Polite Restaurant Order & Complaint (in **Spanish**, formal **usted**).\nYou are eating at a tapas restaurant in Seville. Write four clear turns in **Spanish** addressed politely to the waiter (**usted**):\n- ask a question about an ingredient or allergy before ordering (**preguntar** / **lleva…?**)\n- order a starter and a main course using idiomatic course prepositions and a polite verb\n- report TWO problems when the meal arrives (one missing item with **faltar** AND one food/cutlery complaint with **estar**)\n- ask politely for a replacement and later request the bill",
+          "Transactional Speaking Practice — Polite Restaurant Order & Complaint (in **Spanish**, formal **usted**).\nYou are eating at a tapas restaurant in Seville. Write four clear turns in **Spanish** addressed politely to the waiter (**usted**):\n- ask a question about an ingredient or allergy before ordering (**preguntar** / **lleva…?**)\n- order a starter and a main course using idiomatic course prepositions and a polite verb\n- report TWO problems when the meal arrives (one missing item with **faltar** AND one food/cutlery complaint with **estar**)\n- ask politely for a replacement and later request the bill",
         hints: [
           "Use **de primer plato** and **de segundo plato** (never *por/para*) with polite **quisiera** or **voy a tomar**.",
           "Match **falta / faltan** to the missing item(s) and use accented **está / están** for cold soup, salty rice, or a dirty fork (*está fría, está sucio*).",
@@ -379,7 +379,7 @@ export const morePapers: Paper[] = [
         guideRef: "smoking-alcohol-stress",
         marks: 3,
         question:
-          "Edexcel Paper 2 Translation Practice — Translate these three sentences into accurate **Spanish**:\n1. My granddad quit smoking ten years ago and now he feels much healthier.\n2. Drinking too much alcohol damages the liver and causes serious illnesses.\n3. Yesterday I did not go to school because I had a fever and my ears hurt a lot.",
+          "Translation Practice (Paper 2 accuracy) — Translate these three sentences into accurate **Spanish**:\n1. My granddad quit smoking ten years ago and now he feels much healthier.\n2. Drinking too much alcohol damages the liver and causes serious illnesses.\n3. Yesterday I did not go to school because I had a fever and my ears hurt a lot.",
         hints: [
           "Sentence 1: Use preterite **dejó de fumar hace diez años** (watch the accent on *dejó* and the preposition *de*!).",
           "Sentence 2 & 3: Start with infinitive **Beber demasiado alcohol** (never *Bebiendo*), use **el hígado**, and match imperfect plural **me dolían los oídos**.",
@@ -410,7 +410,7 @@ export const morePapers: Paper[] = [
         guideRef: "eating-out-and-complaints",
         marks: 3,
         question:
-          "Edexcel Paper 2 Translation Practice — Translate these three sentences into accurate **Spanish**:\n1. Normally Andalusian gazpacho is cold, but tonight my seafood soup is cold too.\n2. I asked the waiter if the sauce contained nuts, and then I ordered roast chicken.\n3. Excuse me, this knife is dirty — could you bring me a clean one, please?",
+          "Translation Practice (Paper 2 accuracy) — Translate these three sentences into accurate **Spanish**:\n1. Normally Andalusian gazpacho is cold, but tonight my seafood soup is cold too.\n2. I asked the waiter if the sauce contained nuts, and then I ordered roast chicken.\n3. Excuse me, this knife is dirty — could you bring me a clean one, please?",
         hints: [
           "Sentence 1: Contrast inherent nature (**el gazpacho es frío**) with tonight's unwanted temperature (**mi sopa está fría**).",
           "Sentence 2 & 3: Contrast **pregunté** vs **pedí**, keep formal **usted** (**Perdone, ¿me puede traer…?**), and use **está sucio**.",

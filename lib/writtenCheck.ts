@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Hardened Written Self-Grader for Edexcel IGCSE Spanish (4SP0).
+// Hardened Written Self-Grader for Edexcel IGCSE Spanish (4SP1).
 //
 // Enforces all Layer 2 audit guarantees:
 // - 0 marks on empty / "idk" / "I don't know" / "not sure" / "no sé" / filler

@@ -3,7 +3,7 @@ import { acceptedForms } from "../spanish/verbs.ts";
 
 export const paper: ExamPaper = {
   id: "exam-r2",
-  title: "Mock Paper 2A — Higher Reading & Inference (4SP0 Paper 2B)",
+  title: "Mock Paper 2A — Advanced Reading & Inference (4SP1 Paper 2 style)",
   calculator: false,
   minutes: 45,
   questions: [
@@ -48,7 +48,7 @@ export const paper: ExamPaper = {
       ],
       answerIndex: 2,
       hints: [
-        "Look closely at two Higher-tier qualifiers: *apenas* ('hardly / barely') and *ni siquiera* ('not even').",
+        "Look closely at two advanced qualifiers: *apenas* ('hardly / barely') and *ni siquiera* ('not even').",
         "Also check *inmejorable* (from *mejor*: 'unbeatable / could not be better').",
       ],
       explanation:
@@ -62,7 +62,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Polite usted commands use the 3rd-person present subjunctive",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — A tourist asks a stranger for polite (*usted*) directions to the cathedral. Complete with the **polite *usted* imperative** (= present subjunctive *él/usted*) of **cruzar**:\n\n*Siga todo recto hasta el semáforo y luego _______ el puente de piedra.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Gap-Fill — A tourist asks a stranger for polite (*usted*) directions to the cathedral. Complete with the **polite *usted* imperative** (= present subjunctive *él/usted*) of **cruzar**:\n\n*Siga todo recto hasta el semáforo y luego _______ el puente de piedra.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: ["cruce", "usted cruce"] },
       traps: [
         {
@@ -91,7 +91,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Use mucho (adjective agreeing with noun), NEVER muy, before calor/frío/viento",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete the weather sentence with the correct intensifier (**muy** or **mucho**):\n\n*En Sevilla en agosto hace _______ calor, con temperaturas de cuarenta grados.*\n\n(Write ONLY the single missing Spanish word.)",
+        "Grammar Accuracy Check (Paper 2 writing) — Complete the weather sentence with the correct intensifier (**muy** or **mucho**):\n\n*En Sevilla en agosto hace _______ calor, con temperaturas de cuarenta grados.*\n\n(Write ONLY the single missing Spanish word.)",
       answer: { type: "text", accept: ["mucho"] },
       traps: [
         {
@@ -167,7 +167,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Check strong irregular preterite stem hic-/hiz-",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete with the **preterite** form of **hacer** (*ella*):\n\n*El año pasado mi prima _______ sus prácticas laborales en una farmacia.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete with the **preterite** form of **hacer** (*ella*):\n\n*El año pasado mi prima _______ sus prácticas laborales en una farmacia.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("hacer", "preterite", "él") },
       traps: [
         {
@@ -220,7 +220,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Preposition trap: confiar EN (never confiar a)",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete the sentence with the single missing Spanish preposition (**en**, **a**, **de** or **con**):\n\n*Mi hermana gemela nunca miente; por eso siempre confío _______ ella.*\n\n(Write ONLY the single Spanish preposition.)",
+        "Grammar Accuracy Check (Paper 2 writing) — Complete the sentence with the single missing Spanish preposition (**en**, **a**, **de** or **con**):\n\n*Mi hermana gemela nunca miente; por eso siempre confío _______ ella.*\n\n(Write ONLY the single Spanish preposition.)",
       answer: { type: "text", accept: ["en"] },
       traps: [
         {
@@ -370,7 +370,7 @@ export const paper: ExamPaper = {
         },
       ],
       hints: [
-        "Edexcel 4SP0 accepts two common masculine nouns for 'unemployment': one short 4-letter noun (*el p___*) and one starting with *des-* (*el des______*).",
+        "Edexcel 4SP1 accepts two common masculine nouns for 'unemployment': one short 4-letter noun (*el p___*) and one starting with *des-* (*el des______*).",
         "Include the masculine singular definite article *el* before the noun.",
       ],
       solution: [
@@ -475,7 +475,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Idiomatic 'is about' = tratar de (never ser sobre in formal reviews)",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete the book review idiom (*tratar de* = 'to be about') with the **present indicative** of **tratar** (*ella*, referring to *la novela*):\n\n*La última novela de Isabel Allende _______ de una familia que emigra a Chile.*\n\n(Write ONLY the single missing verb.)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete the book review idiom (*tratar de* = 'to be about') with the **present indicative** of **tratar** (*ella*, referring to *la novela*):\n\n*La última novela de Isabel Allende _______ de una familia que emigra a Chile.*\n\n(Write ONLY the single missing verb.)",
       answer: { type: "text", accept: ["trata"] },
       hints: [
         "In Spanish reviews, 'the novel/film is about…' is *la novela / la película ___ de…*.",
@@ -519,7 +519,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "-ir sandal verb o→u in 3rd-person plural preterite",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete with the **preterite** form of **dormir** (*ellos*):\n\n*Como estaban agotados tras el vuelo, los niños _______ diez horas seguidas.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete with the **preterite** form of **dormir** (*ellos*):\n\n*Como estaban agotados tras el vuelo, los niños _______ diez horas seguidas.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("dormir", "preterite", "ellos") },
       traps: [
         {
@@ -547,7 +547,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "Pluperfect = imperfect of haber (había…) + irregular participle",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete with the **pluperfect** (*pluscuamperfecto*: *había…*) form of **abrir** (*ellos*):\n\n*Cuando llegamos al museo a las nueve, todavía no _______ las puertas.*\n\n(Write ONLY the two-word verb form, with its written accent!)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete with the **pluperfect** (*pluscuamperfecto*: *había…*) form of **abrir** (*ellos*):\n\n*Cuando llegamos al museo a las nueve, todavía no _______ las puertas.*\n\n(Write ONLY the two-word verb form, with its written accent!)",
       answer: {
         type: "text",
         accept: ["habían abierto", "ellos habían abierto", "ellas habían abierto", "ustedes habían abierto"],
@@ -575,7 +575,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Conditional shares the 12 irregular stems (dir-, har-, podr-, sabr-…)",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete with the **conditional** form of **decir** (*yo*):\n\n*En esa situación tan difícil, yo le _______ la verdad inmediatamente.*\n\n(Write ONLY the missing verb, with its written accent!)",
+        "Paper 2 Q8 Grammar Gap-Fill — Complete with the **conditional** form of **decir** (*yo*):\n\n*En esa situación tan difícil, yo le _______ la verdad inmediatamente.*\n\n(Write ONLY the missing verb, with its written accent!)",
       answer: { type: "text", accept: acceptedForms("decir", "conditional", "yo") },
       traps: [
         {
@@ -624,7 +624,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "-ir stem-changers shift e→i / o→u in nosotros present subjunctive!",
       question:
-        "Paper 2 Q3c Higher Grammar — Complete with the **present subjunctive** of **pedir** (*nosotros*):\n\n*El médico nos aconseja que _______ ayuda si nos sentimos agobiados.*\n\n(Write ONLY the missing verb.)",
+        "Paper 2 Q8 Advanced Grammar — Complete with the **present subjunctive** of **pedir** (*nosotros*):\n\n*El médico nos aconseja que _______ ayuda si nos sentimos agobiados.*\n\n(Write ONLY the missing verb.)",
       answer: { type: "text", accept: acceptedForms("pedir", "subjunctive", "nosotros") },
       traps: [
         {
@@ -699,7 +699,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       strategy: "Si + imperfect subjunctive (-ra / -se) → conditional",
       question:
-        "Paper 2 Q3c Grade-9 'Si' Clause — Complete the hypothetical *si* clause with the **imperfect subjunctive** of **ser** (*yo*):\n\n*Si yo _______ el alcalde de mi ciudad, construiría más carriles bici gratuitos.*\n\n(Write ONLY the missing verb; either the *-ra* or *-se* imperfect subjunctive form is accepted.)",
+        "Paper 2 Q8 Grade-9 'Si' Clause — Complete the hypothetical *si* clause with the **imperfect subjunctive** of **ser** (*yo*):\n\n*Si yo _______ el alcalde de mi ciudad, construiría más carriles bici gratuitos.*\n\n(Write ONLY the missing verb; either the *-ra* or *-se* imperfect subjunctive form is accepted.)",
       answer: {
         type: "text",
         accept: ["fuera", "fuese", "yo fuera", "yo fuese"],
@@ -731,7 +731,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       strategy: "Idiomatic por vs para: gracias POR, pagar POR, luchar POR",
       question:
-        "Paper 2 Q3c Grammar Gap-Fill — Complete the sentence with **por** or **para**:\n\n*Muchas gracias _______ haberme ayudado a preparar mi presentación oral.*\n\n(Write ONLY `por` or `para`.)",
+        "Grammar Accuracy Check (Paper 2 writing) — Complete the sentence with **por** or **para**:\n\n*Muchas gracias _______ haberme ayudado a preparar mi presentación oral.*\n\n(Write ONLY `por` or `para`.)",
       answer: { type: "text", accept: ["por"] },
       traps: [
         {

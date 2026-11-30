@@ -44,7 +44,7 @@ function writeLocal(key: string, val: string, evName: string) {
 export function CramSheet({
   packs,
   singleTopicMode = false,
-  subjectLabel = "IGCSE Spanish (4SP0)",
+  subjectLabel = "IGCSE Spanish (4SP1)",
   onPractise,
 }: {
   packs: TopicCramPack[];

@@ -256,13 +256,13 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "personal-life-relationships-p1",
-      title: "Practice Paper 1 — Grammar Manipulation (Q3c), Reading & Short Writing (Q6)",
+      title: "Practice Paper 1 — Grammar Manipulation (Q8), Reading & Short Writing (Q6)",
       questions: [
         {
           id: "personal-life-relationships-p1-q01",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present indicative** form of **tener** (*yo*): Actualmente _______ dieciséis años y vivo con mis padres y mi abuela. (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **present indicative** form of **tener** (*yo*): Actualmente _______ dieciséis años y vivo con mis padres y mi abuela. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("tener", "present", "yo"),
@@ -289,7 +289,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p1-q02",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present indicative** form of **confiar** (*yo*): Siempre _______ en mi hermano mayor porque es muy maduro. (Write ONLY the missing verb — check the accent!)",
+            "Edexcel Q8 Grammar — Complete with the **present indicative** form of **confiar** (*yo*): Siempre _______ en mi hermano mayor porque es muy maduro. (Write ONLY the missing verb — check the accent!)",
           answer: {
             type: "text",
             accept: acceptedForms("confiar", "present", "yo"),
@@ -345,7 +345,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p1-q04",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present indicative** form of **sentirse** (*él*): Cuando sus compañeros lo ignoran, Pablo _______ muy solo. (Write ONLY the missing reflexive pronoun + verb.)",
+            "Edexcel Q8 Grammar — Complete with the **present indicative** form of **sentirse** (*él*): Cuando sus compañeros lo ignoran, Pablo _______ muy solo. (Write ONLY the missing reflexive pronoun + verb.)",
           answer: {
             type: "text",
             accept: ["se siente", "él se siente"],
@@ -422,7 +422,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p1-q07",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **imperfect** form of **ver** (*nosotros*): Cuando éramos niños, _______ películas de aventuras todos los viernes en familia. (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **imperfect** form of **ver** (*nosotros*): Cuando éramos niños, _______ películas de aventuras todos los viernes en familia. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("ver", "imperfect", "nosotros"),
@@ -450,7 +450,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p1-q08",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **imperfect** form of **jugar** (*ellos*): En aquella época, mis abuelos _______ en la calle porque apenas pasaban coches. (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **imperfect** form of **jugar** (*ellos*): En aquella época, mis abuelos _______ en la calle porque apenas pasaban coches. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: ["jugaban", "ellos jugaban"],
@@ -478,7 +478,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p1-q09",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present subjunctive** form of **tener** (*él/ella*): Quiero casarme con alguien que _______ buen sentido del humor y respete a mi familia. (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **present subjunctive** form of **tener** (*él/ella*): Quiero casarme con alguien que _______ buen sentido del humor y respete a mi familia. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: ["tenga", "él tenga", "ella tenga"],
@@ -528,7 +528,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p1-q11",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **preterite** form of **superar** (*ella*): Mi tía es un gran ejemplo porque _______ un momento muy duro con mucha valentía. (Write ONLY the missing verb — check the accent!)",
+            "Edexcel Q8 Grammar — Complete with the **preterite** form of **superar** (*ella*): Mi tía es un gran ejemplo porque _______ un momento muy duro con mucha valentía. (Write ONLY the missing verb — check the accent!)",
           answer: {
             type: "text",
             accept: ["superó", "ella superó"],
@@ -556,7 +556,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p1-q12",
           kind: "short",
           question:
-            "Write the single Spanish preposition that completes: *Desde niña, Vanishree sueña _______ fundar una clínica médica gratuita.* (Write ONLY the one-word preposition.)",
+            "Write the single Spanish preposition that completes: *Desde niña, Lucía sueña _______ fundar una clínica médica gratuita.* (Write ONLY the one-word preposition.)",
           answer: {
             type: "text",
             accept: ["con"],
@@ -583,7 +583,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p1-q13",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **conditional** form of **apoyar** (*yo*): Si mi mejor amigo tuviera un problema grave, yo lo _______ sin dudarlo. (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **conditional** form of **apoyar** (*yo*): Si mi mejor amigo tuviera un problema grave, yo lo _______ sin dudarlo. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("apoyar", "conditional", "yo"),
@@ -682,13 +682,13 @@ export const practice: TopicPractice = {
 
     {
       id: "personal-life-relationships-p2",
-      title: "Practice Paper 2 — Higher Grammar, Inference & Speaking/Essay Prompts (Q7 / Paper 3)",
+      title: "Practice Paper 2 — Advanced Grammar, Inference & Speaking/Essay Prompts (Q7 / Paper 3)",
       questions: [
         {
           id: "personal-life-relationships-p2-q01",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present indicative** form of **parecerse** (*ellos*): Mis hermanos gemelos _______ muchísimo tanto físicamente como de carácter. (Write ONLY the missing reflexive pronoun + verb.)",
+            "Edexcel Q8 Grammar — Complete with the **present indicative** form of **parecerse** (*ellos*): Mis hermanos gemelos _______ muchísimo tanto físicamente como de carácter. (Write ONLY the missing reflexive pronoun + verb.)",
           answer: {
             type: "text",
             accept: ["se parecen", "ellos se parecen"],
@@ -743,7 +743,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p2-q03",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **preterite** form of **divorciarse** (*ellos*): Desafortunadamente, los padres de mi vecino _______ hace tres años, pero siguen llevándose con respeto. (Write ONLY the missing reflexive pronoun + verb.)",
+            "Edexcel Q8 Grammar — Complete with the **preterite** form of **divorciarse** (*ellos*): Desafortunadamente, los padres de mi vecino _______ hace tres años, pero siguen llevándose con respeto. (Write ONLY the missing reflexive pronoun + verb.)",
           answer: {
             type: "text",
             accept: ["se divorciaron", "ellos se divorciaron"],
@@ -821,7 +821,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p2-q06",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present subjunctive** form of **decir** (*él/ella*): Para mí, lo más importante es tener una amiga que siempre me _______ la verdad a la cara. (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **present subjunctive** form of **decir** (*él/ella*): Para mí, lo más importante es tener una amiga que siempre me _______ la verdad a la cara. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("decir", "subjunctive", "él"),
@@ -849,7 +849,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p2-q07",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **present subjunctive** form of **apoyar** (*yo*): Mi abuelo siempre me pide que _______ a mis hermanos menores. (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **present subjunctive** form of **apoyar** (*yo*): Mi abuelo siempre me pide que _______ a mis hermanos menores. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: ["apoye", "yo apoye"],
@@ -877,7 +877,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p2-q08",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **imperfect** form of **ser** (*nosotros*): Cuando mis primos y yo _______ adolescentes, pasábamos horas escuchando música juntos. (Write ONLY the missing verb — check the accent!)",
+            "Edexcel Q8 Grammar — Complete with the **imperfect** form of **ser** (*nosotros*): Cuando mis primos y yo _______ adolescentes, pasábamos horas escuchando música juntos. (Write ONLY the missing verb — check the accent!)",
           answer: {
             type: "text",
             accept: acceptedForms("ser", "imperfect", "nosotros"),
@@ -927,7 +927,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p2-q10",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **preterite** form of **hacer** (*él*): Mi abuelo es mi héroe porque _______ enormes sacrificios para dar estudios a sus hijos. (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **preterite** form of **hacer** (*él*): Mi abuelo es mi héroe porque _______ enormes sacrificios para dar estudios a sus hijos. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: ["hizo", "él hizo"],
@@ -983,7 +983,7 @@ export const practice: TopicPractice = {
           id: "personal-life-relationships-p2-q12",
           kind: "short",
           question:
-            "Edexcel Q3c Grammar — Complete with the **simple future** form of **tener** (*nosotros*): Aunque vivamos en ciudades distintas, mis amigos y yo siempre _______ una amistad muy fuerte. (Write ONLY the missing verb.)",
+            "Edexcel Q8 Grammar — Complete with the **simple future** form of **tener** (*nosotros*): Aunque vivamos en ciudades distintas, mis amigos y yo siempre _______ una amistad muy fuerte. (Write ONLY the missing verb.)",
           answer: {
             type: "text",
             accept: acceptedForms("tener", "future", "nosotros"),

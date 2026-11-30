@@ -214,7 +214,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "past-future-tenses-p1",
-      title: "Practice Paper 1 — Past Narratives & Paper 2 Q3c Manipulation",
+      title: "Practice Paper 1 — Past Narratives & Paper 2 Q8 Manipulation",
       questions: [
         {
           id: "past-future-tenses-p1-q01",

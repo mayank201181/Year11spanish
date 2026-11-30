@@ -118,7 +118,7 @@ function PostcardBuilder() {
       title="📮 Interactive 3-Time-Frame Holiday Postcard Builder (Paper 2 Q7)"
       tryThis={[
         "Switch destination, transport, weather pillar, and future upgrade to hear how every grammar trap snaps into place.",
-        "Toggle **Type-2 Si Clause + Subjunctive** to unlock Band-5 Edexcel `4SP0` linguistic range, then tap 🔊 or 🐢!",
+        "Toggle **Type-2 Si Clause + Subjunctive** to unlock Band-5 Edexcel `4SP1` linguistic range, then tap 🔊 or 🐢!",
       ]}
       caption={
         <span>
@@ -348,10 +348,10 @@ function RolePlayExplorer() {
 
   return (
     <WidgetFrame
-      title="🧭 Directions & Hotel Complaint Role-Play Explorer (Paper 3 + Paper 2)"
+      title="🧭 Directions & Hotel Complaint Role-Play Explorer (Speaking Practice + Paper 2)"
       tryThis={[
         "In **🧭 Directions**, flip between **Polite usted** and **Informal tú** to watch every imperative ending vowel swap live!",
-        "In **🛎️ Hotel Complaint**, switch from **Live Paper 3 Role-Play (Present)** to **Paper 2 Q7 Narrative (Imperfect + Preterite)**.",
+        "In **🛎️ Hotel Complaint**, switch from **Speaking Live (Present)** to **Paper 2 Q7 Narrative (Imperfect + Preterite)**.",
       ]}
       caption={
         tab === "directions" ? (
@@ -386,7 +386,7 @@ function RolePlayExplorer() {
                   value={reg}
                   onChange={setReg}
                   options={[
-                    { value: "usted", label: "🎩 Polite usted (Paper 3)" },
+                    { value: "usted", label: "🎩 Polite usted (formal)" },
                     { value: "tu", label: "👟 Informal tú (friend)" },
                   ]}
                 />
@@ -478,7 +478,7 @@ function RolePlayExplorer() {
                   value={timeMode}
                   onChange={setTimeMode}
                   options={[
-                    { value: "live", label: "🎙️ Paper 3 Live" },
+                    { value: "live", label: "🎙️ Speaking Live" },
                     { value: "past", label: "✍️ Paper 2 Past" },
                   ]}
                 />
@@ -515,7 +515,7 @@ function RolePlayExplorer() {
               <div className="flex items-center justify-between gap-2">
                 <span className="text-xs font-extrabold uppercase tracking-wide text-brand">
                   {timeMode === "live"
-                    ? "Paper 3 Reception Role-Play (Present + ¿Podría…?)"
+                    ? "Reception Role-Play — Speaking Practice (Present + ¿Podría…?)"
                     : "Paper 2 Q7 Past Narrative (Imperfect Background + Preterite Action)"}
                 </span>
                 <div className="flex items-center">
@@ -544,7 +544,7 @@ export const widgets: WidgetDef[] = [
   {
     id: "home-and-abroad-roleplay-explorer",
     title: "Directions & Hotel Complaint Role-Play Explorer",
-    blurb: "Master tú vs polite usted street imperatives and Paper 3 / Paper 2 hotel complaints with instant pronunciation.",
+    blurb: "Master tú vs polite usted street imperatives and spoken / Paper 2 written hotel complaints with instant pronunciation.",
     Component: RolePlayExplorer,
   },
 ];

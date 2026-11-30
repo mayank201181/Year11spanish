@@ -40,7 +40,7 @@ export interface Drill {
   guideRef?: string;
   /**
    * Make a fresh question. `tier` widens the structures / adds IGCSE steps:
-   * 1 = Foundation/Core forms, 2 = IGCSE 4SP0 Higher (irregulars, all persons), 3 = Grade-9 stretch.
+   * 1 = Core forms, 2 = harder IGCSE 4SP1 forms (irregulars, all persons), 3 = Grade-9 stretch.
    */
   generate(rng: Rng, tier: 1 | 2 | 3): DrillItem;
 }

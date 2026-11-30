@@ -422,7 +422,7 @@ function Grade9WritingUpgrader() {
     >
       <div className="space-y-4">
         <Segmented
-          label="Edexcel 4SP0 Topic Area"
+          label="Edexcel 4SP1 Topic Area"
           value={scenario}
           onChange={setScenario}
           options={(Object.keys(UPGRADE_SCENARIOS) as TopicScenario[]).map((k) => ({

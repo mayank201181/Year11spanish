@@ -3,7 +3,7 @@ import type { Paper } from "../../types.ts";
 export const mcqPapers: Paper[] = [
   {
     id: "education-and-employment-m1",
-    title: "Paper 1 — School Life, Facilities & Rules (Foundation → Higher)",
+    title: "Paper 1 — School Life, Facilities & Rules (Core → Advanced)",
     questions: [
       {
         id: "education-and-employment-m1-q01",
@@ -74,7 +74,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "school-life-and-facilities",
         question:
-          "Complete the sentence accurately: *A Vanishree _______ muchísimo las ciencias porque hace experimentos en el laboratorio.*",
+          "Complete the sentence accurately: *A Lucía _______ muchísimo las ciencias porque hace experimentos en el laboratorio.*",
         options: [
           "le gusta",
           "se gustan",
@@ -83,11 +83,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "With *gustar / encantar*, the verb agrees with the thing liked (*las ciencias* — plural!), while the indirect object pronoun matches Vanishree (singular).",
+          "With *gustar / encantar*, the verb agrees with the thing liked (*las ciencias* — plural!), while the indirect object pronoun matches Lucía (singular).",
           "Singular person = *le*; plural subject *las ciencias* = *-an*.",
         ],
         explanation:
-          "**le encantan** is correct: *le* refers to one person (*a Vanishree*), while plural *encantan* agrees with the plural grammatical subject *las ciencias*. *Le gusta* fails plural agreement, *les* would mean 'to them', and *se gustan* is reflexive.",
+          "**le encantan** is correct: *le* refers to one person (*a Lucía*), while plural *encantan* agrees with the plural grammatical subject *las ciencias*. *Le gusta* fails plural agreement, *les* would mean 'to them', and *se gustan* is reflexive.",
       },
       {
         id: "education-and-employment-m1-q05",
@@ -430,7 +430,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "education-and-employment-m2",
-    title: "Paper 2 — Post-16, University & Work Experience (Higher)",
+    title: "Paper 2 — Post-16, University & Work Experience (Advanced)",
     questions: [
       {
         id: "education-and-employment-m2-q01",
@@ -928,7 +928,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "school-rules-and-pressure",
         question:
-          "Complete the Paper 2 Q3c gap: *Para aprobar todos los exámenes sin estrés, es imprescindible que tú _______ un horario de estudio realista.*",
+          "Complete the Paper 2 Q8 gap: *Para aprobar todos los exámenes sin estrés, es imprescindible que tú _______ un horario de estudio realista.*",
         options: [
           "organizas",
           "organizarás",
@@ -1410,7 +1410,7 @@ export const mcqPapers: Paper[] = [
           "What mandatory contraction happens when **de** sits immediately before masculine singular **el**?",
         ],
         explanation:
-          "**del** is required because Spanish superlatives take **de** (never *en*), and **de + el** MUST contract to **del** (*del colegio*). Writing uncontracted *de el* or Anglicised *en el* are classic Paper 2 Q3c mark-losers.",
+          "**del** is required because Spanish superlatives take **de** (never *en*), and **de + el** MUST contract to **del** (*del colegio*). Writing uncontracted *de el* or Anglicised *en el* are classic Paper 2 writing mark-losers.",
       },
       {
         id: "education-and-employment-m4-q07",
@@ -2472,7 +2472,7 @@ export const mcqPapers: Paper[] = [
           "Infinitives act as a singular verbal subject in passive *se* rules (*no se permite + infinitive*)!",
         ],
         explanation:
-          "**se permite** (singular) is required before infinitives (*no se permite comer ni beber*). A classic Paper 2 Q3c trap is seeing two infinitives and wrongly pluralising to *se permiten* (which only applies before plural nouns like *joyas* or *móviles*).",
+          "**se permite** (singular) is required before infinitives (*no se permite comer ni beber*). A classic Paper 2 Q8 trap is seeing two infinitives and wrongly pluralising to *se permiten* (which only applies before plural nouns like *joyas* or *móviles*).",
       },
       {
         id: "education-and-employment-m6-q17",

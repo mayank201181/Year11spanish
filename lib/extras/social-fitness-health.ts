@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "UNESCO inscribed *la dieta mediterránea* on its Intangible Cultural Heritage list: olive oil (*el aceite de oliva virgen extra*), pulses (*las legumbres*), fish, and shared family meals (*la sobremesa*—chatting at the table after eating) reduce cardiovascular disease and stress together.",
     "In Spain, **la comida** (or *el almuerzo*) at 14:00–15:30 is the largest meal of the day, whereas *la cena* (21:00–22:30) is much lighter (*una tortilla francesa, una ensalada o unas tapas*). Tipping (*dejar propina*) is optional small change rather than a mandatory percentage!",
     "Spanish has **three** distinct verbs for English 'to play': **jugar a** (from Latin *iocari*, 'to jest/compete' → games with a winner), **tocar** ('to touch keys/strings' → musical instruments), and **interpretar / hacer el papel de** ('to play a character role' in cinema or theatre)!",
-    "In Edexcel 4SP0 Paper 2 Q7, dropping just ONE duration structure (*Llevo cinco años jugando al bádminton*) plus ONE balanced review clause (*Aunque la trama era predecible, la banda sonora fue inolvidable*) immediately lifts your essay out of repetitive 'Me gusta...' sentences.",
+    "In Edexcel 4SP1 Paper 2 Q7, dropping just ONE duration structure (*Llevo cinco años jugando al bádminton*) plus ONE balanced review clause (*Aunque la trama era predecible, la banda sonora fue inolvidable*) immediately lifts your essay out of repetitive 'Me gusta...' sentences.",
   ],
   activities: [
     {
@@ -15,7 +15,7 @@ export const extras: TopicExtras = {
       emoji: "🍽️",
       materials: ["Phone timer", "Flashcards or Vocab Tab audio"],
       steps: [
-        "Set a 60-second timer and play the customer in two back-to-back Paper 3 micro-scenarios aloud.",
+        "Set a 60-second timer and play the customer in two back-to-back speaking micro-scenarios aloud.",
         "First 30 seconds (Pharmacy): state two symptoms contrasting singular and plural *doler* (*Me duele la garganta y me duelen los oídos desde hace dos días*) and ask for a recommendation (*¿Qué me recomienda?*).",
         "Second 30 seconds (Restaurant): order two courses with *pedir / quisiera* (*De primer plato quisiera...*), then make one polite *usted* complaint with *estar* (*Perdone, la sopa está fría y el tenedor está sucio; ¿me puede traer otro, por favor?*).",
       ],

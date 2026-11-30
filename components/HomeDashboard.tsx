@@ -24,13 +24,13 @@ const GUEST_NOTE_KEY = "y11esp.guestNote:dismissed";
 const TIP_PREFIX = "y11esp.tip:";
 
 const QUICK_LINKS = [
-  { href: "/vocab", icon: "🗣️", label: "IGCSE Vocab Bank", blurb: "850+ Edexcel 4SP0 words with 🔊 + 🐢 audio" },
+  { href: "/vocab", icon: "🗣️", label: "IGCSE Vocab Bank", blurb: "850+ Edexcel 4SP1 words with 🔊 + 🐢 audio" },
   { href: "/verbs", icon: "🔤", label: "8-Tense Conjugator", blurb: "Every irregular, boot & subjunctive verb" },
-  { href: "/cram", icon: "🚨", label: "4SP0 Exam Cram", blurb: "What earns Grade 9 vs what loses marks" },
+  { href: "/cram", icon: "🚨", label: "4SP1 Exam Cram", blurb: "What earns Grade 9 vs what loses marks" },
   { href: "/formulas", icon: "📋", label: "Grammar Vault", blurb: "Printable WEIRDO subjunctive & idiom sheet" },
   { href: "/sprint", icon: "⚡", label: "Fluency Sprint", blurb: "60-second verb & vocab speed challenge" },
   { href: "/skills", icon: "🧩", label: "Skills Map", blurb: "Adaptive IGCSE grammar & translation drills" },
-  { href: "/exam", icon: "📝", label: "4SP0 Mock Papers", blurb: "4 full cross-topic Edexcel mock exams" },
+  { href: "/exam", icon: "📝", label: "4SP1 Mock Papers", blurb: "4 full cross-topic Edexcel mock exams" },
   { href: "/episodes", icon: "📺", label: "¡Rumbo al Nueve!", blurb: "7 narrated sitcoms + Examiner Traps" },
 ] as const;
 
@@ -403,7 +403,7 @@ export function HomeDashboard({ summaries }: { summaries: TopicSummary[] }) {
         </span>
         <h1 className="min-w-[9rem] flex-1">
           <span className="block min-h-5 text-sm font-semibold text-ink-2">
-            {clock ? `¡Hola! ${clock.greeting} · Pearson Edexcel IGCSE Spanish (4SP0)` : "Pearson Edexcel IGCSE Spanish (4SP0)"}
+            {clock ? `¡Hola! ${clock.greeting} · Pearson Edexcel IGCSE Spanish (4SP1)` : "Pearson Edexcel IGCSE Spanish (4SP1)"}
           </span>
           <span className="block truncate text-2xl font-black tracking-tight sm:text-3xl">{name}</span>
         </h1>
@@ -428,20 +428,20 @@ export function HomeDashboard({ summaries }: { summaries: TopicSummary[] }) {
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="min-w-0 flex-1">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="chip border-0 bg-brand-soft text-brand text-xs">🏆 Edexcel 4SP0 Grade-9 Strategy</span>
-              <span className="chip border-0 bg-bad-soft text-bad text-xs">🚨 Paper 1 · Paper 2 (Q3c, Q6, Q7) · Paper 3</span>
+              <span className="chip border-0 bg-brand-soft text-brand text-xs">🏆 Edexcel 4SP1 Grade-9 Strategy</span>
+              <span className="chip border-0 bg-bad-soft text-bad text-xs">🚨 Paper 1 · Paper 2 (Q6, Q7, Q8) · Paper 3</span>
             </div>
             <h2 id="marks-saver-h" className="mt-2 text-lg font-black sm:text-xl">
               What Earns Grade 9 vs What Loses Marks in IGCSE Spanish
             </h2>
             <div className="mt-3 grid gap-2.5 sm:grid-cols-2 text-xs sm:text-sm">
               <div className="rounded-xl bg-bad-soft p-3">
-                <div className="font-black uppercase tracking-wider text-bad text-[11px]">❌ Classic 4SP0 Mark-Losers</div>
+                <div className="font-black uppercase tracking-wider text-bad text-[11px]">❌ Classic 4SP1 Mark-Losers</div>
                 <ul className="mt-1 space-y-1">
                   <li><s lang="es">me gusta jugando</s> → <strong lang="es">me gusta jugar</strong> (infinitive!)</li>
                   <li><s lang="es">soy dieciséis años</s> → <strong lang="es">tengo dieciséis años</strong></li>
                   <li><s lang="es">la problema / buscar para</s> → <strong lang="es">el problema / buscar</strong></li>
-                  <li>Missing accent in Q3c: <strong lang="es">hablo</strong> (I speak) ≠ <strong lang="es">habló</strong> (he/she spoke)</li>
+                  <li>Missing accent in Q8: <strong lang="es">hablo</strong> (I speak) ≠ <strong lang="es">habló</strong> (he/she spoke)</li>
                 </ul>
               </div>
               <div className="rounded-xl bg-good-soft p-3">
@@ -458,7 +458,7 @@ export function HomeDashboard({ summaries }: { summaries: TopicSummary[] }) {
         </div>
         <div className="mt-3 flex flex-wrap gap-2">
           <Link href="/cram" className="btn btn-primary btn-sm">
-            🚨 Open Full 4SP0 Marks-Savers Sheet
+            🚨 Open Full 4SP1 Marks-Savers Sheet
           </Link>
           <Link href="/formulas" className="btn btn-secondary btn-sm">
             📋 Grade-9 Subjunctive &amp; Tense Vault

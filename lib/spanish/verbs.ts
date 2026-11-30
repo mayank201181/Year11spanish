@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Spanish verb conjugation library for Pearson Edexcel IGCSE Spanish (4SP0).
+// Spanish verb conjugation library for Pearson Edexcel IGCSE Spanish (4SP1).
 //
 // Supports all 8 core IGCSE tenses & moods:
 //   present · preterite · imperfect · near-future · future · conditional ·
@@ -187,7 +187,7 @@ function d(inf: string, en: string, gloss: string, o: DefOpts = {}): VerbDef {
 }
 
 // ---------------------------------------------------------------------------
-// Complete IGCSE 4SP0 Verb List (~115 verbs across all 7 topics)
+// Complete IGCSE 4SP1 Verb List (~115 verbs across all 7 topics)
 // ---------------------------------------------------------------------------
 
 const DEFS: VerbDef[] = [
@@ -293,9 +293,9 @@ const DEFS: VerbDef[] = [
   d("relajarse", "to relax", "relax|relaxed", { topics: ["social-fitness-health", "home-and-abroad"] }),
   d("emborracharse", "to get drunk", "get drunk|got drunk", { topics: ["social-fitness-health"] }),
   d("licenciarse", "to graduate (from university)", "graduate|graduated", { topics: ["education-and-employment"] }),
-  d("sentirse", "to feel", "feel|felt", { stem: "e-ie", gerund: "sintiéndose", topics: ["personal-life-relationships", "social-fitness-health"] }),
-  d("divertirse", "to have fun, to enjoy oneself", "have fun|had fun", { stem: "e-ie", gerund: "divirtiéndose", topics: ["social-fitness-health", "home-and-abroad"] }),
-  d("vestirse", "to get dressed", "get dressed|got dressed", { stem: "e-i", gerund: "vistiéndose", topics: ["personal-life-relationships", "home-and-abroad"] }),
+  d("sentirse", "to feel", "feel|felt", { stem: "e-ie", gerund: "sintiendo", topics: ["personal-life-relationships", "social-fitness-health"] }),
+  d("divertirse", "to have fun, to enjoy oneself", "have fun|had fun", { stem: "e-ie", gerund: "divirtiendo", topics: ["social-fitness-health", "home-and-abroad"] }),
+  d("vestirse", "to get dressed", "get dressed|got dressed", { stem: "e-i", gerund: "vistiendo", topics: ["personal-life-relationships", "home-and-abroad"] }),
 
   // ----- Regular, Stem-Changing & Irregular -ER -----
   d("comer", "to eat", "eat|ate|eaten", { topics: ["social-fitness-health"] }),
@@ -875,7 +875,8 @@ export function englishGloss(inf: string, tense: Tense, person: Person): string 
       verb = `will ${eng.future}`;
       break;
     case "conditional":
-      verb = `would ${eng.future}`;
+      // debería = "should / ought to" ("would have to" is tendría que).
+      verb = getDef(inf).info.inf === "deber" ? "should" : `would ${eng.future}`;
       break;
     case "imperfect":
       verb = isBe ? `${EN_BE_PAST[person]}${rest}` : `used to ${eng.future}`;
