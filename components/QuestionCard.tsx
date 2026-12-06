@@ -52,6 +52,9 @@ export interface QuestionOutcome {
   solutionShown: boolean;
   answer: string | number;
   slip?: string;
+  aiResult?: AiMarkResult;
+  kwMarks?: boolean[];
+  fallbackNote?: string;
 }
 
 export interface QuestionCardProps {
@@ -427,9 +430,9 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
   const [value, setValue] = useState(typeof restored?.answer === "string" ? restored.answer : "");
   const [phase, setPhase] = useState<"answer" | "done">(restored?.outcome ? "done" : "answer");
   const [marking, setMarking] = useState(false);
-  const [aiResult, setAiResult] = useState<AiMarkResult | null>(null);
-  const [kwMarks, setKwMarks] = useState<boolean[] | null>(null);
-  const [fallbackNote, setFallbackNote] = useState<string | null>(null);
+  const [aiResult, setAiResult] = useState<AiMarkResult | null>(restored?.outcome?.aiResult ?? null);
+  const [kwMarks, setKwMarks] = useState<boolean[] | null>(restored?.outcome?.kwMarks ?? null);
+  const [fallbackNote, setFallbackNote] = useState<string | null>(restored?.outcome?.fallbackNote ?? null);
   const [hints, setHints] = useState(restored?.outcome?.hints ?? 0);
   const [result, setResult] = useState<QuestionOutcome | null>(restored?.outcome ?? null);
   const taRef = useRef<HTMLTextAreaElement>(null);
@@ -437,6 +440,28 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
   const wait = useHintGate(0);
   const exam = mode === "exam";
   const enough = value.trim().length >= 3;
+  const charCount = value.length;
+  const nearLimit = charCount >= Math.floor(MAX_STUDENT_ANSWER_CHARS * 0.8);
+  const overLimit = charCount > MAX_STUDENT_ANSWER_CHARS;
+
+  const charCounter =
+    charCount > 0 ? (
+      <p
+        role={overLimit ? "alert" : undefined}
+        aria-live={nearLimit ? "polite" : undefined}
+        className={`mt-1 text-right text-xs ${
+          overLimit ? "font-bold text-bad" : nearLimit ? "font-semibold text-warn" : "text-ink-2"
+        }`}
+      >
+        {overLimit
+          ? `${charCount.toLocaleString()} / ${MAX_STUDENT_ANSWER_CHARS.toLocaleString()} characters — ${
+              (charCount - MAX_STUDENT_ANSWER_CHARS).toLocaleString()
+            } over the limit (shorten before submitting)`
+          : nearLimit
+            ? `${charCount.toLocaleString()} / ${MAX_STUDENT_ANSWER_CHARS.toLocaleString()} characters (approaching limit)`
+            : `${charCount.toLocaleString()} / ${MAX_STUDENT_ANSWER_CHARS.toLocaleString()} characters`}
+      </p>
+    ) : null;
 
   function insertAccent(ch: string) {
     const el = taRef.current;
@@ -476,7 +501,6 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
           ref={taRef}
           className="input min-h-32"
           lang="es"
-          maxLength={MAX_STUDENT_ANSWER_CHARS}
           value={value}
           placeholder="Escribe tu respuesta aquí… (Write your answer here)"
           onChange={(e) => {
@@ -484,14 +508,15 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
             onAnswer?.(e.target.value);
           }}
         />
+        {charCounter}
         {accentRow}
       </div>
     );
   }
 
   async function submitWritten() {
-    if (phase !== "answer" || marking || !enough) return;
-    const trimmed = value.trim().slice(0, MAX_STUDENT_ANSWER_CHARS);
+    if (phase !== "answer" || marking || !enough || overLimit) return;
+    const trimmed = value.trim();
     const reqId = ++reqRef.current;
     setMarking(true);
     const qLevel = 'IGCSE Spanish (4SP0)';
@@ -519,6 +544,7 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
         tries: 1,
         solutionShown: false,
         answer: trimmed,
+        aiResult: mr,
       };
       setAiResult(mr);
       setKwMarks(null);
@@ -533,6 +559,10 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
     const matched = suggestMarks(q, trimmed);
     const awarded = Math.min(q.marks, matched.filter(Boolean).length);
     const score = q.marks ? awarded / q.marks : 0;
+    const note =
+      res.code === "rate_limited"
+        ? "Marked automatically by keywords (daily AI marking limit reached)."
+        : "Marked automatically by keywords.";
     const o: QuestionOutcome = {
       score,
       correct: score >= 1,
@@ -540,14 +570,12 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
       tries: 1,
       solutionShown: false,
       answer: trimmed,
+      kwMarks: matched,
+      fallbackNote: note,
     };
     setAiResult(null);
     setKwMarks(matched);
-    setFallbackNote(
-      res.code === "rate_limited"
-        ? "Marked automatically by keywords (daily AI marking limit reached)."
-        : "Marked automatically by keywords.",
-    );
+    setFallbackNote(note);
     setResult(o);
     setPhase("done");
     onDone?.(o);
@@ -576,18 +604,13 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
         ref={taRef}
         className="input min-h-32"
         lang="es"
-        maxLength={MAX_STUDENT_ANSWER_CHARS}
         value={value}
         disabled={phase !== "answer" || marking}
         placeholder="Escribe tu respuesta aquí… (Write your answer and reasoning here)"
         onChange={(e) => setValue(e.target.value)}
         aria-label="Your written answer"
       />
-      {phase === "answer" && value.length > 1500 ? (
-        <p className="mt-1 text-right text-xs text-ink-2">
-          {value.length} / {MAX_STUDENT_ANSWER_CHARS}
-        </p>
-      ) : null}
+      {phase === "answer" ? charCounter : null}
       {phase === "answer" && !marking ? accentRow : null}
       {phase === "answer" ? (
         <>
@@ -596,7 +619,7 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
             <button
               type="button"
               className="btn btn-primary"
-              disabled={!enough || marking}
+              disabled={!enough || overLimit || marking}
               onClick={submitWritten}
             >
               {marking ? "Marking…" : "Mark my answer"}
