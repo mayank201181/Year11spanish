@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Area D — The World Around Us",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 82.58,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.157,
+     "cap": "Room S6, IGCSE Spanish Studio, Singapore. Ten minutes before Leo's Edexcel 4SP1 Area D writing deadline.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 10.457,
+     "end": 25.604,
+     "cap": "**Leo:** Ready to save Earth! **La problema más grande de nuestra planeta es la agua contaminado. Se debería reciclamos y por proteger la naturaleza, ayudé los sin techos. ¡Piensa antes de subiendo fotos!**",
+     "who": "leo"
+    },
+    {
+     "id": "acento",
+     "start": 25.904,
+     "end": 36.784,
+     "cap": "**Acento:** Alarm bells! Three gender traps — **el problema**, **nuestro planeta**, **el agua contaminada** — plus missing personal **a** and an illegal **-s** on **los sin techo**!",
+     "who": "acento"
+    },
+    {
+     "id": "tiempo",
+     "start": 37.084,
+     "end": 48.945,
+     "cap": "**Tiempo:** Verb collision! **Se debería reciclamos** clashes two verbs, **por proteger** picks the wrong preposition, and **antes de subiendo** uses a gerund after a preposition!",
+     "who": "tiempo"
+    },
+    {
+     "id": "idiom",
+     "start": 49.245,
+     "end": 55.496,
+     "cap": "**Idiom:** Zero subjunctives, flat present tense, and zero balanced evaluation. Step away from submit!",
+     "who": "idiom"
+    },
+    {
+     "id": "vega",
+     "start": 55.796,
+     "end": 67.039,
+     "cap": "**Profe Vega:** Breathe, Leo! **Area D — El mundo que nos rodea** drives Paper 1 Listening on drought in Andalucía, Paper 2 Reading and Q8 gaps, your 130–150 word Q7 essay, and Paper 3 Speaking.",
+     "who": "vega"
+    },
+    {
+     "id": "roadmap",
+     "start": 67.339,
+     "end": 75.851,
+     "cap": "**Leo:** Five Grade-9 upgrades: climate gender traps, the eco-action subjunctive switchboard, global inequality, three-time-frame volunteering, and balanced digital media!",
+     "who": "leo"
+    },
+    {
+     "id": "title",
+     "start": 76.151,
+     "end": 80.78,
+     "cap": "**SUBJUNTIVO SQUAD** — Episode 4: Area D — The World Around Us.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "title": "Climate threats & gender traps",
+   "short": "Climate & Gender",
+   "card": true,
+   "start": 82.58,
+   "end": 181.736,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 84.38,
+     "end": 92.807,
+     "cap": "**Profe Vega:** Spot all three gender traps in **«La problema más grande de nuestra planeta es la agua contaminado.»** Why does every noun trick you?",
+     "who": "vega"
+    },
+    {
+     "id": "malrule",
+     "start": 93.107,
+     "end": 109.789,
+     "cap": "**Acento:** **Deceptive noun gender** means the ending misleads you! Greek **-ma** nouns (**el problema, el clima, el sistema, el ecosistema, el tema, el programa, el idioma**) plus **el planeta** and **el mapa** are **masculine**: **un problema gravísimo**, **nuestro planeta**!",
+     "who": "acento"
+    },
+    {
+     "id": "aguarule",
+     "start": 110.089,
+     "end": 126.601,
+     "cap": "**Acento:** Rule two is **euphony** (smoothing clashing vowel sounds). Singular **la / una** flips to **el / un** right before stressed **a- / ha-** (**el agua, el hambre, el área**), yet the noun stays **feminine**: **el agua limpia**, **las aguas contaminadas**, **mucha hambre**!",
+     "who": "acento"
+    },
+    {
+     "id": "lexicon",
+     "start": 126.901,
+     "end": 142.304,
+     "cap": "**Idiom:** Core climate toolkit: **el cambio climático**, **el calentamiento global** (**deshielo de los polos**), **el efecto invernadero**, **la capa de ozono**, **la huella de carbono**, **la deforestación**, **la sequía** vs **las inundaciones**, **los combustibles fósiles**!",
+     "who": "idiom"
+    },
+    {
+     "id": "chain",
+     "start": 142.604,
+     "end": 156.343,
+     "cap": "**Tiempo:** Link causes to effects with **provocar**, **amenazar**, and **destruir**: **El uso excesivo de combustibles fósiles aumenta el efecto invernadero, lo que provoca sequías extremas** y **destruye la biodiversidad**.",
+     "who": "tiempo"
+    },
+    {
+     "id": "worked",
+     "start": 156.643,
+     "end": 170.957,
+     "cap": "**Profe Vega:** Worked Q8 chain: 'Climate change is a very serious problem because it pollutes clean water.' → **El cambio climático es un problema muy grave porque contamina el agua limpia.** Polluted water → **el agua contaminada**!",
+     "who": "vega"
+    },
+    {
+     "id": "strategy",
+     "start": 171.257,
+     "end": 180.836,
+     "cap": "**Leo:** Glue each deceptive noun to a mini adjective — **el problema serio**, **el planeta entero**, **el agua limpia** — so your ear rejects errors fast!",
+     "who": "leo"
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "title": "Eco-solutions & subjunctive trigger",
+   "short": "Eco & Subjunctive",
+   "card": true,
+   "start": 181.736,
+   "end": 313.192,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 183.536,
+     "end": 195.611,
+     "cap": "**Leo:** Compare **Hay que reciclar vidrio**, **Se debería reciclar vidrio**, and **Es imprescindible que reciclemos vidrio**. Why do two keep **reciclar**, while one flips to **reciclemos**?",
+     "who": "leo"
+    },
+    {
+     "id": "switchboard",
+     "start": 195.911,
+     "end": 219.761,
+     "cap": "**Acento:** Meet the **Trigger Machine**! **Impersonal expressions** (general advice) and **conditional modal** **se debería** ('people should') take an **infinitive**: **hay que, se debe, se debería, habría que, deberíamos**. Add urgency + **que** (**es urgente / imprescindible que**), and **WEIRDO** fires the **present subjunctive**! Hook: **Sin QUE, sin cambio; con QUE, cambia la vocal.**",
+     "who": "acento"
+    },
+    {
+     "id": "pyramid",
+     "start": 220.061,
+     "end": 239.688,
+     "cap": "**Profe Vega:** Climb the **3-Tier Eco Pyramid**! Base: threats (**plásticos de un solo uso**). Middle: personal habits with **para + infinitive** (NEVER **por**) and **en vez de + infinitive** (**Para ahorrar agua, me ducho en vez de bañarme**, **apagar las luces**, **reutilizar las bolsas**). Apex: **Es urgente que el gobierno reduzca las emisiones**, or **para que + subjunctive** when the subject changes!",
+     "who": "vega"
+    },
+    {
+     "id": "shifts",
+     "start": 239.988,
+     "end": 258.676,
+     "cap": "**Acento:** Guard five eco-verb shifts! **proteger** (**g → j**: **protejamos**), **reducir** (**reduzcamos**, pret. **reduje**), **apagar** (**apagué / apaguemos**), **reutilizar / organizar** (**reutilicé / organicé**), **destruir** (**i → y**: **destruyó / destruyan**)!",
+     "who": "acento"
+    },
+    {
+     "id": "worked",
+     "start": 258.976,
+     "end": 270.197,
+     "cap": "**Profe Vega:** Worked upgrade! Rewrite **Deberíamos proteger el planeta y apagar las luces** after **Es imprescindible que…** → **Es imprescindible que protejamos el planeta y apaguemos las luces.**",
+     "who": "vega"
+    },
+    {
+     "id": "siclause",
+     "start": 270.497,
+     "end": 286.753,
+     "cap": "**Idiom:** Crown it with a hypothetical **si-clause** pairing the **imperfect subjunctive** (**-ra** for unreal 'if') with the **conditional** (**-ía** = 'would'): **Si todo el mundo reciclara, habría menos basura** — or **Si todo el mundo usara el transporte público, habría mucha menos contaminación.**",
+     "who": "idiom"
+    },
+    {
+     "id": "realworld",
+     "start": 287.053,
+     "end": 303.587,
+     "cap": "**Tiempo:** Real-world Speaking examples! **Costa Rica** generates around **98%** renewable electricity (hydro, geothermal, **energía eólica**, solar) via **el pago por servicios ambientales**. **Madrid** and **Barcelona** run **Zonas de Bajas Emisiones** with electric buses, **BiciMAD**, and **Bicing**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "savetrio",
+     "start": 303.887,
+     "end": 312.292,
+     "cap": "**Idiom:** English 'save' splits three ways! **Ahorrar** = Allowance & Amps (**ahorrar energía / agua**); **Guardar** = Google Doc (**guardar el archivo**); **Salvar** = Superhero (**salvar el planeta / vidas**)!",
+     "who": "idiom"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "title": "Poverty, homelessness & inequality",
+   "short": "Global Issues",
+   "card": true,
+   "start": 313.192,
+   "end": 385.872,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 314.992,
+     "end": 323.568,
+     "cap": "**Leo:** Why do we say **Me preocupa el paro juvenil** (singular), yet **Me preocupan los derechos humanos y los sin techo** (plural)?",
+     "who": "leo"
+    },
+    {
+     "id": "preocupar",
+     "start": 323.868,
+     "end": 336.412,
+     "cap": "**Tiempo:** **Preocupar** ('to worry') is a **gustar-type verb** — the issue is the grammatical **subject**! Singular noun or clause → **me preocupa** (**Me preocupa la pobreza**); plural nouns → **me preocupan** (**Me preocupan las guerras y los sin techo**)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "vocab",
+     "start": 336.712,
+     "end": 346.76,
+     "cap": "**Idiom:** Social issues bank! **la pobreza** y **el hambre**, invariable **los sin techo** (NEVER **techos**!), **el paro / el desempleo** (know both!), **la desigualdad social**, **la delincuencia**, **el comercio justo**, **los derechos humanos**!",
+     "who": "idiom"
+    },
+    {
+     "id": "haya",
+     "start": 347.06,
+     "end": 362.228,
+     "cap": "**Acento:** Four-letter Grade-9 weapon: **haya**! Present subjunctive of **hay** (**H** in **DISHES**), frozen singular for BOTH singular and plural: **Es injusto que haya tanta pobreza** and **Es una lástima que haya tantos sin techo**! Plus: **Me entristece que no tengan acceso al agua potable.**",
+     "who": "acento"
+    },
+    {
+     "id": "neuterlo",
+     "start": 362.528,
+     "end": 371.787,
+     "cap": "**Profe Vega:** Open Paper 3 with **neuter lo + adjective** ('the most… thing'): **Lo más preocupante de mi ciudad es el coste de la vida**, **Lo que más me preocupa es…**, or **Lo que más me indigna es…**!",
+     "who": "vega"
+    },
+    {
+     "id": "worked",
+     "start": 372.087,
+     "end": 384.972,
+     "cap": "**Profe Vega:** Worked Grade-9 opinion: 'What worries me most is unemployment, and it is unfair that there are so many homeless people.' → **Lo que más me preocupa es el paro, y es injusto que haya tantos sin techo.**",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "volunteer",
+   "title": "Volunteering & 3-time-frame action",
+   "short": "Volunteering",
+   "card": true,
+   "start": 385.872,
+   "end": 472.163,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 387.672,
+     "end": 395.16,
+     "cap": "**Profe Vega:** Why do we need **a** in **«Ayudamos a los necesitados»** and **«Apadrinamos a una niña»**, yet zero **a** in **«Recaudamos fondos»** or **«Donamos ropa»**?",
+     "who": "vega"
+    },
+    {
+     "id": "personala",
+     "start": 395.46,
+     "end": 412.825,
+     "cap": "**Acento:** That is the **personal a** — required before specific people (**ayudar a los necesitados**, **apoyar a los sin techo**, **ayudar al prójimo** with **a + el = al**), never before things! Bonus: for an unspecified person, drop **a** + trigger subjunctive: **Busco un voluntario que hable árabe**!",
+     "who": "acento"
+    },
+    {
+     "id": "toolkit",
+     "start": 413.125,
+     "end": 425.712,
+     "cap": "**Idiom:** Volunteering toolkit! **una organización benéfica**, **una ONG**, **un comedor social**, **un banco de alimentos**, **una tienda solidaria**, **una residencia de ancianos**. Actions: **hacer voluntariado**, **recaudar fondos**, **repartir comida caliente**, plus **aportar mi granito de arena** and **vale la pena**!",
+     "who": "idiom"
+    },
+    {
+     "id": "recogida",
+     "start": 426.012,
+     "end": 439.004,
+     "cap": "**Tiempo:** Real-world Spain culture! Every **November**, thousands of volunteers stand outside supermarkets for **La Gran Recogida de Alimentos**, collecting millions of kilos of **alimentos no perecederos** for **los bancos de alimentos**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "threeframes",
+     "start": 439.304,
+     "end": 457.992,
+     "cap": "**Tiempo:** Nail **3 time frames**! **Past** (blend **preterite** + **imperfect**): **El trimestre pasado organizamos una carrera benéfica; fue agotadora pero recaudamos mil euros porque todo el mundo era muy generoso.** **Present:** **Suelo colaborar en una tienda solidaria.** **Future + subjunctive:** **Cuando termine mis exámenes, trabajaré en un comedor social!**",
+     "who": "tiempo"
+    },
+    {
+     "id": "worked",
+     "start": 458.292,
+     "end": 471.263,
+     "cap": "**Profe Vega:** Worked translation: 'Last Sunday I organised a charity run to help homeless people.' → **El domingo pasado organicé una carrera benéfica para ayudar a los sin techo.** Mind **-zar → -cé** (**organicé**) and **-gar → -gué** (**entregué**)!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "digital",
+   "title": "Digital media & Grade-9 upgrade",
+   "short": "Digital & Grade 9",
+   "card": true,
+   "start": 472.163,
+   "end": 568.823,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 473.963,
+     "end": 482.731,
+     "cap": "**Leo:** How do we turn two flat lines — **«Las redes sociales son útiles. También son peligrosas.»** — into a balanced Band-5 evaluative paragraph?",
+     "who": "leo"
+    },
+    {
+     "id": "debate",
+     "start": 483.031,
+     "end": 494.807,
+     "cap": "**Idiom:** Balance both sides! **Por un lado**: **mantenerse en contacto al instante**, **descargar aplicaciones educativas**, **concienciar sobre causas**. **Sin embargo, por otro lado**: **estar enganchado/a al móvil**, **el ciberacoso**, **las noticias falsas**, **el robo de identidad**, **la brecha digital**!",
+     "who": "idiom"
+    },
+    {
+     "id": "brecha",
+     "start": 495.107,
+     "end": 511.256,
+     "cap": "**Tiempo:** Bridge inequality and tech with **la brecha digital**: solar Wi-Fi hubs and **computadoras portátiles** in **Colombia, Perú y México**. Both Spain and Latin American words earn full marks: **el ordenador / la computadora**, **el móvil / el celular**, **el archivo**, **la contraseña**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "safety",
+     "start": 511.556,
+     "end": 527.919,
+     "cap": "**Acento:** Safety advice + preposition guard! **Recomiendo que nunca compartas tu contraseña** (WEIRDO subjunctive!). After prepositions (**antes de, después de, sin, para, en vez de**), ALWAYS use the **infinitive**, NEVER the **-ndo** gerund: **antes de subir fotos**, **evitar pasar** horas frente a la pantalla!",
+     "who": "acento"
+    },
+    {
+     "id": "worked",
+     "start": 528.219,
+     "end": 540.763,
+     "cap": "**Profe Vega:** Worked safety rule: 'To avoid identity theft, it is advisable that young people do not share personal data online.' → **Para evitar el robo de identidad, es aconsejable que los jóvenes no compartan datos personales en línea.**",
+     "who": "vega"
+    },
+    {
+     "id": "pivot",
+     "start": 541.063,
+     "end": 554.929,
+     "cap": "**Leo:** Paper 1 & 2 radar! Listen past the first clause for pivots (**pero, sin embargo, aunque, no obstante, por desgracia**). And watch **false friend** **actualmente** — it means **currently / nowadays**, NOT 'actually' (**en realidad / de hecho**)!",
+     "who": "leo"
+    },
+    {
+     "id": "upgrade",
+     "start": 555.229,
+     "end": 567.923,
+     "cap": "**Profe Vega:** Behold the **Grade-6 vs Grade-9 Eco-Essay Upgrade**! Flat Grade-6 lists present-tense nouns; Grade-9 weaves **3 time frames**, **se debería**, **es imprescindible que**, **haya**, balanced **por un lado… sin embargo**, and a hypothetical **si-clause**!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 568.823,
+   "end": 661.601,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 570.623,
+     "end": 577.855,
+     "cap": "**Profe Vega:** Before the bell — three official Area D memory hooks and six Edexcel 4SP1 traps that guard Grade-9 marks!",
+     "who": "vega"
+    },
+    {
+     "id": "hooks",
+     "start": 578.155,
+     "end": 590.336,
+     "cap": "**Idiom:** Three hooks! 1) **EL Planeta tie-MA** (**problema, clima, sistema, ecosistema, tema** = masc.). 2) **Ahorrar** = Allowance/Amps · **Guardar** = Google Doc · **Salvar** = Superhero. 3) **Sin QUE, sin cambio; con QUE, cambia la vocal!**",
+     "who": "idiom"
+    },
+    {
+     "id": "t1",
+     "start": 590.636,
+     "end": 599.511,
+     "cap": "**Acento:** Trap 1: Deceptive genders! Never **la problema, la planeta, la agua**, or **el agua contaminado**. Write **el problema grave**, **nuestro planeta**, **el agua limpia / contaminada**, and **mucha hambre**!",
+     "who": "acento"
+    },
+    {
+     "id": "t2",
+     "start": 599.811,
+     "end": 612.675,
+     "cap": "**Acento:** Trap 2: Infinitives, **para**, and spelling shifts! Write **se debería reciclar**, **para proteger** (never **por**), **antes de subir** (never **subiendo**), plus **protejamos, reduzcamos, apagué, organicé**!",
+     "who": "acento"
+    },
+    {
+     "id": "t3",
+     "start": 612.975,
+     "end": 622.383,
+     "cap": "**Idiom:** Trap 3: Mixing **ahorrar** (energy/water/money), **guardar** (files), and **salvar** (planet/lives) — plus writing **actualmente** when you meant **en realidad** instead of 'currently'!",
+     "who": "idiom"
+    },
+    {
+     "id": "t4",
+     "start": 622.683,
+     "end": 633.691,
+     "cap": "**Tiempo:** Trap 4: **Me preocupa** (singular) vs **me preocupan** (plural!), invariable **los sin techo** (NEVER **techos**), singular **haya**, and **personal a** (**ayudar a los necesitados**)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t5",
+     "start": 633.991,
+     "end": 648.113,
+     "cap": "**Tiempo:** Trap 5: Writing 140 words purely in present tense in Q7! Blend Past (**Preterite + Imperfect**), Present (**suelo + inf**), and Future (**cuando + subj** or **Si + -ra → -ía**)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t6",
+     "start": 648.413,
+     "end": 660.701,
+     "cap": "**Leo:** Trap 6: Paper 1/2 pivots (**Antes reciclaba poco, pero ahora… sin embargo, mi hermano…** — check who/what/when!) and Paper 3 one-word answers — always add cause, example, and subjunctive advice!",
+     "who": "leo"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 661.601,
+   "end": 810.016,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 663.401,
+     "end": 672.063,
+     "cap": "**Leo:** Five rapid-fire Edexcel 4SP1 Area D questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "leo"
+    },
+    {
+     "id": "q1",
+     "start": 672.363,
+     "end": 679.829,
+     "cap": "**Profe Vega:** Question 1: Fix all three gender traps in **La problema más grande de nuestra planeta es la agua contaminado.**",
+     "who": "vega"
+    },
+    {
+     "id": "a1",
+     "start": 684.129,
+     "end": 691.255,
+     "cap": "**Profe Vega:** **El problema más grande de nuestro planeta es el agua contaminada.** (Masc. **problema / planeta**; fem. **agua contaminada**!)",
+     "who": "vega"
+    },
+    {
+     "id": "q2",
+     "start": 691.555,
+     "end": 700.771,
+     "cap": "**Acento:** Question 2: Infinitive or subjunctive? Complete **Se debería (reciclar) ___ vidrio** and **Es imprescindible que nosotros (proteger) ___ el planeta**!",
+     "who": "acento"
+    },
+    {
+     "id": "a2",
+     "start": 705.071,
+     "end": 713.412,
+     "cap": "**Acento:** **Se debería reciclar vidrio** (no **que** → infinitive!) and **Es imprescindible que protejamos el planeta** (WEIRDO + **g → j**!).",
+     "who": "acento"
+    },
+    {
+     "id": "q3",
+     "start": 713.712,
+     "end": 721.648,
+     "cap": "**Tiempo:** Question 3: Fix **Me preocupa mucho los sin techos** — and translate 'It is unfair that there is so much poverty'!",
+     "who": "tiempo"
+    },
+    {
+     "id": "a3",
+     "start": 725.948,
+     "end": 732.284,
+     "cap": "**Tiempo:** **Me preocupan mucho los sin techo** (plural **preocupan**, invariable **sin techo**!) and **Es injusto que haya tanta pobreza** (4-letter **haya**!).",
+     "who": "tiempo"
+    },
+    {
+     "id": "q4",
+     "start": 732.584,
+     "end": 740.691,
+     "cap": "**Idiom:** Question 4: Translate 'Last Sunday I organised a charity run to help those in need' — watch **-zar** and **personal a**!",
+     "who": "idiom"
+    },
+    {
+     "id": "a4",
+     "start": 744.991,
+     "end": 753.417,
+     "cap": "**Idiom:** **El domingo pasado organicé una carrera benéfica para ayudar a los necesitados.** (**-zar → -cé** + personal **a**!)",
+     "who": "idiom"
+    },
+    {
+     "id": "q5",
+     "start": 753.717,
+     "end": 760.885,
+     "cap": "**Profe Vega:** Question 5: Fix **Piensa antes de subiendo fotos** — plus what do **actualmente** and **guardar el archivo** mean?",
+     "who": "vega"
+    },
+    {
+     "id": "a5",
+     "start": 765.185,
+     "end": 774.316,
+     "cap": "**Profe Vega:** **Piensa antes de subir fotos** (infinitive!). **Actualmente** = **currently / nowadays**; **guardar el archivo** = **save the computer file**!",
+     "who": "vega"
+    },
+    {
+     "id": "outro",
+     "start": 774.616,
+     "end": 780.461,
+     "cap": "**Profe Vega:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Area D drills to lock in Grade 9.",
+     "who": "vega"
+    },
+    {
+     "id": "sting1",
+     "start": 780.761,
+     "end": 797.977,
+     "cap": "**Leo:** Draft 2.0! **El problema más grande de nuestro planeta es el agua contaminada. Se debería reciclar, y para proteger la naturaleza, organicé una carrera y ayudé a los sin techo. ¡Si todo el mundo usara el transporte público, habría menos contaminación — y piensa antes de subir fotos!**",
+     "who": "leo"
+    },
+    {
+     "id": "sting2",
+     "start": 798.277,
+     "end": 808.816,
+     "cap": "**Profe Vega:** **¡Sobresaliente, Leo!** Every gender trap dodged, spotless subjunctives, personal **a**, and a Grade-9 **si-clause** — you really did **aportar tu granito de arena**!",
+     "who": "vega"
+    }
+   ]
+  }
+ ],
+ "total": 810.016
+}

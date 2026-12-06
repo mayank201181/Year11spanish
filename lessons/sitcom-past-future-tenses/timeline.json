@@ -1,0 +1,472 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "IGCSE Tense Mastery",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 81.087,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.749,
+     "cap": "Room S6, IGCSE Spanish Studio, Singapore. Ten minutes before Leo's Edexcel 4SP1 Paper 2 mock.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 9.049,
+     "end": 26.585,
+     "cap": "**Leo:** Done! **Ayer hablo, fuí, tuvó éxito, hico deberes y dijieron la verdad. Mientras caminé, llovió. He no visto eso, he estado jugando por 4 años, teneré 17, haceré voluntariado, ¡y después de comiendo sigo estudiar!**",
+     "who": "leo"
+    },
+    {
+     "id": "tiempo",
+     "start": 26.885,
+     "end": 37.061,
+     "cap": "**Tiempo:** My five-tense shield is overheating! **Mientras caminé** broke the Imperfect, and **teneré** and **haceré** regularised irregular future stems!",
+     "who": "tiempo"
+    },
+    {
+     "id": "acento",
+     "start": 37.361,
+     "end": 46.065,
+     "cap": "**Acento:** Accent chaos! You dropped the accent on **habló**, glued illegal accents onto **fuí** and **tuvó**, and wrote **hico** and **dijieron**!",
+     "who": "acento"
+    },
+    {
+     "id": "idiom",
+     "start": 46.365,
+     "end": 54.899,
+     "cap": "**Idiom:** Plus **He no visto** split the helper verb, **he estado jugando por** is literal English, and **después de comiendo** put a gerund after a preposition!",
+     "who": "idiom"
+    },
+    {
+     "id": "vega",
+     "start": 55.199,
+     "end": 64.031,
+     "cap": "**Profe Vega:** Breathe, Leo! Tense accuracy is the top multiplier in Edexcel **4SP1** — Listening, Paper 2 Q8 & Q7, and Paper 3 Speaking!",
+     "who": "vega"
+    },
+    {
+     "id": "roadmap",
+     "start": 64.331,
+     "end": 74.123,
+     "cap": "**Leo:** Five scenes to save my mock: Preterite stems, Imperfect vs Preterite, Perfect & Pluperfect, Future & Conditional, and Grade-9 verbal idioms!",
+     "who": "leo"
+    },
+    {
+     "id": "title",
+     "start": 74.423,
+     "end": 79.287,
+     "cap": "**SUBJUNTIVO SQUAD** — Episode 6: IGCSE Tense Mastery.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "preterite",
+   "title": "Preterite: accents & strong stems",
+   "short": "Preterite",
+   "card": true,
+   "start": 81.087,
+   "end": 165.755,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 82.887,
+     "end": 95.772,
+     "cap": "**Tiempo:** The **preterite** narrates single, completed past actions (**ayer, anoche, una vez**). Why do **hablé / habló** and **comí / comió** wear accents while **tuve / tuvo** and **fui / fue** wear ZERO?",
+     "who": "tiempo"
+    },
+    {
+     "id": "regulars",
+     "start": 96.072,
+     "end": 111.859,
+     "cap": "**Acento:** Regular preterites stress the ending: **-ar** (**hablé… habló… hablaron**) and **-er/-ir** (**comí… comió… comieron**). **Hablo** = I speak; **habló** = spoke! Never **hablastes**; **comemos** ≠ **comimos**!",
+     "who": "acento"
+    },
+    {
+     "id": "shifts",
+     "start": 112.159,
+     "end": 130.015,
+     "cap": "**Profe Vega:** Three shifts! 1) **yo**-only **-car/-gar/-zar** (**busqué, llegué, empecé**). 2) **i → y** (**leyó/leyeron, oyó**). 3) **-ir sandal verbs** (3rd person only): **pidió/pidieron, durmió/durmieron** — never **-ar/-er**!",
+     "who": "vega"
+    },
+    {
+     "id": "strong",
+     "start": 130.315,
+     "end": 152.736,
+     "cap": "**Tiempo:** **Strong stems** stress the root (**TU-ve**) and short forms have one beat — **ZERO accents**! **tuve, estuve, pude, puse, supe** · **hice/hizo** (**c→z**) · **dijeron, trajeron** · **fui/fue, di/dio, vi/vio**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "worked",
+     "start": 153.036,
+     "end": 164.855,
+     "cap": "**Profe Vega:** Paper 2 Q8 check! **Ayer yo llegué tarde** (**-gar → -gué** + accent), **Mi hermano hizo la cena** (**c → z**, zero accent), and **Mis padres pidieron paella** (**-ir** sandal)!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "imperfect",
+   "title": "Imperfect vs Preterite: video vs photo",
+   "short": "Imperfect vs Pret",
+   "card": true,
+   "start": 165.755,
+   "end": 242.465,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 167.555,
+     "end": 175.427,
+     "cap": "**Leo:** Compare: **Cuando tenía diez años, jugaba al tenis todos los sábados** vs **El sábado pasado jugué un partido y gané**. Both are past — what changed?",
+     "who": "leo"
+    },
+    {
+     "id": "forms",
+     "start": 175.727,
+     "end": 194.436,
+     "cap": "**Tiempo:** The **imperfect** is 99.9% regular! **-ar**: **hablaba… hablábamos** (accent on **nosotros** only). **-er/-ir**: **comía… comían** (accent on **í** in ALL six). ONLY 3 irregulars — **SIV**: **era, iba, veía**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "split",
+     "start": 194.736,
+     "end": 212.379,
+     "cap": "**Tiempo:** Imperfect is a **background video** painting **WATERS** (Weather, Age, Time, Emotion, Repeated, Setting: **Mientras estudiaba…**). Preterite snaps the interruption: **…sonó mi móvil!** **Había** vs **hubo**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "contrast",
+     "start": 212.679,
+     "end": 226.353,
+     "cap": "**Idiom:** **Mientras** takes Imperfect (**Mientras caminaba, empezó a llover**; NEVER **Mientras caminé**). Completed chains take Preterite (**desayuné, salí, cogí**), like football: **Controlaba… ¡disparó y marcó!**",
+     "who": "idiom"
+    },
+    {
+     "id": "worked",
+     "start": 226.653,
+     "end": 241.565,
+     "cap": "**Profe Vega:** Worked combo! **Hacía mucho sol cuando salimos del hotel** (**hacía** + **salimos**). **Cuando íbamos al cine, vimos un accidente** (accent on **íbamos**!). Q7 pair: **Aunque llovía, decidimos salir.**",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "perfect",
+   "title": "Perfect & Pluperfect: haber + participle",
+   "short": "Perfect & Pluperf",
+   "card": true,
+   "start": 242.465,
+   "end": 326.173,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 244.265,
+     "end": 259.241,
+     "cap": "**Acento:** In **Mi hermana ha roto su móvil** and **Mis padres ya habían abierto las ventanas**, **present perfect** and **pluperfect** join **haber** with a **past participle** — always invariable **-o**, NEVER **-a** or **-os**!",
+     "who": "acento"
+    },
+    {
+     "id": "builder",
+     "start": 259.541,
+     "end": 278.613,
+     "cap": "**Tiempo:** Present **haber**: **he, has, ha, hemos, habéis, han** (NEVER **tengo comido**, NEVER **habemos**). Imperfect: **había… habían**. Participles: **-ado** (**he hablado**, NEVER **he hablo**!), **-ido**, accented **-ído** (**leído, oído**)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "vault",
+     "start": 278.913,
+     "end": 293.932,
+     "cap": "**Idiom:** Unlock the Irregular Participles Vault with **REVV MAC PHDD**: **roto, escrito, visto, vuelto · muerto, abierto, cubierto** (**descubierto**) **· puesto, hecho, dicho, devuelto** + **resuelto**!",
+     "who": "idiom"
+    },
+    {
+     "id": "glue",
+     "start": 294.232,
+     "end": 311.491,
+     "cap": "**Acento:** **Unbreakable Glue Rule!** NEVER split **haber + participle** with **no**, pronouns, or **ya**! Write **No lo he visto nunca** and **Ya hemos cenado** — NEVER **He no visto**! Spain: **hoy he desayunado**; LatAm: **hoy desayuné**.",
+     "who": "acento"
+    },
+    {
+     "id": "worked",
+     "start": 311.791,
+     "end": 325.273,
+     "cap": "**Profe Vega:** Worked check! **Cuando el profesor entró, yo ya había escrito el ensayo** (**ya** outside!). **Este trimestre hemos hecho un proyecto ecológico.** Q7 upgrade: **nunca había visitado Madrid antes.**",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "futurecond",
+   "title": "Simple Future & Conditional twin engine",
+   "short": "Future & Cond",
+   "card": true,
+   "start": 326.173,
+   "end": 411.375,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 327.973,
+     "end": 338.789,
+     "cap": "**Leo:** Look at **hablaré, comeré, viviré** ('I will…') beside **hablaría, comería, viviría** ('I would…'). Why don't **-ar**, **-er**, and **-ir** have three separate ending tables?",
+     "who": "leo"
+    },
+    {
+     "id": "endings",
+     "start": 339.089,
+     "end": 357.5,
+     "cap": "**Tiempo:** Both **simple future** ('will') and **conditional** ('would') bolt onto the **WHOLE infinitive**! Future: **-é, -ás, -á, -emos, -éis, -án** (NO accent on **hablaremos**!). Conditional: **-ía… -ían** on ALL six!",
+     "who": "tiempo"
+    },
+    {
+     "id": "engine",
+     "start": 357.8,
+     "end": 378.237,
+     "cap": "**Tiempo:** Twelve **Shared Irregular Stems** power BOTH tenses! **Drop -e-**: **podr-, sabr-, habr-, querr-, cabr-**. **Add -d-** (**Ten-Pon-Sal-Ven-Val**): **tendr-, pondr-, saldr-, vendr-, valdr-**. **Short**: **har-, dir-**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "threeway",
+     "start": 378.537,
+     "end": 397.353,
+     "cap": "**Idiom:** Mix all three in Q7! **voy a estudiar** (near future); **Mañana habrá sol y hará calor · dentro de 5 años** (NEVER **en**!); **¿Podría traerme la carta?** & double-**rr** **querría** ≠ **quería**!",
+     "who": "idiom"
+    },
+    {
+     "id": "worked",
+     "start": 397.653,
+     "end": 410.475,
+     "cap": "**Profe Vega:** Worked check! **tenemos tiempo**: Future → **tendremos tiempo** (ZERO accent!); Conditional → **tendríamos tiempo** (accent on **í**!). And **El verano que viene haré un curso de buceo** — NEVER **haceré**!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "idioms",
+   "title": "Grade-9 verbal idioms & 3 time frames",
+   "short": "Idioms & Grade 9",
+   "card": true,
+   "start": 411.375,
+   "end": 495.019,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 413.175,
+     "end": 428.705,
+     "cap": "**Idiom:** Never say **He estado estudiando por tres años**! Since it's STILL happening now, use a Present **verbal idiom**: **Llevo tres años estudiando español** OR **Estudio español desde hace tres años**! Negated: **Llevo dos días sin dormir.**",
+     "who": "idiom"
+    },
+    {
+     "id": "idioms",
+     "start": 429.005,
+     "end": 444.856,
+     "cap": "**Idiom:** Five Grade-9 **verbal idioms**! **acabar de** + inf. ('have just' / **acababa de** 'had just'); **soler** (**suelo / solía**); **seguir** + **gerund**; **volver a** + inf. ('again'); **al / antes de / después de** + inf.!",
+     "who": "idiom"
+    },
+    {
+     "id": "gerund",
+     "start": 445.156,
+     "end": 465.913,
+     "cap": "**Acento:** The **gerund** uses **-ando / -iendo**, **i → y** (**leyendo, yendo**), and **-ir** shifts (**pidiendo, durmiendo**). TRAP: after prepositions (**antes de, después de, sin, para, al**), ALWAYS use the **infinitive** — **Después de comer** ✓!",
+     "who": "acento"
+    },
+    {
+     "id": "blueprint",
+     "start": 466.213,
+     "end": 482.085,
+     "cap": "**Tiempo:** Behold the **5-Tense Master Timeline** & **4-Pillar Q7 Blueprint**! 1) **Past Anchor** (Imp. + Pret. + Plup.). 2) **Present + Idiom**. 3) **Balanced + Perfect**. 4) **Future + Conditional** (**haré · encantaría**)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "worked",
+     "start": 482.385,
+     "end": 494.119,
+     "cap": "**Profe Vega:** Worked idioms! **Acabo de terminar el libro**, **Llevamos cinco años viviendo aquí**, and **Mi perro lleva tres horas durmiendo** (**o → u**!). In Paper 3 Speaking, mirror the examiner's tense immediately!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 495.019,
+   "end": 594.944,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 496.819,
+     "end": 502.856,
+     "cap": "**Profe Vega:** Before the bell — four official memory hooks and six Edexcel 4SP1 tense traps that lock in Grade 9!",
+     "who": "vega"
+    },
+    {
+     "id": "hooks",
+     "start": 503.156,
+     "end": 518.985,
+     "cap": "**Tiempo:** Four hooks! 1) **SIV → era, iba, veía** (only 3 irregular imperfects). 2) **WATERS** (Imperfect scenes). 3) **REVV MAC PHDD** (irregular participles). 4) **Ten-Pon-Sal-Ven-Val → add D!**",
+     "who": "tiempo"
+    },
+    {
+     "id": "t1",
+     "start": 519.285,
+     "end": 530.741,
+     "cap": "**Acento:** Trap 1: Preterite accents! Regulars MUST carry **-é/-ó/-í/-ió** (**hablo** ≠ **habló**), while strong stems and short forms carry **ZERO** accents (**fui, fue, vi, tuve, hizo**)!",
+     "who": "acento"
+    },
+    {
+     "id": "t2",
+     "start": 531.041,
+     "end": 544.247,
+     "cap": "**Acento:** Trap 2: Preterite shifts! **hizo** (**c→z**), **j**-stems drop **i** (**dijeron, trajeron**), **yo**-only **-car/-gar/-zar** (**busqué, llegué, empecé**), **-er** **nosotros** is **comimos**, never **hablastes**!",
+     "who": "acento"
+    },
+    {
+     "id": "t3",
+     "start": 544.547,
+     "end": 556.408,
+     "cap": "**Tiempo:** Trap 3: Imperfect vs Preterite! **Mientras** takes Imperfect; never write a single holiday bullet all in Imperfect; split **había** (background) from **hubo** (sudden event)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t4",
+     "start": 556.708,
+     "end": 568.783,
+     "cap": "**Tiempo:** Trap 4: Compound tense glue! Use **haber** (NEVER **tener**), keep participles invariable (**-o**, NEVER **he hablo** → **he hablado**), and NEVER split **haber + participle**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t5",
+     "start": 569.083,
+     "end": 580.795,
+     "cap": "**Profe Vega:** Trap 5: Future & Conditional! Never regularise the 12 stems (**tendré, haré**), put ZERO accent on Future **nosotros** (**hablaremos**), keep double **rr** in **querría**, and use **dentro de**!",
+     "who": "vega"
+    },
+    {
+     "id": "t6",
+     "start": 581.095,
+     "end": 594.044,
+     "cap": "**Idiom:** Trap 6: Duration & prepositions! Say **Llevo cuatro años jugando** or **Juego desde hace cuatro años**, and ALWAYS put **infinitive** after prepositions (**Después de comer, sigo estudiando**)!",
+     "who": "idiom"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 594.944,
+   "end": 735.423,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 596.744,
+     "end": 604.701,
+     "cap": "**Leo:** Five rapid-fire Edexcel 4SP1 tense questions! Say each Spanish answer out loud before the countdown ring finishes.",
+     "who": "leo"
+    },
+    {
+     "id": "q1",
+     "start": 605.001,
+     "end": 613.748,
+     "cap": "**Acento:** Question 1: Fix all three preterite errors in **Ayer mi padre hablo, mi amigo hico deberes y ellos dijieron la verdad.**",
+     "who": "acento"
+    },
+    {
+     "id": "a1",
+     "start": 618.048,
+     "end": 623.701,
+     "cap": "**Acento:** **habló** (regular accent!), **hizo** (**c→z**, zero accent!), and **dijeron** (**j**-stem drops **i**!).",
+     "who": "acento"
+    },
+    {
+     "id": "q2",
+     "start": 624.001,
+     "end": 630.529,
+     "cap": "**Tiempo:** Question 2: Translate 'While we were going to the cinema, it was sunny and suddenly there was a storm' (**ir, hacer, haber**).",
+     "who": "tiempo"
+    },
+    {
+     "id": "a2",
+     "start": 634.829,
+     "end": 640.44,
+     "cap": "**Tiempo:** **Mientras íbamos al cine, hacía sol y de repente hubo una tormenta.** (**SIV** + weather Imperfect; sudden **hubo**!)",
+     "who": "tiempo"
+    },
+    {
+     "id": "q3",
+     "start": 640.74,
+     "end": 647.332,
+     "cap": "**Profe Vega:** Question 3: Fix **He no visto esa película**, then translate 'When the teacher came in, I had already written the essay.'",
+     "who": "vega"
+    },
+    {
+     "id": "a3",
+     "start": 651.632,
+     "end": 658.224,
+     "cap": "**Profe Vega:** **No he visto esa película** (unbreakable glue!) and **Cuando el profesor entró, yo ya había escrito el ensayo.**",
+     "who": "vega"
+    },
+    {
+     "id": "q4",
+     "start": 658.524,
+     "end": 666.524,
+     "cap": "**Tiempo:** Question 4: Put **tenemos tiempo** into Simple Future and Conditional — then fix **haceré voluntariado en dos años**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "a4",
+     "start": 670.824,
+     "end": 680.509,
+     "cap": "**Tiempo:** **tendremos tiempo** (ZERO accent!), **tendríamos tiempo** (accent on **í**!), and **haré voluntariado dentro de dos años**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "q5",
+     "start": 680.809,
+     "end": 687.38,
+     "cap": "**Idiom:** Question 5: Fix **He estado jugando al bádminton por cuatro años** and **Después de comiendo, sigo estudiar**!",
+     "who": "idiom"
+    },
+    {
+     "id": "a5",
+     "start": 691.68,
+     "end": 699.232,
+     "cap": "**Idiom:** **Llevo cuatro años jugando al bádminton** (or **Juego… desde hace cuatro años**) and **Después de comer, sigo estudiando**!",
+     "who": "idiom"
+    },
+    {
+     "id": "outro",
+     "start": 699.532,
+     "end": 705.676,
+     "cap": "**Profe Vega:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Tense Mastery drills to lock in Grade 9.",
+     "who": "vega"
+    },
+    {
+     "id": "sting1",
+     "start": 705.976,
+     "end": 724.109,
+     "cap": "**Leo:** Draft 2.0! **Ayer habló, fui, tuvo éxito, hizo deberes y dijeron la verdad. Mientras caminaba, empezó a llover. No he visto eso, llevo 4 años jugando, tendré 17, haré voluntariado — ¡y después de comer, sigo estudiando!**",
+     "who": "leo"
+    },
+    {
+     "id": "sting2",
+     "start": 724.409,
+     "end": 734.223,
+     "cap": "**Tiempo:** **¡Magnífico, Leo!** Six indicative tenses locked, zero accent slips, spotless verbal idioms — my five-tense shield salutes your **Grade 9**!",
+     "who": "tiempo"
+    }
+   ]
+  }
+ ],
+ "total": 735.423
+}

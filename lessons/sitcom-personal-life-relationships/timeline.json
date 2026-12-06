@@ -1,0 +1,486 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Area C — Personal Life & Relationships",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 91.327,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.648,
+     "cap": "Room S6, IGCSE Spanish Studio, Singapore. Ten minutes before Leo's Edexcel 4SP1 Area C essay deadline.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 10.948,
+     "end": 26.735,
+     "cap": "**Leo:** Done! **Soy dieciséis años; mi familia son comprensivos; confío a ellos. Mi hermana es sensible, mi hermano egoísto. Cuando fui niño, jugué fuera. ¡Quiero casar a mi pareja y admiro mi abuela!**",
+     "who": "leo"
+    },
+    {
+     "id": "tiempo",
+     "start": 27.035,
+     "end": 38.171,
+     "cap": "**Tiempo:** Freeze! **Soy dieciséis años** uses **ser**, **mi familia son** mixes singular and plural, and **Cuando fui niño, jugué** picks the wrong past tense!",
+     "who": "tiempo"
+    },
+    {
+     "id": "acento",
+     "start": 38.471,
+     "end": 48.156,
+     "cap": "**Acento:** Red alert! **Egoísto** breaks the **-ista** rule, you dropped personal **a** before **mi abuela**, and **confío a** used the wrong preposition!",
+     "who": "acento"
+    },
+    {
+     "id": "idiom",
+     "start": 48.456,
+     "end": 56.712,
+     "cap": "**Idiom:** Worse — **sensible** means sensitive, NOT sensible! And **quiero casar a mi pareja** means officiating their wedding like a priest — do NOT submit!",
+     "who": "idiom"
+    },
+    {
+     "id": "vega",
+     "start": 57.012,
+     "end": 71.903,
+     "cap": "**Profe Vega:** Breathe, Leo! **Area C** drives Paper 1 Listening, Paper 2 Q6/Q7 (130–150 words) and Q8 gaps, and Paper 3 Speaking. Let's push past Band 3 to **Grade 9**!",
+     "who": "vega"
+    },
+    {
+     "id": "roadmap",
+     "start": 72.203,
+     "end": 83.509,
+     "cap": "**Leo:** Five upgrades to rescue my essay: family and reciprocal verbs, modern marriage, ideal-friend subjunctives, childhood Imperfect, and inspiring role models!",
+     "who": "leo"
+    },
+    {
+     "id": "title",
+     "start": 83.809,
+     "end": 89.527,
+     "cap": "**SUBJUNTIVO SQUAD** — Episode 3: Area C — Personal Life & Relationships.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": "Family, character & reciprocal verbs",
+   "short": "Family & Reflexives",
+   "card": true,
+   "start": 91.327,
+   "end": 192.508,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 93.127,
+     "end": 108.572,
+     "cap": "**Profe Vega:** Fix 3 traps! Age uses **tener**: **Tengo dieciséis años**. **La familia / la gente** are singular **collective nouns** (**es unida**; plural: **mis padres son**). Trust takes **en**: **confío en ellos**!",
+     "who": "vega"
+    },
+    {
+     "id": "reflexives",
+     "start": 108.872,
+     "end": 125.427,
+     "cap": "**Tiempo:** **Reflexive verbs** act on yourself (**me llevo**); **reciprocal verbs** use plural **nos, os, se** for 'each other': **nos llevamos genial**, **nos peleamos por tonterías**, **nos apoyamos**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "preps",
+     "start": 125.727,
+     "end": 142.367,
+     "cap": "**Idiom:** Lock in fixed prepositions: **llevarse bien con** (**conmigo / contigo**!), **pelearse con / por**, **parecerse a**, **confiar en**, **enamorarse de**, **apoyar a** — plus **me cae / caen bien**!",
+     "who": "idiom"
+    },
+    {
+     "id": "adjectives",
+     "start": 142.667,
+     "end": 162.165,
+     "cap": "**Acento:** Ditch **bueno / simpático**! Agree **-o/-a** (**comprensivo, cariñoso, terco, maduro, celoso, sensato**), **-or → -ora** (**habladora, trabajadora**), and invariable **paciente, fiel, egoísta** (NEVER **egoísto**)!",
+     "who": "acento"
+    },
+    {
+     "id": "falsefriends",
+     "start": 162.465,
+     "end": 178.7,
+     "cap": "**Idiom:** **False friends**! **Sensible** = sensitive; **sensato/a** = sensible (**T for Thoughtful**!). **Los parientes** = relatives, NOT **los padres**! Plus **la sobremesa** and **los dos apellidos**!",
+     "who": "idiom"
+    },
+    {
+     "id": "worked",
+     "start": 179.0,
+     "end": 191.608,
+     "cap": "**Profe Vega:** Paper 2 Q8 worked example! 1) **Yo _______ (parecerse) a mi abuelo**: vowel + **-cer** adds **-zc-** + **me** → **me parezco**! 2) **Mi hermano y yo _______ (llevarse)** → **nos llevamos**!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "marriage",
+   "title": "Marriage & modern family structures",
+   "short": "Marriage & Future",
+   "card": true,
+   "start": 192.508,
+   "end": 271.203,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 194.308,
+     "end": 201.177,
+     "cap": "**Leo:** Wait — why did everyone laugh when I wrote **En el futuro quiero casar a mi pareja**? How do two letters and one word fix it?",
+     "who": "leo"
+    },
+    {
+     "id": "vocab",
+     "start": 201.477,
+     "end": 218.779,
+     "cap": "**Idiom:** **Casar a** = officiate a wedding! Use **casarse con** (**quiero casarme con**) and **divorciarse de**! Vocab: **el matrimonio** vs **la boda**, **convivir**, **familia monoparental**, fem. **la pareja**, **independizarse**!",
+     "who": "idiom"
+    },
+    {
+     "id": "estatus",
+     "start": 219.079,
+     "end": 238.94,
+     "cap": "**Tiempo:** Civil status prefers **estar** (**soltero, casado, divorciado**), switching to **ser** with a noun (**es una mujer casada**). In Spain, **emancipación tardía** puts first marriage around 35–37!",
+     "who": "tiempo"
+    },
+    {
+     "id": "prepinf",
+     "start": 239.24,
+     "end": 256.52,
+     "cap": "**Profe Vega:** After prepositions (**antes de, después de, sin**), ALWAYS use the **infinitive** + attached pronoun: **antes de casarme**, **después de independizarme**. Balance Q7 with **ya no**!",
+     "who": "vega"
+    },
+    {
+     "id": "worked",
+     "start": 256.82,
+     "end": 270.303,
+     "cap": "**Acento:** Worked Q8! Simple future of **casarse** (**yo**): add accented **-é**, put **me** BEFORE the verb → **me casaré**! Preterite (**ellos**): **Mis tíos _______ en Sevilla** → **se casaron** (keep **se**!).",
+     "who": "acento"
+    }
+   ]
+  },
+  {
+   "id": "friends",
+   "title": "Friendship, loyalty & peer pressure",
+   "short": "Friends & Subj.",
+   "card": true,
+   "start": 271.203,
+   "end": 372.32,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 273.003,
+     "end": 282.773,
+     "cap": "**Profe Vega:** Spot the one-letter Grade-9 jump! Line 1: **Tengo un mejor amigo que siempre me apoya.** Line 2: **Busco un amigo leal que siempre me apoye.** Why **apoya → apoye**?",
+     "who": "vega"
+    },
+    {
+     "id": "moodswitch",
+     "start": 283.073,
+     "end": 304.663,
+     "cap": "**Acento:** Known friend → **indicative** (**me apoya, sabe, dice**). Hypothetical ideal — or nobody — → **present subjunctive** (**Busco un amigo que me apoye, sepa, diga, pueda**; **nadie que sea perfecto**)!",
+     "who": "acento"
+    },
+    {
+     "id": "qualities",
+     "start": 304.963,
+     "end": 322.541,
+     "cap": "**Idiom:** Obligation frames (+ infinitive): **debe escuchar sin juzgar**, **tiene que ser sincero**, **sabe guardar secretos**. Paper 3: ditch bare lists — say **un amigo que sea leal y que sepa escuchar**!",
+     "who": "idiom"
+    },
+    {
+     "id": "peer",
+     "start": 322.841,
+     "end": 341.679,
+     "cap": "**Tiempo:** **La presión del grupo** (peer pressure)! **influir en** (**Las redes sociales influyen en la autoestima**), **encajar**, **sentirse aislado/a** (**se siente / se sintió**), **burlarse de**, plural **buenos consejos**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "weirdo",
+     "start": 341.979,
+     "end": 359.387,
+     "cap": "**Acento:** **Aconsejar que** is a **WEIRDO** advice trigger with a subject change → **present subjunctive**! **Mis padres me aconsejan que elija bien y que no me deje llevar.** Add **confianza en uno mismo**!",
+     "who": "acento"
+    },
+    {
+     "id": "worked",
+     "start": 359.687,
+     "end": 371.42,
+     "cap": "**Profe Vega:** Worked subjunctive! 1) **Es esencial un amigo que _______ (saber) escuchar** → DISHES **sepa**! 2) **Mi hermana me aconseja que no me _______ (preocuparse)** → drop **-o**, flip **-ar → -e**: **preocupe**!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "childhood",
+   "title": "Childhood memories & generation gap",
+   "short": "Childhood Imperfect",
+   "card": true,
+   "start": 372.32,
+   "end": 457.585,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 374.12,
+     "end": 385.683,
+     "cap": "**Leo:** **Cuando era pequeña, vivía en el campo y jugaba con mis primos todos los días, pero a los diez años nos mudamos a la capital.** Why three **Imperfect** verbs, then **Preterite** **nos mudamos**?",
+     "who": "leo"
+    },
+    {
+     "id": "imperfect",
+     "start": 385.983,
+     "end": 409.449,
+     "cap": "**Tiempo:** **Imperfect** = video camera for ongoing habits (**cuando era joven**); **Preterite** = shutter click (**cumplí 15**)! **-aba (-ábamos)**, **-ía (-íamos)** + ONLY 3 irregulars — **S · I · V**: **era, iba, veía**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "solia",
+     "start": 409.749,
+     "end": 425.856,
+     "cap": "**Idiom:** Don't spam **-aba**! Use **solía + infinitive** ('used to'): **solía jugar al escondite**, **solíamos visitar**. Present: **suelo repasar**. NEVER pair **soler** with **ayer** — write **Ayer estudié**!",
+     "who": "idiom"
+    },
+    {
+     "id": "timeline",
+     "start": 426.156,
+     "end": 441.047,
+     "cap": "**Profe Vega:** Contrast **la brecha generacional** with **mientras que / hoy en día**! **Mis abuelos pasaban la tarde charlando, mientras que hoy muchos jóvenes están pegados a las pantallas.**",
+     "who": "vega"
+    },
+    {
+     "id": "worked",
+     "start": 441.347,
+     "end": 456.685,
+     "cap": "**Acento:** Worked **nosotros** Imperfect irregulars: **Cuando _______ (ser) pequeños, _______ (ir) al pueblo y _______ (ver) las estrellas** → **éramos · íbamos · veíamos** (ALL accented; keep **e** in **veíamos**!).",
+     "who": "acento"
+    }
+   ]
+  },
+  {
+   "id": "rolemodels",
+   "title": "Role models & people who inspire us",
+   "short": "Role Models & Gr. 9",
+   "card": true,
+   "start": 457.585,
+   "end": 547.949,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 459.385,
+     "end": 471.204,
+     "cap": "**Leo:** Spot what broke in my tribute: **Admiro mucho mi abuela porque sueña de ayudar los demás y luchó para la igualdad.** Do tiny missing words really cost marks?",
+     "who": "leo"
+    },
+    {
+     "id": "personala",
+     "start": 471.504,
+     "end": 490.96,
+     "cap": "**Acento:** Huge marks! Before a **specific person** (**admirar, apoyar, ayudar, conocer, respetar**), insert **personal a** (**a + el → al**): **Admiro a mi abuela / al entrenador**! NO **a** for things or **tener**!",
+     "who": "acento"
+    },
+    {
+     "id": "tenses",
+     "start": 491.26,
+     "end": 514.108,
+     "cap": "**Tiempo:** Lock in **soñar con** & **luchar por**, and weave 4 tenses! **A quien admiro**, **era humilde**, **superó, fundó, consiguió el éxito**, **un buen ejemplo** — try **Menchú**, **Shakira**, **Perales**, **Nadal**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "upgrade",
+     "start": 514.408,
+     "end": 532.264,
+     "cap": "**Idiom:** Band 3: **Mi abuela es simpática.** Grade 9: **La persona a quien más admiro es mi abuela: aunque su familia era humilde, superó mil obstáculos y logró el éxito — ¡sueño con seguir su buen ejemplo!**",
+     "who": "idiom"
+    },
+    {
+     "id": "worked",
+     "start": 532.564,
+     "end": 547.049,
+     "cap": "**Profe Vega:** Worked gaps! 1) **La deportista _______ (superar, preterite) una lesión** → **superó** (accent! NOT **supero** 'I overcome'!). 2) **Sueña _______ inspirar** → **con**! 3) **Admiro _______ profesor** → **al**!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 547.949,
+   "end": 646.552,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 549.749,
+     "end": 555.616,
+     "cap": "**Profe Vega:** Before the bell — three official Area C memory hooks and six Edexcel 4SP1 exam traps that protect Grade-9 marks!",
+     "who": "vega"
+    },
+    {
+     "id": "hooks",
+     "start": 555.916,
+     "end": 574.22,
+     "cap": "**Idiom:** 3 hooks! 1) **S · I · V**: **Ser (era), Ir (iba), Ver (veía)**! 2) **3 CONs, 1 EN, 2 As** (**llevarse/casarse/soñar CON**, **confiar/influir EN**, **parecerse A** + personal **a**)! 3) **SENSATO = T for Thoughtful**!",
+     "who": "idiom"
+    },
+    {
+     "id": "t1",
+     "start": 574.52,
+     "end": 584.867,
+     "cap": "**Tiempo:** Trap 1: Age & collectives! Write **Tengo dieciséis años** (NEVER **Soy**), keep **mi familia es muy unida / la gente piensa** singular, and pluralise **mis padres son comprensivos**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t2",
+     "start": 585.167,
+     "end": 598.927,
+     "cap": "**Acento:** Trap 2: Q8 **-se** check & marriage! Keep the pronoun on every **-se** verb (**se casaron, se siente, me parezco, antes de casarme**) — and write **casarse con**, NEVER **casar a**!",
+     "who": "acento"
+    },
+    {
+     "id": "t3",
+     "start": 599.227,
+     "end": 610.085,
+     "cap": "**Profe Vega:** Trap 3: Paper 1 pivots & false friends! Wait for twists (**nos llevábamos fatal, pero ahora bien**) and guard **sensato vs sensible**, **padres vs parientes**, **matrimonio vs boda**, **consejos**!",
+     "who": "vega"
+    },
+    {
+     "id": "t4",
+     "start": 610.385,
+     "end": 622.46,
+     "cap": "**Acento:** Trap 4: Q8 accents & **-ista** adjectives! Guard accents on **éramos, íbamos, veíamos, confío, me casaré, superó** (**supero** = I overcome!) — and NEVER write **egoísto** (**mi hermano es egoísta**)!",
+     "who": "acento"
+    },
+    {
+     "id": "t5",
+     "start": 622.76,
+     "end": 634.515,
+     "cap": "**Idiom:** Trap 5: Personal **a** & prepositions! Use **a / al** before specific people (**admiro a mi abuela, al prójimo**) — NOT things or **tener** — and lock in **confiar en, soñar con, luchar por, conmigo**!",
+     "who": "idiom"
+    },
+    {
+     "id": "t6",
+     "start": 634.815,
+     "end": 645.652,
+     "cap": "**Leo:** Trap 6: Q7 time frames & Paper 3 subjunctive! Weave Imperfect (**solía jugar**), Preterite (**superó**), Present (**hoy en día**), and Future — plus **Busco un amigo que sea leal y sepa escuchar**!",
+     "who": "leo"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 646.552,
+   "end": 784.471,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 648.352,
+     "end": 655.968,
+     "cap": "**Leo:** Five rapid-fire Edexcel 4SP1 questions! Say each Spanish answer out loud before the countdown ring finishes.",
+     "who": "leo"
+    },
+    {
+     "id": "q1",
+     "start": 656.268,
+     "end": 663.329,
+     "cap": "**Profe Vega:** Question 1: Fix **Soy dieciséis años y mi familia son muy comprensivos** — then translate 'I trust my best friend'!",
+     "who": "vega"
+    },
+    {
+     "id": "a1",
+     "start": 667.629,
+     "end": 676.12,
+     "cap": "**Profe Vega:** **Tengo dieciséis años y mi familia es muy comprensiva.** (Age = **tener**; **la familia** = singular fem.!) And **Confío en mi mejor amigo** (**confiar en** + accent!).",
+     "who": "vega"
+    },
+    {
+     "id": "q2",
+     "start": 676.42,
+     "end": 682.159,
+     "cap": "**Idiom:** Question 2: Fix **Quiero casar a mi pareja** — and say 'before getting married' (talking about yourself)!",
+     "who": "idiom"
+    },
+    {
+     "id": "a2",
+     "start": 686.459,
+     "end": 692.56,
+     "cap": "**Idiom:** **Quiero casarme con mi pareja.** (**Casar a** = officiating!) And **antes de casarme** (preposition + infinitive + **-me**!).",
+     "who": "idiom"
+    },
+    {
+     "id": "q3",
+     "start": 692.86,
+     "end": 698.705,
+     "cap": "**Acento:** Question 3: Complete **Busco un amigo que me (apoyar) ___ y que (saber) ___ guardar secretos** — and WHY?",
+     "who": "acento"
+    },
+    {
+     "id": "a3",
+     "start": 703.005,
+     "end": 709.448,
+     "cap": "**Acento:** **apoye** and **sepa**! Because the ideal friend is **hypothetical / sought** (unknown antecedent), triggering the **present subjunctive**!",
+     "who": "acento"
+    },
+    {
+     "id": "q4",
+     "start": 709.748,
+     "end": 717.812,
+     "cap": "**Tiempo:** Question 4: Conjugate the ONLY 3 Imperfect irregulars for **nosotros** (**ser, ir, ver**) — plus 'we used to play' using **soler**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "a4",
+     "start": 722.112,
+     "end": 729.28,
+     "cap": "**Tiempo:** **éramos, íbamos, veíamos** (**S · I · V** sieve — ALL THREE take accents!) and **solíamos jugar** (**solía + infinitive**)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "q5",
+     "start": 729.58,
+     "end": 738.369,
+     "cap": "**Profe Vega:** Question 5: Fix **Admiro mucho mi abuela porque sueña de ayudar los demás** — and say 'My sister is very sensible' (level-headed)!",
+     "who": "vega"
+    },
+    {
+     "id": "a5",
+     "start": 742.669,
+     "end": 751.971,
+     "cap": "**Profe Vega:** **Admiro mucho a mi abuela porque sueña con ayudar a los demás** (personal **a** + **soñar con**!) and **Mi hermana es muy sensata** (**T** for Thoughtful, NEVER **sensible**!).",
+     "who": "vega"
+    },
+    {
+     "id": "outro",
+     "start": 752.271,
+     "end": 758.201,
+     "cap": "**Profe Vega:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Area C drills to lock in Grade 9.",
+     "who": "vega"
+    },
+    {
+     "id": "sting1",
+     "start": 758.501,
+     "end": 774.715,
+     "cap": "**Leo:** Draft 2! **Tengo dieciséis años y mi familia es unida; confío en ellos. Mi hermana es sensata, mi hermano nunca es egoísta. Solía jugar fuera. ¡Quiero casarme con alguien que me apoye, y admiro a mi abuela!**",
+     "who": "leo"
+    },
+    {
+     "id": "sting2",
+     "start": 775.015,
+     "end": 783.271,
+     "cap": "**Profe Vega:** **¡Sobresaliente, Leo!** Collective agreement, prepositions, personal **a**, Imperfect, Preterite, and subjunctive — straight to **Grade 9**!",
+     "who": "vega"
+    }
+   ]
+  }
+ ],
+ "total": 784.471
+}

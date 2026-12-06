@@ -1,0 +1,493 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Area E — Fitness & Health",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 80.831,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.899,
+     "cap": "Room S6, IGCSE Spanish Studio, Singapore. Ten minutes before Leo's Edexcel 4SP1 Area E deadline.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 9.199,
+     "end": 25.305,
+     "cap": "**Leo:** Done! **Para manteniendo en forma, evito comiendo comida basura. Me duele mi cabeza y me duele mis piernas. He estado jugando al baloncesto por 4 años y juego la guitarra. ¡Pregunté por la cuenta porque la sopa es fría!**",
+     "who": "leo"
+    },
+    {
+     "id": "acento",
+     "start": 25.605,
+     "end": 35.547,
+     "cap": "**Acento:** Alarm! Two illegal **-ndo** gerunds after **para** and **evito**, plus **mi cabeza** instead of **la cabeza** and singular **duele** with plural **piernas**!",
+     "who": "acento"
+    },
+    {
+     "id": "tiempo",
+     "start": 35.847,
+     "end": 45.425,
+     "cap": "**Tiempo:** Stop! **He estado jugando por cuatro años** is literal English, and **la sopa es fría** uses the wrong verb for cold soup right now!",
+     "who": "tiempo"
+    },
+    {
+     "id": "idiom",
+     "start": 45.725,
+     "end": 53.896,
+     "cap": "**Idiom:** Plus **juego la guitarra** instead of **toco**, and **pregunté por la cuenta** instead of **pedí**! Seven Area E traps — don't submit!",
+     "who": "idiom"
+    },
+    {
+     "id": "vega",
+     "start": 54.196,
+     "end": 64.159,
+     "cap": "**Profe Vega:** Breathe, Leo! **Area E** (**Ocio, deporte y salud**) drives Paper 1 Listening, Paper 2 Q8 gaps, your 130–150 word Q7 essay, and Paper 3 Speaking.",
+     "who": "vega"
+    },
+    {
+     "id": "roadmap",
+     "start": 64.459,
+     "end": 72.821,
+     "cap": "**Leo:** Five Grade-9 upgrades: diet and infinitives, **doler** and health, sports duration, cinema reviews, and restaurant complaints!",
+     "who": "leo"
+    },
+    {
+     "id": "title",
+     "start": 73.121,
+     "end": 79.031,
+     "cap": "**SUBJUNTIVO SQUAD** — Episode 5: Area E — Social Activities, Fitness & Health.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "diet",
+   "title": "Healthy living, diet & infinitives",
+   "short": "Diet & Habits",
+   "card": true,
+   "start": 80.831,
+   "end": 169.724,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 82.631,
+     "end": 92.615,
+     "cap": "**Profe Vega:** Spot three traps: **Para manteniendo en forma, evito comiendo comida basura y me gusta corriendo por el parque.** Why does Spanish reject every **-ndo** here?",
+     "who": "vega"
+    },
+    {
+     "id": "balance",
+     "start": 92.915,
+     "end": 107.571,
+     "cap": "**Idiom:** Healthy: **llevar una vida sana, seguir una dieta equilibrada, verduras y legumbres, 2L agua, dormir 8h**. Unhealthy: **sedentario, comida basura, grasas saturadas, saltarse el desayuno, pegado a la pantalla**!",
+     "who": "idiom"
+    },
+    {
+     "id": "infinitive",
+     "start": 107.871,
+     "end": 124.489,
+     "cap": "**Tiempo:** After every **preposition** (**para, sin, antes de, después de, en vez de**) and control verb (**gustar, evitar, intentar, soler**), use the **infinitive** (base **-ar/-er/-ir**), NEVER a **gerund** (**-ndo**)! Gerunds ONLY follow **estar, llevar**, or **seguir**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "reflexive",
+     "start": 124.789,
+     "end": 141.088,
+     "cap": "**Acento:** With a **reflexive verb** (bouncing back onto yourself), attach **me/te/se/nos** to the infinitive: **para mantenerme en forma, antes de acostarme, sin estresarse**! And **el azúcar** is masculine, while **la sal, la fibra, las grasas, las proteínas** are feminine!",
+     "who": "acento"
+    },
+    {
+     "id": "mediterranean",
+     "start": 141.388,
+     "end": 153.633,
+     "cap": "**Idiom:** Real-world gold: **La Dieta Mediterránea** (UNESCO Intangible Heritage) features **aceite de oliva**, fresh veg, **legumbres**, and fish. Remember **para** = 'in order to' (**Para estar en forma, entreno tres veces por semana** — NEVER **por**!).",
+     "who": "idiom"
+    },
+    {
+     "id": "upgrade",
+     "start": 153.933,
+     "end": 168.824,
+     "cap": "**Profe Vega:** Grade-6 to Grade-9 upgrade! Merge **Como verdura. No como comida rápida. Quiero estar sano** using **para, soler** (o→ue), and **en vez de**: **Para mantenerme en forma, suelo seguir una dieta equilibrada rica en verduras en vez de consumir comida basura.**",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "title": "Health, addictions & doler",
+   "short": "Health & Doler",
+   "card": true,
+   "start": 169.724,
+   "end": 264.655,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 171.524,
+     "end": 182.553,
+     "cap": "**Leo:** At a Madrid pharmacy, one patient says **Me duele la garganta** and another says **Me duelen los pulmones**. Both mean 'my' — why did **duele** gain an **-n**?",
+     "who": "leo"
+    },
+    {
+     "id": "clinic",
+     "start": 182.853,
+     "end": 201.349,
+     "cap": "**Profe Vega:** **Doler** (o→ue) is a **reverse verb** like **gustar**! Take an **indirect object pronoun** (**me, te, le, nos, os, les**) and agree rightwards: singular **duele la cabeza / tragar**, plural **duelen las muelas / los ojos / las piernas**. Use **definite articles** (**la cabeza**, NEVER **mi cabeza**)!",
+     "who": "vega"
+    },
+    {
+     "id": "illness",
+     "start": 201.649,
+     "end": 218.247,
+     "cap": "**Tiempo:** Pair **doler** with **tener** (**dolor de cabeza, fiebre, tos**) and **estar** (**resfriado/a, mareado/a, agotado/a**). Past contrast: **Preterite** = sudden pain (**Ayer me dolió el estómago de repente**), **Imperfect** = habitual pain (**Antes me dolía la cabeza todos los días**).",
+     "who": "tiempo"
+    },
+    {
+     "id": "addictions",
+     "start": 218.547,
+     "end": 235.165,
+     "cap": "**Idiom:** Debating **el tabaco, el vapeo**, and **el alcohol**! Quit with **dejar de + inf** (**dejó de fumar hace dos años**, NEVER **fumando**!); start with **empezar a** (**presión del grupo**). Power lines: **perjudicial para la salud, daña los pulmones, provoca enfermedades, crea adicción**!",
+     "who": "idiom"
+    },
+    {
+     "id": "stress",
+     "start": 235.465,
+     "end": 251.465,
+     "cap": "**Acento:** To ease stress (**aliviar el estrés**), use the **present subjunctive** (verb mood for advice, not facts): **Aconsejo que descanses bien y que desconectes de las redes sociales**, **Aconsejo que duermas ocho horas**, or **Es imprescindible que el gobierno prohíba…**",
+     "who": "acento"
+    },
+    {
+     "id": "worked",
+     "start": 251.765,
+     "end": 263.755,
+     "cap": "**Profe Vega:** Worked Q8 gaps! **A mi abuelo le duelen las rodillas** (plural knees → **duelen**!), **El médico recomienda dejar de fumar** (**de** → infinitive **fumar**!), and **Después de estudiar diez horas, me duelen los ojos**!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sports, duration & major events",
+   "short": "Sports & Events",
+   "card": true,
+   "start": 264.655,
+   "end": 367.244,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 266.455,
+     "end": 282.988,
+     "cap": "**Tiempo:** Leo wrote **He estado jugando al baloncesto por cuatro años** — literal English! For an action STILL true now, Spanish uses the **present tense**: **Llevo cuatro años jugando al baloncesto** OR **Juego al baloncesto desde hace cuatro años**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "bam",
+     "start": 283.288,
+     "end": 301.933,
+     "cap": "**Idiom:** Remember **B-A-M**! **B**all/board → **jugar a** (**a + el = al**: **juego al tenis, fútbol, videojuegos**; pret. **jugué**). Solo **A**ctivity → **hacer / practicar** (**hago natación, atletismo, artes marciales**; pret. **hice, practiqué**). **M**usic → **tocar** (**toco la guitarra, el piano**; pret. **toqué**).",
+     "who": "idiom"
+    },
+    {
+     "id": "duration",
+     "start": 302.233,
+     "end": 316.271,
+     "cap": "**Profe Vega:** Two Grade-9 duration idioms! Formula 1: **llevar** ('carry') + time + **gerund** (**Llevo seis años haciendo natación**). Formula 2: present + **desde hace** + time (**Hago natación desde hace seis años**). Drop one into every Q7 and Speaking answer!",
+     "who": "vega"
+    },
+    {
+     "id": "negpast",
+     "start": 316.571,
+     "end": 333.509,
+     "cap": "**Tiempo:** Two twists! Negative swaps gerund for **sin + infinitive**: **Llevo una semana sin entrenar** and Paper 1 trap **Llevo tres meses sin comer carne** ('NOT eaten meat for 3 months'!). For 'had been playing', shift to **Imperfect**: **Llevaba cinco años jugando cuando me lesioné!**",
+     "who": "tiempo"
+    },
+    {
+     "id": "events",
+     "start": 333.809,
+     "end": 350.705,
+     "cap": "**Leo:** Major sporting events (**los Juegos Olímpicos, el Mundial** — Barcelona 1992, Nadal & Alcaraz on clay courts)! Pros: **fomentan el espíritu deportivo, unen a la gente, inspiran a los jóvenes, atraen turismo**. Cons: **cuestan millones, provocan atascos, escándalos de dopaje**!",
+     "who": "leo"
+    },
+    {
+     "id": "worked",
+     "start": 351.005,
+     "end": 366.344,
+     "cap": "**Profe Vega:** Worked switch! Rewrite **Practicamos atletismo desde hace tres años** with **llevar**: match **nosotros** (**llevamos**), add **tres años** (zero **por**!), then gerund **practicando**: **Llevamos tres años practicando atletismo.** And **Mi hermano lleva cinco años jugando al tenis**!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "title": "Cinema, music & reading reviews",
+   "short": "Cinema & Culture",
+   "card": true,
+   "start": 367.244,
+   "end": 451.613,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 369.044,
+     "end": 385.577,
+     "cap": "**Acento:** Fix this review: **Ayer vi una película de ciencia ficción. La película es sobre un robot y fue muy bueno.** Three upgrades: feminine **buena** (better: **inolvidable / entretenida**), idiomatic **trata de** instead of **es sobre**, and sharp tense control!",
+     "who": "acento"
+    },
+    {
+     "id": "clapper",
+     "start": 385.877,
+     "end": 405.675,
+     "cap": "**Tiempo:** Three-tense clapperboard! **Preterite** for viewing and verdict (**fui, vimos, me impresionó** — ZERO accents on **vi / vio**!). **Present** for plot (**trata de una científica**; **tratar de + inf** = 'try to'!). **Imperfect** for atmosphere (**El cine estaba lleno y la música sonaba altísima**).",
+     "who": "tiempo"
+    },
+    {
+     "id": "lexicon",
+     "start": 405.975,
+     "end": 422.956,
+     "cap": "**Idiom:** Ditch **bueno** and **aburrido**! **La trama** (**apasionante, predecible**), **el / la protagonista** (ends in **-a** for BOTH genders! **creíble, conmovedor(a)**), **la banda sonora** (**pegadiza, inolvidable**), and **efectos especiales** (**espectaculares, decepcionantes** — 'disappointing', NOT 'deceptive'!).",
+     "who": "idiom"
+    },
+    {
+     "id": "reading",
+     "start": 423.256,
+     "end": 439.192,
+     "cap": "**Leo:** Print vs digital! **Prefiero leer novelas en papel para desconectar de las pantallas, aunque los libros electrónicos son más prácticos.** Watch **papel** ('paper' OR 'acting role'), **la lectura** ('reading', NOT 'lecture'), and cite **Almodóvar, Del Toro**, or **Cuarón**!",
+     "who": "leo"
+    },
+    {
+     "id": "worked",
+     "start": 439.492,
+     "end": 450.713,
+     "cap": "**Profe Vega:** Worked horror review: **Anoche vi una película de terror que trata de una casa abandonada; aunque la banda sonora era apasionante, el final fue bastante predecible.** Notice **aunque** balancing praise and criticism!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "eating",
+   "title": "Eating out, ordering & complaints",
+   "short": "Eating Out",
+   "card": true,
+   "start": 451.613,
+   "end": 536.708,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 453.413,
+     "end": 463.653,
+     "cap": "**Leo:** In Seville, a student says: **Pregunté por la cuenta porque mi sopa es fría y mi tenedor es sucio.** The waiter understands — why does an examiner cut three marks?",
+     "who": "leo"
+    },
+    {
+     "id": "pedir",
+     "start": 463.953,
+     "end": 480.316,
+     "cap": "**Acento:** First, **pedir** (e→i) = order an item, 'for' built in (**Pedí la cuenta** — NEVER **pedir por**!). **Preguntar** = ask information (**Pregunté si llevaba cacahuetes**). Mind 3rd-person **-ir sandal preterites** (shift only in he/she/they): **pidió, pidieron, durmió, prefirió**!",
+     "who": "acento"
+    },
+    {
+     "id": "serestar",
+     "start": 480.616,
+     "end": 501.907,
+     "cap": "**Tiempo:** Remember **SER = Menu Category · ESTAR = Plate Today**! Nature takes **ser** (**El gazpacho es frío, el chile es picante**). Taste or condition NOW takes **estar** (**¡La sopa está fría! El tenedor está sucio, ¡la tortilla está riquísima!**) — and **es rico** (wealthy) flips to **está rico** (delicious!)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "menu",
+     "start": 502.207,
+     "end": 519.807,
+     "cap": "**Idiom:** Spain's weekday **menú del día** runs 14:00–16:00 (dinner after 21:00)! Courses take **de**: **De primer plato, de segundo plato, de postre**. Use formal **usted** register with waiters: **Perdone, ¿me puede traer un tenedor limpio, por favor? Quisiera… ¿Nos trae la cuenta?** + **una propina**!",
+     "who": "idiom"
+    },
+    {
+     "id": "worked",
+     "start": 520.107,
+     "end": 535.808,
+     "cap": "**Profe Vega:** Worked past disaster (Preterite + Imperfect): **Mi hermano pidió pollo asado, pero la carne estaba fría y el tenedor estaba sucio, así que nos quejamos al camarero.** In Q7 essays, hit **three time frames**: past event, present routine, and future resolution (**A partir de mañana voy a reducir…**)!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 536.708,
+   "end": 634.543,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 538.508,
+     "end": 545.185,
+     "cap": "**Profe Vega:** Before the bell — three official Area E memory hooks and six Edexcel 4SP1 traps that save Grade-9 marks!",
+     "who": "vega"
+    },
+    {
+     "id": "hooks",
+     "start": 545.485,
+     "end": 558.179,
+     "cap": "**Idiom:** Three hooks! 1) **B-A-M**: **B**all → **jugar a** · **A**ctivity → **hacer** · **M**usic → **tocar**. 2) **LLEVO + -NDO** or **DESDE HACE + Present**. 3) **SER = Menu Category · ESTAR = Plate Today**!",
+     "who": "idiom"
+    },
+    {
+     "id": "t1",
+     "start": 558.479,
+     "end": 571.3,
+     "cap": "**Tiempo:** Trap 1: Illegal gerunds (**para manteniendo, evito comiendo, dejó fumando**), missing reflexive (**para mantener en forma**), and **por estar sano**! Fix: **para mantenerme en forma, evito comer, dejar de fumar**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t2",
+     "start": 571.6,
+     "end": 580.965,
+     "cap": "**Profe Vega:** Trap 2: **Doler** agreement and possessives! Never **me duele mi cabeza y me duele mis piernas** — look rightwards with definite articles: **me duele la cabeza y me duelen las piernas**!",
+     "who": "vega"
+    },
+    {
+     "id": "t3",
+     "start": 581.265,
+     "end": 593.617,
+     "cap": "**Idiom:** Trap 3: Verb swaps and Paper 1 duration traps! Say **toco la guitarra, juego al baloncesto, hago natación**, ban **he estado… por**, and catch Listening negation: **Llevo tres meses sin comer carne** = NOT eaten; **Antes fumaba, pero lo dejé** = quit!",
+     "who": "idiom"
+    },
+    {
+     "id": "t4",
+     "start": 593.917,
+     "end": 607.208,
+     "cap": "**Acento:** Trap 4: Q8 spelling and accents! Keep **jugué, toqué, practiqué**, sandal preterites **pidió, pidieron, durmió, prefirió**, ZERO accents on **vi / vio**, and ALWAYS accent **está fría** (**esta** = 'this'!)!",
+     "who": "acento"
+    },
+    {
+     "id": "t5",
+     "start": 607.508,
+     "end": 619.775,
+     "cap": "**Tiempo:** Trap 5: Restaurant slips! Never **pregunté por la cuenta**, **la sopa es fría**, or informal **tú** (**¿Me traes…?**) — write **pedí la cuenta** (no **por**!), **está fría / sucio**, and polite **usted** (**Perdone, ¿me puede traer…?**)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t6",
+     "start": 620.075,
+     "end": 633.643,
+     "cap": "**Leo:** Trap 6: False friends (**sano** = healthy, not sane; **decepcionante** = disappointing, not deceptive; **la lectura** = reading, not lecture), gender (**el azúcar, el/la protagonista**), and 3 time frames + subjunctive in Q7!",
+     "who": "leo"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 634.543,
+   "end": 776.045,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 636.343,
+     "end": 644.129,
+     "cap": "**Leo:** Five rapid-fire Edexcel 4SP1 questions! Say each Spanish answer out loud before the countdown ring finishes.",
+     "who": "leo"
+    },
+    {
+     "id": "q1",
+     "start": 644.429,
+     "end": 651.597,
+     "cap": "**Profe Vega:** Question 1: Fix **Para manteniendo en forma, evito comiendo comida basura** — watch the reflexive and both gerunds!",
+     "who": "vega"
+    },
+    {
+     "id": "a1",
+     "start": 655.897,
+     "end": 663.449,
+     "cap": "**Profe Vega:** **Para mantenerme en forma, evito comer comida basura.** Always infinitive after **para** and **evitar**, with **me** attached!",
+     "who": "vega"
+    },
+    {
+     "id": "q2",
+     "start": 663.749,
+     "end": 670.896,
+     "cap": "**Acento:** Question 2: Fix **Me duele mi cabeza y me duele mis piernas** — and translate 'My uncle quit smoking'!",
+     "who": "acento"
+    },
+    {
+     "id": "a2",
+     "start": 675.196,
+     "end": 684.135,
+     "cap": "**Acento:** **Me duele la cabeza y me duelen las piernas.** (Definite articles + plural **duelen**!) And **Mi tío dejó de fumar.** (**dejar de** + infinitive!)",
+     "who": "acento"
+    },
+    {
+     "id": "q3",
+     "start": 684.435,
+     "end": 692.179,
+     "cap": "**Idiom:** Question 3: Use **B-A-M** for 'I play basketball, I do swimming, and I play the guitar' — plus 'I have been playing tennis for five years' with **llevar**!",
+     "who": "idiom"
+    },
+    {
+     "id": "a3",
+     "start": 696.479,
+     "end": 703.369,
+     "cap": "**Idiom:** **Juego al baloncesto, hago natación y toco la guitarra.** And **Llevo cinco años jugando al tenis.** (Or **Juego al tenis desde hace cinco años**!)",
+     "who": "idiom"
+    },
+    {
+     "id": "q4",
+     "start": 703.669,
+     "end": 711.328,
+     "cap": "**Tiempo:** Question 4: Complete 'The novel is about a detective' (**La novela ___ ___ un detective**) — and do **vi / vio** take accents?",
+     "who": "tiempo"
+    },
+    {
+     "id": "a4",
+     "start": 715.628,
+     "end": 722.668,
+     "cap": "**Tiempo:** **La novela trata de un detective** (present **tratar de**!). And **NO** — monosyllabic **vi** and **vio** NEVER take accents!",
+     "who": "tiempo"
+    },
+    {
+     "id": "q5",
+     "start": 722.968,
+     "end": 730.307,
+     "cap": "**Profe Vega:** Question 5: Fix **Pregunté por la cuenta porque la sopa es fría** — and explain **es rico** vs **está rico**!",
+     "who": "vega"
+    },
+    {
+     "id": "a5",
+     "start": 734.607,
+     "end": 743.268,
+     "cap": "**Profe Vega:** **Pedí la cuenta porque la sopa está fría.** (Zero **por** + temporary **está**!) And **es rico** = wealthy vs **está rico** = delicious!",
+     "who": "vega"
+    },
+    {
+     "id": "outro",
+     "start": 743.568,
+     "end": 749.52,
+     "cap": "**Profe Vega:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Area E drills to lock in Grade 9.",
+     "who": "vega"
+    },
+    {
+     "id": "sting1",
+     "start": 749.82,
+     "end": 767.249,
+     "cap": "**Leo:** Draft 2! **Para mantenerme en forma, evito comer comida basura. Me duele la cabeza y me duelen las piernas. Llevo 4 años jugando al baloncesto y toco la guitarra. Pedí la cuenta porque la sopa estaba fría — ¡y aconsejo que duermas 8 horas!**",
+     "who": "leo"
+    },
+    {
+     "id": "sting2",
+     "start": 767.549,
+     "end": 774.845,
+     "cap": "**Profe Vega:** **¡Sobresaliente, Leo!** Every Area E trap crushed, duration idiom and subjunctive nailed — straight to **Grade 9**!",
+     "who": "vega"
+    }
+   ]
+  }
+ ],
+ "total": 776.045
+}

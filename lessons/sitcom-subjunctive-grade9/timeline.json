@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Grade-9 Structures",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 77.417,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.88,
+     "cap": "Room S6, IGCSE Spanish Studio, Singapore. Season finale — five minutes before Leo's Edexcel 4SP1 mock.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 10.18,
+     "end": 26.201,
+     "cap": "**Leo:** Goodbye, present-tense drafts! **Creo que el examen sea fácil; no creo que es verdad. Cuando tendré dieciocho años, iré. Si tendría dinero, viajaría. Gracias para tu ayuda; busco para mi móvil, sé cómo nadar, ¡y le lo di!**",
+     "who": "leo"
+    },
+    {
+     "id": "acento",
+     "start": 26.501,
+     "end": 35.269,
+     "cap": "**Acento:** My season-finale spotlight — and you flipped **creo que** and **no creo que**, stuck future **tendré** after **cuando**, AND wrote **si tendría**!",
+     "who": "acento"
+    },
+    {
+     "id": "idiom",
+     "start": 35.569,
+     "end": 42.588,
+     "cap": "**Idiom:** Hold my **¡Ojalá!** card! You wrote **gracias para**, **busco para**, **sé cómo nadar**, and the forbidden double-L **le lo di**!",
+     "who": "idiom"
+    },
+    {
+     "id": "tiempo",
+     "start": 42.888,
+     "end": 50.248,
+     "cap": "**Tiempo:** My shield salutes you for finally retiring those all-present-tense drafts! Now let's wire the **subjunctive mood** cleanly.",
+     "who": "tiempo"
+    },
+    {
+     "id": "vega",
+     "start": 50.548,
+     "end": 59.785,
+     "cap": "**Profe Vega:** These structures turn Grade 7 into **Grade 9** in Edexcel **4SP1** — Paper 2 Q8 gaps, 130–150 word Q7 writing, and Paper 3 Speaking!",
+     "who": "vega"
+    },
+    {
+     "id": "roadmap",
+     "start": 60.085,
+     "end": 70.005,
+     "cap": "**Leo:** Five Grade-9 breakthroughs: Yo-Flip & DISHES, WEIRDO & Ojalá, future **cuando** & ESCAPA, **si tuviera… haría…**, and **por/para** & **se lo**!",
+     "who": "leo"
+    },
+    {
+     "id": "title",
+     "start": 70.305,
+     "end": 75.617,
+     "cap": "**SUBJUNTIVO SQUAD** — Season Finale, Episode 7: Grade-9 Structures.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "yoflip",
+   "title": "Present Subjunctive: Yo-Flip & DISHES",
+   "short": "Yo-Flip & DISHES",
+   "card": true,
+   "start": 77.417,
+   "end": 166.889,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 79.217,
+     "end": 91.271,
+     "cap": "**Acento:** Unlike a **tense** (when), the **subjunctive** is a **mood** for wishes, doubts, and unrealised futures! Notice **tenga** keeps the **-g-** from **yo tengo**, just like **conozca** and **busque**!",
+     "who": "acento"
+    },
+    {
+     "id": "machine",
+     "start": 91.571,
+     "end": 103.475,
+     "cap": "**Acento:** Over 90% of verbs obey **Yo-Flip**! 1) Present **yo** (**hablo, tengo, conozco, pido**). 2) Drop **-o**. 3) Swap vowel: **-ar → -e** (**hable**); **-er/-ir → -a** (**coma, tenga, conozca, pida**)!",
+     "who": "acento"
+    },
+    {
+     "id": "spelling",
+     "start": 103.775,
+     "end": 112.351,
+     "cap": "**Profe Vega:** Q8 sub-rule one: **-car, -gar, -zar** shifts hold across ALL SIX persons before **e**: **c → qu** (**busque**), **g → gu** (**llegue, lleguemos**), **z → c** (**empiece, empecemos**)!",
+     "who": "vega"
+    },
+    {
+     "id": "boots",
+     "start": 112.651,
+     "end": 124.277,
+     "cap": "**Tiempo:** Sub-rule two: **boot verbs** (stem-changers)! **-ar/-er** revert in **nosotros** (**pensemos, podamos, empecemos**), while **-ir** keeps a single shift (**dormir → durmamos; preferir → prefiramos**)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "dishes1",
+     "start": 124.577,
+     "end": 137.847,
+     "cap": "**Acento:** Sub-rule three: **6 DISHES irregulars** whose **yo** does NOT end in **-o** (**doy, voy, soy, hay, estoy, sé**)! **D**ar → **dé** (accent vs **de**!), **I**r → **vaya**, **S**er → **sea**!",
+     "who": "acento"
+    },
+    {
+     "id": "dishes2",
+     "start": 138.147,
+     "end": 150.136,
+     "cap": "**Acento:** Unlock the next three! **H**aber → **haya** ('there is/are': **espero que haya**). **E**star → **esté, estés, estemos, estén** (accents except **estemos**!). **S**aber → **sepa** (**No creo que sepa**)!",
+     "who": "acento"
+    },
+    {
+     "id": "worked",
+     "start": 150.436,
+     "end": 157.625,
+     "cap": "**Profe Vega:** Worked Q8 gaps! **Es importante que tú salgas temprano** (**salgo → salg- + -as**). And **Espero que nosotros lleguemos a tiempo** (**llego → g→gu → lleguemos**)!",
+     "who": "vega"
+    },
+    {
+     "id": "yourturn",
+     "start": 157.925,
+     "end": 165.989,
+     "cap": "**Leo:** My turn! **Es imprescindible que los gobiernos ___ (hacer) más por el planeta.** **Yo hago** → drop **-o** → **-an** → **hagan**! Yo-Flip actually works!",
+     "who": "leo"
+    }
+   ]
+  },
+  {
+   "id": "weirdo",
+   "title": "WEIRDO triggers, Ojalá & doubt",
+   "short": "WEIRDO & Ojalá",
+   "card": true,
+   "start": 166.889,
+   "end": 261.715,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 168.689,
+     "end": 180.785,
+     "cap": "**Profe Vega:** Compare **Creo que el examen es fácil** vs **No creo que el examen sea fácil**. Adding **no** flipped **es** (**indicative** for declared facts) into **sea** (subjunctive for doubt)! What if both halves share ONE subject?",
+     "who": "vega"
+    },
+    {
+     "id": "twosubj",
+     "start": 181.085,
+     "end": 194.205,
+     "cap": "**Acento:** Use the **Two-Subject Blueprint**: **[Trigger] + que + [New Subject + Subjunctive]** (**Mis padres esperan que yo apruebe**). Same subject? Drop **que** + **infinitive**: **Espero aprobar** or **Es importante reciclar**!",
+     "who": "acento"
+    },
+    {
+     "id": "weirdo1",
+     "start": 194.505,
+     "end": 209.929,
+     "cap": "**Acento:** First half of **WEIRDO**! **W**ishes (**quieren que saquemos buenas notas**). **E**motions (**me preocupa que haya contaminación**). **I**mpersonal judgments (**Es imprescindible que duerman ocho horas; puede que**)!",
+     "who": "acento"
+    },
+    {
+     "id": "weirdo2",
+     "start": 210.229,
+     "end": 223.008,
+     "cap": "**Idiom:** Second half of **WEIRDO**! **R**ecommendations (**Recomiendo que visites Valencia**). **D**oubt & Denial (**dudo que; No creo que el uniforme sea incómodo**). **O**jalá (**¡Ojalá haga buen tiempo!**)!",
+     "who": "idiom"
+    },
+    {
+     "id": "ojala",
+     "start": 223.308,
+     "end": 234.529,
+     "cap": "**Idiom:** **¡Ojalá!** comes from Arabic **Inshallah** and ALWAYS takes subjunctive — present (**¡Ojalá apruebe!**) or wistful (**¡Ojalá pudiera!**). Plus standalone wishes: **¡Que tengas buen viaje! ¡Que te mejores! ¡Que aproveche!**",
+     "who": "idiom"
+    },
+    {
+     "id": "switchboard",
+     "start": 234.829,
+     "end": 248.504,
+     "cap": "**Tiempo:** Paper 2 trap — **Certainty** vs **Doubt**! Declared facts keep **indicative** (**creo que es, pienso que tiene, está claro que**). Negate or doubt → **subjunctive** (**no creo que sea, dudo que vaya**)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "worked",
+     "start": 248.804,
+     "end": 260.815,
+     "cap": "**Profe Vega:** Worked choice! **Pienso que el cambio climático es grave** (certainty → **es**). **No pienso que las redes sociales sean malas** (negated + plural → **sean**). And **No creo que la película sea aburrida**!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "cuando",
+   "title": "Future Cuando, ESCAPA & Aunque",
+   "short": "Cuando & ESCAPA",
+   "card": true,
+   "start": 261.715,
+   "end": 349.095,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 263.515,
+     "end": 274.501,
+     "cap": "**Leo:** Why does **Cuando tenga dieciocho años, estudiaré medicina** earn Grade 9, **Cuando tendré** lose marks, yet **Cuando tengo tiempo libre, escucho música** stay right?",
+     "who": "leo"
+    },
+    {
+     "id": "switch",
+     "start": 274.801,
+     "end": 290.076,
+     "cap": "**Acento:** **Cuando / en cuanto / hasta que** check time! Routine → **indicative**; past → **preterite**; pending **future** → **present subjunctive** (**Cuando termine, viajaré; En cuanto sea mayor**). NEVER future after future **cuando**!",
+     "who": "acento"
+    },
+    {
+     "id": "escapa1",
+     "start": 290.376,
+     "end": 303.496,
+     "cap": "**Idiom:** Meet **ESCAPA** — six conjunctions that **ALWAYS** trigger subjunctive after **que**! **E**n caso de que (**en caso de que llueva**), **S**in que (**sin que lo supieran**), **C**on tal de que (**con tal de que vengas**)!",
+     "who": "idiom"
+    },
+    {
+     "id": "escapa2",
+     "start": 303.796,
+     "end": 316.297,
+     "cap": "**Idiom:** Rest of **ESCAPA**: **A**ntes de que (**antes de que empiece**), **P**ara que (**para que tenga futuro**), **A** menos que (**a menos que haga mal tiempo** — P1 trap!). Same subject? Drop **que**: **para aprobar, antes de salir**!",
+     "who": "idiom"
+    },
+    {
+     "id": "aunque",
+     "start": 316.597,
+     "end": 326.944,
+     "cap": "**Profe Vega:** Grade-9 nuance — **aunque**! **Aunque + indicative** = **although** (known fact: **Aunque llueve hoy, salgo a correr**). **Aunque + subjunctive** = **even if** (hypothetical: **Aunque llueva mañana, saldré a correr**)!",
+     "who": "vega"
+    },
+    {
+     "id": "worked",
+     "start": 327.244,
+     "end": 338.615,
+     "cap": "**Profe Vega:** Worked gaps! **Cuando vaya a la universidad, estudiaré informática** (DISHES **vaya**!). **Ahorro para que mi hermano pueda comprar un portátil** (**pueda**!). **En cuanto termine en junio, iré a la playa**!",
+     "who": "vega"
+    },
+    {
+     "id": "questiontrap",
+     "start": 338.915,
+     "end": 348.195,
+     "cap": "**Acento:** Bonus watch! In **No sé cuándo vendrá el tren**, accented **cuándo** is a question word ('when?'), NOT a time clause — so it keeps future indicative **vendrá**!",
+     "who": "acento"
+    }
+   ]
+  },
+  {
+   "id": "siclause",
+   "title": "Si Clauses & Imperfect Subjunctive",
+   "short": "Si Clauses",
+   "card": true,
+   "start": 349.095,
+   "end": 441.509,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 350.895,
+     "end": 365.38,
+     "cap": "**Tiempo:** Spanish's cleanest secret: the **imperfect subjunctive** (the past and hypothetical subjunctive) has **ZERO exceptions**! **tuvieron → tuviera**, **hicieron → hiciera**, **pudieron → pudiera**, **fueron → fuera**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "recipe",
+     "start": 365.68,
+     "end": 380.208,
+     "cap": "**Tiempo:** Two steps for ANY verb! 1) **Ellos preterite** (**hablaron, tuvieron, fueron**). 2) Drop **-ron**, add **-ra** (or literary **-se**; both accepted!). Always accent before **-ramos**: **habláramos, tuviéramos, fuéramos**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "type1",
+     "start": 380.508,
+     "end": 392.839,
+     "cap": "**Profe Vega:** Two golden **si-clause** (if-clause) bridges! **Type 1 (Real)**: **Si + Present Indicative → Future / Imperative**: **Si tengo tiempo, iré al cine.** NEVER put present subjunctive (**si tenga** ✗) after conditional **si**!",
+     "who": "vega"
+    },
+    {
+     "id": "type2",
+     "start": 393.139,
+     "end": 405.619,
+     "cap": "**Idiom:** **Type 2 (Grade-9 Gold)**: **Si + Imperfect Subjunctive (-ra/-se) → Conditional (-ía)**! Big 5: **Si tuviera** dinero, **viajaría**; **Si fuera** director, **quitaría** deberes; **Si pudiera**, **viviría** junto al mar; **Si hubiera** carriles bici!",
+     "who": "idiom"
+    },
+    {
+     "id": "trap",
+     "start": 405.919,
+     "end": 419.828,
+     "cap": "**Acento:** **DEADLY TRAP!** NEVER put conditional (**-ía**) right after conditional **si** — NEVER **si tendría** or **si sería**! Keep **-ra/-se** on the **si** side and **-ía** on the result side! Only **si** = **whether** (**No sé si iría sola**) allows it!",
+     "who": "acento"
+    },
+    {
+     "id": "extras",
+     "start": 420.128,
+     "end": 430.645,
+     "cap": "**Idiom:** Two bonus imperfect subjunctive triggers: **como si** ('as if': **Habla como si fuera experto**) and wistful **¡Ojalá pudiera ir!** In Paper 3 Speaking, echo the examiner's frame: **¿Qué harías si ganaras…? → Si ganara…, compraría…**!",
+     "who": "idiom"
+    },
+    {
+     "id": "worked",
+     "start": 430.945,
+     "end": 440.609,
+     "cap": "**Profe Vega:** Worked Q7 gems! **Si yo fuera** (or **fuese**) **el director de mi colegio, permitiría el uso responsable del móvil.** And **Si tuviera más tiempo libre, aprendería a tocar la guitarra!**",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "precision",
+   "title": "Por/Para, Verbs & Se lo Pronouns",
+   "short": "Por/Para & Se lo",
+   "card": true,
+   "start": 441.509,
+   "end": 554.171,
+   "lines": [
+    {
+     "id": "porpara1",
+     "start": 443.309,
+     "end": 456.067,
+     "cap": "**Idiom:** Precision mark-saver one: **por** vs **para**! **Para** is a straight arrow to a **forward target**: purpose ('in order to': **para sacar un nueve**), recipient (**para mi abuela**), destination (**sale para Sevilla**), deadline (**para el viernes**), and opinion (**Para mí…**)!",
+     "who": "idiom"
+    },
+    {
+     "id": "porpara2",
+     "start": 456.367,
+     "end": 471.087,
+     "cap": "**Tiempo:** **Por** is the **backward cause, tunnel, duration, or swap**! **Gracias por tu ayuda** (NEVER **para**!), **20 € por la camiseta**, **por el casco antiguo**, **por dos horas**, plus **por desgracia, por ejemplo, por fin**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "zeroprep",
+     "start": 471.387,
+     "end": 482.203,
+     "cap": "**Acento:** **Zero-preposition trap!** Four verbs ALREADY contain 'for' — NEVER add **por** or **para**: **buscar** (**Busco mis llaves**), **pedir** (**Pido ayuda**), **esperar** (**Espero el autobús**), and **pagar** + item (**Pago la cuenta**)!",
+     "who": "acento"
+    },
+    {
+     "id": "verbs",
+     "start": 482.503,
+     "end": 500.444,
+     "cap": "**Profe Vega:** Three verb pairs! **Ser (DOCTOR)** covers traits + **events** (**El concierto es en el estadio**); **Estar (PLACE)** covers maps & states (**La manzana es/está verde**). **Saber + inf** (**sé nadar**, NO **cómo**!) vs **conocer (a)**. **Pedir** (request) vs **preguntar** (ask)!",
+     "who": "vega"
+    },
+    {
+     "id": "pronouns",
+     "start": 500.744,
+     "end": 515.677,
+     "cap": "**Tiempo:** Now **object pronouns**! **Direct** answers 'whom/what?' (**me, te, lo/la, nos, os, los/las**). **Indirect** answers 'to/for whom?' (**me, te, le, nos, os, les**). Together, obey **ID order** — **Indirect** BEFORE **Direct**: **Me lo explicó**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "selo",
+     "start": 515.977,
+     "end": 528.585,
+     "cap": "**Acento:** Sound the **Double-L Alarm**! Two **l-** pronouns NEVER sit together! **Le** and **les** ALWAYS flip to **se** before **lo, la, los, las**: **Le di el libro → Se lo di!** **Les envié las fotos → Se las envié!** NEVER **le lo**!",
+     "who": "acento"
+    },
+    {
+     "id": "placement",
+     "start": 528.885,
+     "end": 541.707,
+     "cap": "**Idiom:** Place pronouns **before** a finite verb (**Se lo digo; ¡No me lo digas!**), OR **attach** to an infinitive, **gerund** (**-ando/-iendo**), or command with a stress accent: **Voy a comprárselo**, **¡Dámelo!**, **¡Tráigamela!**",
+     "who": "idiom"
+    },
+    {
+     "id": "worked",
+     "start": 542.007,
+     "end": 553.271,
+     "cap": "**Profe Vega:** Worked polish! **Compré la revista para mi madre y se la di** (**se lo di** for **el regalo**!). In Q7, upgrade **porque → dado que**, **pero → sin embargo**, add **Es imprescindible que**, and finish with **Si pudiera…**!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 554.171,
+   "end": 639.76,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 555.971,
+     "end": 563.331,
+     "cap": "**Profe Vega:** Before the Season 1 final bell — four official memory hooks and six Edexcel **4SP1** traps that protect Grade-9 marks!",
+     "who": "vega"
+    },
+    {
+     "id": "hooks",
+     "start": 563.631,
+     "end": 573.807,
+     "cap": "**Idiom:** Four hooks! 1) **W·E·I·R·D·O** (subjunctive triggers). 2) **D·I·S·H·E·S** (**dé, vaya, sea, haya, esté, sepa**). 3) **E·S·C·A·P·A** (always-subjunctive conjunctions). 4) **DOCTOR vs PLACE & ID → SE LO**!",
+     "who": "idiom"
+    },
+    {
+     "id": "t1",
+     "start": 574.107,
+     "end": 585.371,
+     "cap": "**Acento:** Trap 1: Writing **cuando tendré**! ALWAYS use present subjunctive after future **cuando / en cuanto** (**Cuando tenga 18 años, iré**), keeping indicative for habits (**cuando tengo tiempo**).",
+     "who": "acento"
+    },
+    {
+     "id": "t2",
+     "start": 585.671,
+     "end": 597.959,
+     "cap": "**Tiempo:** Trap 2: Conditional or present subjunctive right after conditional **si**! NEVER **si tendría** or **si tenga** — use **Si tengo… iré** (Type 1) or **Si tuviera… viajaría** (Type 2)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t3",
+     "start": 598.259,
+     "end": 605.725,
+     "cap": "**Profe Vega:** Trap 3: Mixing certainty with doubt or dropping accents! **Creo que es** vs **No creo que sea / sean** (check plural!). Keep accents on **dé** and **esté / estés / estén**!",
+     "who": "vega"
+    },
+    {
+     "id": "t4",
+     "start": 606.025,
+     "end": 615.903,
+     "cap": "**Acento:** Trap 4: Subject-change rule! Same subject → infinitive (**Quiero ir / Es importante reciclar**); new subject → **que + subjunctive** (**Mis padres quieren que vaya**)!",
+     "who": "acento"
+    },
+    {
+     "id": "t5",
+     "start": 616.203,
+     "end": 625.675,
+     "cap": "**Idiom:** Trap 5: English interference! Always **gracias por**, zero preposition on **buscar / esperar / pedir**, **sé nadar** (no **cómo**!), and **se lo di** (never **le lo**)!",
+     "who": "idiom"
+    },
+    {
+     "id": "t6",
+     "start": 625.975,
+     "end": 638.86,
+     "cap": "**Leo:** Trap 6: Playing too safe! Listen for **no creo** and **a menos que** ('unless') in Paper 1, upgrade Q7 with **dado que / sin embargo / si pudiera**, and echo the examiner's frame in Paper 3!",
+     "who": "leo"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 639.76,
+   "end": 774.031,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 641.56,
+     "end": 650.136,
+     "cap": "**Acento:** Five rapid-fire Grade-9 Edexcel 4SP1 questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "acento"
+    },
+    {
+     "id": "q1",
+     "start": 650.436,
+     "end": 655.62,
+     "cap": "**Acento:** Question 1: Put **llegar** (**nosotros**) and **estar** (**él**) into the present subjunctive — watch spelling and accents!",
+     "who": "acento"
+    },
+    {
+     "id": "a1",
+     "start": 659.92,
+     "end": 664.891,
+     "cap": "**Acento:** **lleguemos** (**g → gu** before **e**) and **esté** (DISHES irregular — keep the accent on **é**!)",
+     "who": "acento"
+    },
+    {
+     "id": "q2",
+     "start": 665.191,
+     "end": 672.892,
+     "cap": "**Profe Vega:** Question 2: Choose the right mood of **ser**: **Creo que el examen ___ fácil**, vs **No pienso que las redes sociales ___ malas**!",
+     "who": "vega"
+    },
+    {
+     "id": "a2",
+     "start": 677.192,
+     "end": 682.504,
+     "cap": "**Profe Vega:** **es** (affirmative certainty → indicative!) and **sean** (negated belief + plural → present subjunctive!)",
+     "who": "vega"
+    },
+    {
+     "id": "q3",
+     "start": 682.804,
+     "end": 688.82,
+     "cap": "**Idiom:** Question 3: Translate 'When I turn 18, I will go to university' — watch future **cuando**!",
+     "who": "idiom"
+    },
+    {
+     "id": "a3",
+     "start": 693.12,
+     "end": 698.496,
+     "cap": "**Idiom:** **Cuando tenga dieciocho años, iré a la universidad.** (Present subjunctive **tenga**, NEVER **tendré**!)",
+     "who": "idiom"
+    },
+    {
+     "id": "q4",
+     "start": 698.796,
+     "end": 707.479,
+     "cap": "**Tiempo:** Question 4: Fix **Si tendría más dinero, viajaría por Latinoamérica**, and give the imperfect subjunctive of **ser** for **nosotros**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "a4",
+     "start": 711.779,
+     "end": 719.416,
+     "cap": "**Tiempo:** **Si tuviera** (or **tuviese**) **más dinero, viajaría por Latinoamérica** — NEVER conditional after **si**! And **fuéramos** (accent before **-ramos**!)",
+     "who": "tiempo"
+    },
+    {
+     "id": "q5",
+     "start": 719.716,
+     "end": 727.225,
+     "cap": "**Profe Vega:** Question 5: Fix THREE slips: **Gracias para tu ayuda**, **Busco para mi móvil**, and **Compré el regalo y le lo di a mi hermano**!",
+     "who": "vega"
+    },
+    {
+     "id": "a5",
+     "start": 731.525,
+     "end": 736.667,
+     "cap": "**Profe Vega:** **Gracias por tu ayuda**, **Busco mi móvil** (no preposition!), and **Compré el regalo y se lo di a mi hermano** (**le → se** before **lo**!)",
+     "who": "vega"
+    },
+    {
+     "id": "outro",
+     "start": 736.967,
+     "end": 743.623,
+     "cap": "**Profe Vega:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Grade-9 Structures drills to lock in your Grade 9.",
+     "who": "vega"
+    },
+    {
+     "id": "sting1",
+     "start": 743.923,
+     "end": 760.904,
+     "cap": "**Leo:** Final draft — present-tense panic retired! **Creo que el examen es difícil, pero no creo que sea imposible. Cuando tenga 18 años, iré a la universidad. Si tuviera dinero, viajaría. Gracias por tu ayuda; busco mi móvil, sé nadar, ¡y se lo di!**",
+     "who": "leo"
+    },
+    {
+     "id": "sting2",
+     "start": 761.204,
+     "end": 772.831,
+     "cap": "**Acento:** **¡Magnífico, Leo!** Spotless subjunctives, crisp **si** clause, and **se lo** locked in — **Subjuntivo Squad** awards you **Grade 9**! **¡Ojalá saques un nueve!**",
+     "who": "acento"
+    }
+   ]
+  }
+ ],
+ "total": 774.031
+}

@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Area B — Education & Employment",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 81.501,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.603,
+     "cap": "Room S6, IGCSE Spanish Studio, Singapore. Ten minutes before Leo's Edexcel 4SP1 Area B deadline.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 9.883,
+     "end": 27.504,
+     "cap": "**Leo:** Done! **Espero pasar mis exámenes, aunque la química es la más difícil en mi instituto. Está prohibido para usar el móvil, y es injusto que tenemos deberes. Cuando terminaré, aplicaré para el colegio. El año pasado hacía prácticas de un camarero — ¡quiero ser un médico!**",
+     "who": "leo"
+    },
+    {
+     "id": "acento",
+     "start": 27.784,
+     "end": 38.728,
+     "cap": "**Acento:** Red alert! **Pasar** won't pass exams, **en** fails in superlatives, **prohibido para usar** breaks the rule, and **es injusto que tenemos** dodged the subjunctive!",
+     "who": "acento"
+    },
+    {
+     "id": "tiempo",
+     "start": 39.008,
+     "end": 47.627,
+     "cap": "**Tiempo:** My shield is buzzing! **Cuando terminaré** puts future after future **cuando**, and **El año pasado hacía prácticas** picked the wrong past tense!",
+     "who": "tiempo"
+    },
+    {
+     "id": "idiom",
+     "start": 47.907,
+     "end": 55.309,
+     "cap": "**Idiom:** Plus **aplicaré para**, **el colegio** for university, **de un camarero**, and **ser un médico**! Eight traps — don't submit!",
+     "who": "idiom"
+    },
+    {
+     "id": "vega",
+     "start": 55.589,
+     "end": 66.533,
+     "cap": "**Profe Vega:** Breathe, Leo! **Area B** drives Paper 1 Listening, Paper 2 Q6, Q8, your 130–150 word Q7 essay, and Paper 3 Speaking.",
+     "who": "vega"
+    },
+    {
+     "id": "roadmap",
+     "start": 66.813,
+     "end": 74.365,
+     "cap": "**Leo:** Five Grade-9 upgrades: subjects, rules and uniform, post-16 plans, work experience, and future careers!",
+     "who": "leo"
+    },
+    {
+     "id": "title",
+     "start": 74.645,
+     "end": 79.701,
+     "cap": "**SUBJUNTIVO SQUAD** — Episode 2: Area B — Education & Employment.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "title": "Subjects, facilities & superlatives",
+   "short": "School & Subjects",
+   "card": true,
+   "start": 81.501,
+   "end": 172.796,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 83.301,
+     "end": 90.064,
+     "cap": "**Profe Vega:** Spot two flaws: **Espero pasar mis exámenes**, and **La química es más difícil de la biología**. Why do both lose marks?",
+     "who": "vega"
+    },
+    {
+     "id": "exams",
+     "start": 90.344,
+     "end": 105.021,
+     "cap": "**Acento:** **Pasar** means spending time! Pass is **aprobar** (a **boot stem-changing verb**, **o→ue**: **yo apruebo**); fail is **suspender**; sit is **presentarse a**. Plural **los exámenes** gains an accent!",
+     "who": "acento"
+    },
+    {
+     "id": "ladder",
+     "start": 105.301,
+     "end": 119.104,
+     "cap": "**Tiempo:** Climb the ladder! A **comparative** weighs two rivals: **tan… como**, **más / menos… que**, or **mejor / peor que**. A **relative superlative** picks the top of a group: **el/la más… de** — NEVER **en**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "semeda",
+     "start": 119.384,
+     "end": 127.619,
+     "cap": "**Idiom:** Ditch flat **Me gusta la historia**! Use **se me da bien** (singular: **el dibujo**), **se me dan bien** (plural: **las ciencias**), and plural **me encantan las matemáticas**!",
+     "who": "idiom"
+    },
+    {
+     "id": "falsefriends",
+     "start": 127.899,
+     "end": 144.283,
+     "cap": "**Acento:** **False friends** look like English yet differ in meaning! Hook **C-A-L-A**: **el colegio** = school (not **la universidad**!), **asistir a** = attend (not **atender a**, serve!), **la librería** = bookshop (**la biblioteca** = library!), **aprobar** = pass!",
+     "who": "acento"
+    },
+    {
+     "id": "aula",
+     "start": 144.563,
+     "end": 154.419,
+     "cap": "**Acento:** **El aula** is **feminine**! Stressed **a-** swaps **la → el** right before it, yet adjectives stay feminine (**el aula equipada**) and plural is **las aulas modernas**!",
+     "who": "acento"
+    },
+    {
+     "id": "facilities",
+     "start": 154.699,
+     "end": 162.805,
+     "cap": "**Profe Vega:** High-scoring facilities: **cuenta con laboratorios modernos**, **dispone de pistas deportivas**, and **Asisto a un colegio mixto** (mandatory **a**!).",
+     "who": "vega"
+    },
+    {
+     "id": "worked",
+     "start": 163.085,
+     "end": 171.896,
+     "cap": "**Profe Vega:** Worked gap: **La química es la asignatura más difícil de mi instituto.** Superlatives take **de** (no **del** since **mi** replaces **el**!). And 'I pass': **yo apruebo**.",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "title": "School rules, uniform & pressure",
+   "short": "Rules & Uniform",
+   "card": true,
+   "start": 172.796,
+   "end": 267.437,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 174.596,
+     "end": 182.212,
+     "cap": "**Leo:** Two errors here: **Está prohibido para usar el móvil, y es injusto que tenemos deberes.** Why both crosses?",
+     "who": "leo"
+    },
+    {
+     "id": "switchboard",
+     "start": 182.492,
+     "end": 203.911,
+     "cap": "**Tiempo:** Flip the Switchboard! Track A uses an **impersonal structure** (general rule, no named subject: **hay que, se debe, está prohibido, no se permite**) + bare **infinitive** (base verb, zero **para**). Track B adds **que** + a subject, triggering **present subjunctive** (mood for judgement): **Es injusto que tengamos deberes!**",
+     "who": "tiempo"
+    },
+    {
+     "id": "gerund",
+     "start": 204.191,
+     "end": 218.591,
+     "cap": "**Acento:** Never use a **gerund** (the **-ing** form) as a rule subject: **Está prohibido correr** (not **corriendo**). Passive **se**: singular **no se permite usar**, vs plural **no se permiten móviles / joyas**!",
+     "who": "acento"
+    },
+    {
+     "id": "worked",
+     "start": 218.871,
+     "end": 229.324,
+     "cap": "**Profe Vega:** Worked Q8: **no permitan que nosotros usemos el móvil.** Take **uso**, drop **-o**, add opposite **-emos** → **usemos**! Without **que**: **está prohibido llevar maquillaje**.",
+     "who": "vega"
+    },
+    {
+     "id": "uniform",
+     "start": 229.604,
+     "end": 240.527,
+     "cap": "**Idiom:** Debate **el uniforme escolar** with **por un lado… por otro lado…**! Pros: **fomenta la igualdad**, **ahorra tiempo**, **evita el acoso**. Cons: **limita la personalidad**, **caro e incómodo**, **no mejora las notas**!",
+     "who": "idiom"
+    },
+    {
+     "id": "culture",
+     "start": 240.807,
+     "end": 253.393,
+     "cap": "**Idiom:** Cultural edge! Spanish state **institutos** rarely wear uniform, while private **colegios** and Latin American schools (Argentina's white **guardapolvo**) do. Spain teens **tutear** teachers; Latin America uses **usted**!",
+     "who": "idiom"
+    },
+    {
+     "id": "pressure",
+     "start": 253.673,
+     "end": 266.537,
+     "cap": "**Profe Vega:** On **la presión académica**, teens feel **agobiados** (overwhelmed). Drop **imperfect subjunctive (-ra)** + **conditional (-ía, 'would')**: **Si fuera el director, reduciría los deberes y daría apoyo psicológico!**",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "title": "Post-16, gap years & university",
+   "short": "Post-16 & Uni",
+   "card": true,
+   "start": 267.437,
+   "end": 366.345,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 269.237,
+     "end": 276.32,
+     "cap": "**Profe Vega:** Spot three traps: **Cuando terminaré mis exámenes, estudiaré el bachillerato internacional y aplicaré para una plaza en la universidad.**",
+     "who": "vega"
+    },
+    {
+     "id": "bridge",
+     "start": 276.6,
+     "end": 292.195,
+     "cap": "**Acento:** Cross the **Cuando** Bridge! NEVER put future after future **cuando**! Hook **C-E-T-D** (**Cuando, En cuanto, Tan pronto como, Después de que**) takes **present subjunctive**, then **simple future**: **Cuando termine, estudiaré…**!",
+     "who": "acento"
+    },
+    {
+     "id": "habitual",
+     "start": 292.475,
+     "end": 304.208,
+     "cap": "**Tiempo:** Same **cuando**, two moods! Habitual fact → **present indicative**: **Cuando tengo exámenes, repaso.** Unfulfilled future → **present subjunctive**: **Cuando termine en junio, viajaré!**",
+     "who": "tiempo"
+    },
+    {
+     "id": "pathways",
+     "start": 304.488,
+     "end": 319.827,
+     "cap": "**Idiom:** Spain's pathways! Compulsory **la ESO** (12–16) leads to **el bachillerato** (16–18) and **la EBAU**, vocational **la FP**, or **un año sabático**! Grades run 0–10: 9–10 is **sobresaliente**, and top 5% win **Matrícula de Honor** (free first-year uni tuition!).",
+     "who": "idiom"
+    },
+    {
+     "id": "solicitar",
+     "start": 320.107,
+     "end": 333.931,
+     "cap": "**Acento:** Ditch **aplicar** — use **solicitar**! Hook **B-S**: **buscar** and **solicitar** take a **direct object** (zero **para**!): **solicitar una plaza / beca**. Plus **licenciarse en** and **seguir estudiando**!",
+     "who": "acento"
+    },
+    {
+     "id": "fivefuture",
+     "start": 334.211,
+     "end": 355.843,
+     "cap": "**Tiempo:** Rotate five future frames beyond **voy a…**: **cuando + subjunctive**, **pienso / tengo la intención de** (**pensar en** = think about), irregular futures (**tendré, haré, podré, sabré, saldré, habré**), **quisiera**, and same-subject **espero aprobar** (subjunctive ONLY if subject switches: **esperan que estudie**).",
+     "who": "tiempo"
+    },
+    {
+     "id": "worked",
+     "start": 356.123,
+     "end": 365.445,
+     "cap": "**Profe Vega:** Worked Q8: **En cuanto termine mis exámenes, me tomaré un descanso.** And 'When I turn 18': **Cuando tenga dieciocho años, solicitaré plaza** (**tenga**, NOT **tendré**!).",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Part-time jobs & work experience",
+   "short": "Work Experience",
+   "card": true,
+   "start": 366.345,
+   "end": 447.288,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 368.145,
+     "end": 382.033,
+     "cap": "**Leo:** Look at this placement: **El año pasado hice prácticas en una clínica veterinaria. Mi jefa era simpática y trabajaba seis horas, pero el último día ocurrió algo inolvidable: ayudé en una operación.** Why both past tenses?",
+     "who": "leo"
+    },
+    {
+     "id": "filmstrip",
+     "start": 382.313,
+     "end": 397.503,
+     "cap": "**Tiempo:** Roll the filmstrip! The **imperfect** paints ongoing scenery and routines (**estaba en el centro, eran acogedores, empezaba a las nueve**). The **preterite** snaps completed actions (**hice prácticas una semana, conocí al director, atendí a los clientes**)!",
+     "who": "tiempo"
+    },
+    {
+     "id": "parttime",
+     "start": 397.783,
+     "end": 410.689,
+     "cap": "**Idiom:** Part-time jobs: **trabajar de** + bare noun (**trabajo de camarero / socorrista**, zero article!), **hacer de canguro**, **repartir periódicos**. Pros: **ganar dinero, ahorrar**; cons: **mal pagado, agotador**. Trio: **pasar tiempo**, **gastar dinero**, **ahorrar**!",
+     "who": "idiom"
+    },
+    {
+     "id": "personala",
+     "start": 410.969,
+     "end": 423.492,
+     "cap": "**Acento:** **Personal a** alert! Before a specific person direct object, add **a**: **Atendí a los clientes**, **Ayudé a los niños**, **Conocí al jefe** — things take ZERO **a**: **Archivé los documentos**!",
+     "who": "acento"
+    },
+    {
+     "id": "verdict",
+     "start": 423.772,
+     "end": 436.188,
+     "cap": "**Tiempo:** Closing verdict rule! Use preterite **fue** (NEVER **era**!) for a finished placement: **Fue una experiencia inolvidable.** State verbs flip in preterite: **conocí** = met, **supe** = found out, **pude** = managed to!",
+     "who": "tiempo"
+    },
+    {
+     "id": "worked",
+     "start": 436.468,
+     "end": 446.388,
+     "cap": "**Profe Vega:** Worked gap: **El mes pasado hice prácticas donde el gerente era muy comprensivo.** Event → **hice**; trait → **era**! Plus 'I learned' → **aprendí** (keep the accent!).",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "careers",
+   "title": "Careers, CVs & Grade-9 upgrade",
+   "short": "Careers & Grade 9",
+   "card": true,
+   "start": 447.288,
+   "end": 537.001,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 449.088,
+     "end": 457.216,
+     "cap": "**Profe Vega:** Edexcel's favourite trap! Compare **Quiero ser médica** with **Quiero ser una médica muy famosa**. Why does A drop **una**, yet B keeps it?",
+     "who": "vega"
+    },
+    {
+     "id": "zeroart",
+     "start": 457.496,
+     "end": 476.717,
+     "cap": "**Acento:** Drop the **indefinite article** (**un / una**) after **ser** before unmodified professions: **ser médico ✓** (NEVER **ser un médico ✗**). Add an adjective and **un / una** returns: **una arquitecta brillante**! And **-ista** jobs (**el/la periodista**) NEVER become **-isto**!",
+     "who": "acento"
+    },
+    {
+     "id": "worked",
+     "start": 476.997,
+     "end": 485.765,
+     "cap": "**Profe Vega:** Worked checks! 'My brother wants to be a journalist' → **quiere ser periodista** (no **un**, keep **-ista**!). 'My sister wants to be a lawyer' → **quiere ser abogada**!",
+     "who": "vega"
+    },
+    {
+     "id": "cv",
+     "start": 486.045,
+     "end": 499.464,
+     "cap": "**Idiom:** CVs & interviews! Write **Le escribo para solicitar el puesto. Adjunto mi currículum.** Agree qualities (**trabajadora, organizada**), use polite **Quisiera**, and against **el paro juvenil** (youth unemployment), write **Soy bilingüe** — the **dieresis** (**ü**) pronounces **u**!",
+     "who": "idiom"
+    },
+    {
+     "id": "relative",
+     "start": 499.744,
+     "end": 514.784,
+     "cap": "**Acento:** Grade-9 **subjunctive relative clause** (a **que** clause for a dream job not yet found)! Real job → indicative: **Tengo un trabajo que está bien pagado.** Dream job → subjunctive: **Busco un empleo que esté bien pagado y sea variado!**",
+     "who": "acento"
+    },
+    {
+     "id": "upgrade",
+     "start": 515.064,
+     "end": 527.48,
+     "cap": "**Profe Vega:** Grade-6 to Grade-9 Upgrade! Strike flat **Estudio ciencias. Quiero ser un médico.** Blend three time frames: Past (**hice prácticas / era / fue**), Present (**se me dan bien / por un lado… sin embargo…**), and Future (**Cuando termine… solicitaré… quiero ser médico**).",
+     "who": "vega"
+    },
+    {
+     "id": "clincher",
+     "start": 527.76,
+     "end": 536.101,
+     "cap": "**Idiom:** Crown any essay or speaking answer with **Busco un puesto que sea variado y ofrezca buen sueldo**, or **Si fuera el director, cambiaría las reglas** — instant **Grade 9 upgrade**!",
+     "who": "idiom"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 537.001,
+   "end": 624.499,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 538.801,
+     "end": 543.729,
+     "cap": "**Profe Vega:** Before the bell — three official Area B hooks and six Edexcel 4SP1 traps!",
+     "who": "vega"
+    },
+    {
+     "id": "hooks",
+     "start": 544.009,
+     "end": 558.665,
+     "cap": "**Idiom:** Three hooks! 1) **C-A-L-A** (**Colegio · Asistir a · Librería · Aprobar**). 2) **C-E-T-D** (**Cuando · En cuanto · Tan pronto como · Después de que** → Subjunctive!). 3) **B-S** (**Buscar Ø · Solicitar Ø** — zero **para**!).",
+     "who": "idiom"
+    },
+    {
+     "id": "t1",
+     "start": 558.945,
+     "end": 570.956,
+     "cap": "**Acento:** Trap 1: Zero-article jobs! **Quiero ser médico** (NEVER **un médico**), keep **un/una** only with an adjective, keep **-ista** (**el periodista**), and **trabajar de camarera**!",
+     "who": "acento"
+    },
+    {
+     "id": "t2",
+     "start": 571.236,
+     "end": 579.513,
+     "cap": "**Idiom:** Trap 2: False friends & **el aula**! Watch **C-A-L-A**, plus **éxito** (success), **carpeta** (folder), and feminine **el aula equipada**!",
+     "who": "idiom"
+    },
+    {
+     "id": "t3",
+     "start": 579.793,
+     "end": 589.244,
+     "cap": "**Acento:** Trap 3: Superlative **de** & accents! Write **la más difícil de mi instituto** (never **en**!), accent **los exámenes**, and keep **ü** in **bilingüe**!",
+     "who": "acento"
+    },
+    {
+     "id": "t4",
+     "start": 589.524,
+     "end": 602.836,
+     "cap": "**Tiempo:** Trap 4: Rules & agreement! Bare infinitive after **está prohibido / hay que**, **subjunctive** after **es injusto que**, and plural **me gustan las ciencias / no se permiten las joyas**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t5",
+     "start": 603.116,
+     "end": 612.695,
+     "cap": "**Tiempo:** Trap 5: Future **cuando** & **espero**! **Cuando termine** (NOT **terminaré**!), same-subject **Espero aprobar**, and **seguir estudiando**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t6",
+     "start": 612.975,
+     "end": 623.599,
+     "cap": "**Leo:** Trap 6: Paper 1 switches (**Antes quería… pero ahora…**, **salvo la química**), three Q7 time frames with verdict **fue**, and expanded Paper 3 replies!",
+     "who": "leo"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 624.499,
+   "end": 763.373,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 626.299,
+     "end": 633.168,
+     "cap": "**Leo:** Five rapid-fire Edexcel 4SP1 Area B questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "leo"
+    },
+    {
+     "id": "q1",
+     "start": 633.448,
+     "end": 639.016,
+     "cap": "**Profe Vega:** Question 1: Fix BOTH errors in **Espero pasar mis exámenes, y la química es la más difícil en mi instituto**!",
+     "who": "vega"
+    },
+    {
+     "id": "a1",
+     "start": 643.296,
+     "end": 650.123,
+     "cap": "**Profe Vega:** **Espero aprobar mis exámenes**, and **la más difícil de mi instituto**! (**aprobar** = pass; superlatives take **de**!)",
+     "who": "vega"
+    },
+    {
+     "id": "q2",
+     "start": 650.403,
+     "end": 657.613,
+     "cap": "**Tiempo:** Question 2: Complete **Está prohibido ___ (usar) el móvil** AND **Es injusto que nosotros ___ (tener) deberes**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "a2",
+     "start": 661.893,
+     "end": 669.979,
+     "cap": "**Tiempo:** **Está prohibido usar el móvil** (bare infinitive!) and **Es injusto que tengamos deberes** (subjunctive **tengamos**!)",
+     "who": "tiempo"
+    },
+    {
+     "id": "q3",
+     "start": 670.259,
+     "end": 677.917,
+     "cap": "**Acento:** Question 3: Fix THREE traps in **Cuando terminaré mis exámenes, aplicaré para una plaza en el colegio**!",
+     "who": "acento"
+    },
+    {
+     "id": "a3",
+     "start": 682.197,
+     "end": 690.517,
+     "cap": "**Acento:** **Cuando termine mis exámenes, solicitaré una plaza en la universidad.** (Subjunctive **termine**, **solicitar Ø**, **la universidad**!)",
+     "who": "acento"
+    },
+    {
+     "id": "q4",
+     "start": 690.797,
+     "end": 698.861,
+     "cap": "**Tiempo:** Question 4: Complete **El año pasado ___ (hacer) prácticas; mi jefe ___ (ser) amable y atendí ___ los clientes** — **era** or **fue** for the verdict?",
+     "who": "tiempo"
+    },
+    {
+     "id": "a4",
+     "start": 703.141,
+     "end": 710.267,
+     "cap": "**Tiempo:** **hice** (Preterite), **era** (Imperfect), **atendí a los clientes** (personal **a**!), and **fue** for the closing verdict!",
+     "who": "tiempo"
+    },
+    {
+     "id": "q5",
+     "start": 710.547,
+     "end": 717.501,
+     "cap": "**Idiom:** Question 5: Translate 'My brother wants to be a journalist' AND 'a famous doctor' — plus fix **Busco un empleo que está bien pagado**!",
+     "who": "idiom"
+    },
+    {
+     "id": "a5",
+     "start": 721.781,
+     "end": 730.891,
+     "cap": "**Idiom:** **Mi hermano quiere ser periodista** (no **un**!), **un médico famoso / una médica famosa** (keep **un/una**!), and **Busco un empleo que esté bien pagado**!",
+     "who": "idiom"
+    },
+    {
+     "id": "outro",
+     "start": 731.171,
+     "end": 736.952,
+     "cap": "**Profe Vega:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Area B drills to lock in Grade 9.",
+     "who": "vega"
+    },
+    {
+     "id": "sting1",
+     "start": 737.232,
+     "end": 754.597,
+     "cap": "**Leo:** Draft 2! **Espero aprobar mis exámenes, aunque la química es la más difícil de mi instituto. Está prohibido usar el móvil y es injusto que tengamos deberes. El año pasado hice prácticas; cuando termine, solicitaré plaza en la universidad porque quiero ser médico — ¡y busco un puesto que sea variado!**",
+     "who": "leo"
+    },
+    {
+     "id": "sting2",
+     "start": 754.877,
+     "end": 762.173,
+     "cap": "**Profe Vega:** **¡Matrícula de Honor, Leo!** All eight traps crushed, three time frames nailed, and spotless subjunctive — straight to **Grade 9**!",
+     "who": "vega"
+    }
+   ]
+  }
+ ],
+ "total": 763.373
+}

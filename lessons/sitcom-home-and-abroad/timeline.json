@@ -1,0 +1,514 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Area A — Home & Abroad",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 75.049,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.496,
+     "cap": "Room S6, IGCSE Spanish Studio, Singapore. Ten minutes before Leo's Edexcel 4SP1 holiday essay deadline.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 9.796,
+     "end": 23.385,
+     "cap": "**Leo:** Done! **Sevilla es en el sur. Fui en vacaciones y visité a Madrid. Busqué para un hotel, no habían toallas, hace muy calor, y en Buñol se lanza tomates!**",
+     "who": "leo"
+    },
+    {
+     "id": "tiempo",
+     "start": 23.685,
+     "end": 32.752,
+     "cap": "**Tiempo:** Stop! **Sevilla es en el sur** uses the wrong verb, **habían** should never be plural, and **hace** is present tense inside a past story!",
+     "who": "tiempo"
+    },
+    {
+     "id": "acento",
+     "start": 33.052,
+     "end": 41.18,
+     "cap": "**Acento:** Red alert! **Visité a Madrid** added an illegal personal **a** before a city, and **se lanza** forgot plural agreement with **tomates**!",
+     "who": "acento"
+    },
+    {
+     "id": "idiom",
+     "start": 41.48,
+     "end": 48.435,
+     "cap": "**Idiom:** Plus **fui en vacaciones**, **busqué para**, and **hace muy calor**! Six Edexcel traps in one paragraph — do NOT submit!",
+     "who": "idiom"
+    },
+    {
+     "id": "vega",
+     "start": 48.735,
+     "end": 59.785,
+     "cap": "**Profe Vega:** Breathe, Leo! **Area A** drives Paper 1 Listening, Paper 2 Reading, Q8 verb gaps, your 130–150 word Q7 essay, and Paper 3 Speaking.",
+     "who": "vega"
+    },
+    {
+     "id": "roadmap",
+     "start": 60.085,
+     "end": 68.469,
+     "cap": "**Leo:** Five upgrades from Grade 6 to Grade 9: regions, holiday past tenses, polite directions, weather, and Hispanic festivals!",
+     "who": "leo"
+    },
+    {
+     "id": "title",
+     "start": 68.769,
+     "end": 73.249,
+     "cap": "**SUBJUNTIVO SQUAD** — Episode 1: Area A — Home & Abroad.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "regions",
+   "title": "Regions, towns & comparisons",
+   "short": "Regions & Towns",
+   "card": true,
+   "start": 75.049,
+   "end": 171.689,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 76.849,
+     "end": 84.465,
+     "cap": "**Profe Vega:** Compare: **Sevilla es una ciudad histórica y está en el sur** vs **Sevilla es en el sur y está una ciudad histórica**. Why does only Line 1 win?",
+     "who": "vega"
+    },
+    {
+     "id": "serestar",
+     "start": 84.765,
+     "end": 100.083,
+     "cap": "**Tiempo:** **Ser** (**es**, Latin **esse**) gives permanent identity: **es moderna y segura**. **Estar** (**está**, Latin **stare**, to stand) pins map location and temporary states!",
+     "who": "tiempo"
+    },
+    {
+     "id": "agreement",
+     "start": 100.383,
+     "end": 112.671,
+     "cap": "**Acento:** Agree **situado**: **el pueblo está situado**, **la ciudad está situada**, **las islas están situadas**. Note **es tranquilo** (by nature) vs **hoy está tranquilo** (right now)!",
+     "who": "acento"
+    },
+    {
+     "id": "compass",
+     "start": 112.971,
+     "end": 125.899,
+     "cap": "**Idiom:** Pin the compass: **norte, sur, este, oeste, centro**. Live **en las afueras** (plural!), **en el casco antiguo**, **en el campo**, or **en la sierra** — contrast Singapore with Spain!",
+     "who": "idiom"
+    },
+    {
+     "id": "compare",
+     "start": 126.199,
+     "end": 139.169,
+     "cap": "**Profe Vega:** Upgrade opinions! **más/menos… que**, irregular **mejor/peor que** (never **más bueno**), **tan + adj + como** (**tan eficiente como**), **tantos + noun + como**!",
+     "who": "vega"
+    },
+    {
+     "id": "eval",
+     "start": 139.469,
+     "end": 148.088,
+     "cap": "**Idiom:** Unlock evaluation marks automatically: **Lo mejor de mi región es que… sin embargo, lo peor es que el alquiler es carísimo!**",
+     "who": "idiom"
+    },
+    {
+     "id": "worked",
+     "start": 148.388,
+     "end": 159.652,
+     "cap": "**Profe Vega:** Worked gap: **Valencia está situada en la costa este y es famosa por su arquitectura.** Location → **está** (with accent, NOT **esta** 'this'!); trait → **es**!",
+     "who": "vega"
+    },
+    {
+     "id": "personala",
+     "start": 159.952,
+     "end": 170.789,
+     "cap": "**Acento:** **Personal a** goes before specific people or pets (**visité a mis abuelos**) — NEVER before cities or countries! Write **visité Madrid** and **conozco España**.",
+     "who": "acento"
+    }
+   ]
+  },
+  {
+   "id": "holidays",
+   "title": "Holidays & hotel disasters",
+   "short": "Holidays & Past",
+   "card": true,
+   "start": 171.689,
+   "end": 260.924,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 173.489,
+     "end": 185.82,
+     "cap": "**Leo:** Look at this complaint: **Cuando llegamos al albergue juvenil, la habitación estaba sucia y el aire no funcionaba, así que hablé con el recepcionista.** Two past tenses?",
+     "who": "leo"
+    },
+    {
+     "id": "split",
+     "start": 186.12,
+     "end": 201.715,
+     "cap": "**Tiempo:** The **preterite** (completed actions) moves the plot: **llegamos, me quejé, nos dieron otra habitación**. The **imperfect** paints ongoing scenes: **estaba sucia, no había toallas**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "preps",
+     "start": 202.015,
+     "end": 215.796,
+     "cap": "**Idiom:** Three preposition traps! **ir de vacaciones** (never **en**); **en avión / en tren** (no article, except **a pie / a caballo**); **buscar, pagar, esperar** NEVER take **para** or **por**!",
+     "who": "idiom"
+    },
+    {
+     "id": "accom",
+     "start": 216.096,
+     "end": 233.035,
+     "cap": "**Profe Vega:** Use **reflexive verbs** (**me / nos**): **nos alojamos en un parador** (castle hotel!) or **me quedé en una pensión**. Contrast **pensión completa** vs **media pensión**!",
+     "who": "vega"
+    },
+    {
+     "id": "polite",
+     "start": 233.335,
+     "end": 245.857,
+     "cap": "**Idiom:** In live hotel speaking, stay polite with **¿Podría cambiarme de habitación, por favor?** And watch the distractor: **el/la guía** (human tour guide) vs **la guía** (printed guidebook)!",
+     "who": "idiom"
+    },
+    {
+     "id": "worked",
+     "start": 246.157,
+     "end": 260.024,
+     "cap": "**Acento:** Worked Q8 gap: **Busqué una pensión barata, pero no había toallas.** In **yo** preterite: **-car → -qué** (**busqué, saqué**), **-gar → -gué** (**llegué**), **-zar → -cé** (**empecé**). **Había** stays singular!",
+     "who": "acento"
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "title": "Transport & polite directions",
+   "short": "Transport & Usted",
+   "card": true,
+   "start": 260.924,
+   "end": 353.103,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 262.724,
+     "end": 275.545,
+     "cap": "**Profe Vega:** At Atocha station, a stranger asks: **«Perdone, ¿para ir al Museo del Prado?»** Why answer **Siga todo recto, cruce la plaza y gire a la derecha** instead of **sigue, cruza, gira**?",
+     "who": "vega"
+    },
+    {
+     "id": "usted",
+     "start": 275.845,
+     "end": 296.133,
+     "cap": "**Acento:** The **formal usted imperative** (polite command) matches the **Present Subjunctive**! Hook: **YO → DROP -O → FLIP THE VOWEL**: **gire, pase, tome, cruce** (**z→c**); **siga, tuerza, coja** (**g→j**)!",
+     "who": "acento"
+    },
+    {
+     "id": "station",
+     "start": 296.433,
+     "end": 316.359,
+     "cap": "**Tiempo:** Paper 1 PA survival! **billete sencillo** vs **ida y vuelta**, **andén** (platform), **vía**, **hacer transbordo**, Spain's 310 km/h **AVE**, **facturar el equipaje**, **lleva retraso**, **perdí el tren**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "switch",
+     "start": 316.659,
+     "end": 325.021,
+     "cap": "**Leo:** Paper 1 trap! Announcements love mid-sentence switches like **andén seis… cambio: andén nueve** — wait until the sentence finishes before ticking!",
+     "who": "leo"
+    },
+    {
+     "id": "acabar",
+     "start": 325.321,
+     "end": 338.676,
+     "cap": "**Idiom:** An **idiom** is a fixed expression beyond literal words. Use **acabar de + infinitive**: **El vuelo acaba de aterrizar** ('has just landed'); imperfect **acababa de salir** ('had just left')!",
+     "who": "idiom"
+    },
+    {
+     "id": "dayord",
+     "start": 338.976,
+     "end": 352.203,
+     "cap": "**Profe Vega:** Parts of the day take **por** (**por la mañana / tarde / noche**; use **de** with hours: **a las ocho de la mañana**). Drop **-o**: **el primer semáforo, el tercer cruce**!",
+     "who": "vega"
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "Weather across three time frames",
+   "short": "Weather & Tenses",
+   "card": true,
+   "start": 353.103,
+   "end": 428.256,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 354.903,
+     "end": 364.524,
+     "cap": "**Leo:** Why did Profe Vega cross out BOTH my weather lines: **En verano hace muy calor** AND **Ayer estuvo calor y hizo lluvioso**?",
+     "who": "leo"
+    },
+    {
+     "id": "pillars",
+     "start": 364.824,
+     "end": 384.835,
+     "cap": "**Tiempo:** Four weather pillars — **H-E-H-V**! 1) **HACER** + noun (**calor, frío, sol**). 2) **ESTAR** + adj (**nublado, despejado**). 3) **HABER** + noun (**tormenta, niebla**). 4) **llover / nevar**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "muchomuy",
+     "start": 385.135,
+     "end": 398.596,
+     "cap": "**Acento:** Why **hace mucho calor**, NEVER **muy calor**? Because **calor, frío, viento, niebla** are **nouns** ('makes much heat'), so use **mucho/a**! Save **muy** for adjectives: **está muy nublado**!",
+     "who": "acento"
+    },
+    {
+     "id": "future",
+     "start": 398.896,
+     "end": 410.8,
+     "cap": "**Profe Vega:** Worked future forecast: **Mañana hará sol por la mañana, pero por la tarde habrá tormentas.** Irregular stems **har- / habr-**, accented **-á**, and singular **habrá**!",
+     "who": "vega"
+    },
+    {
+     "id": "pastidiom",
+     "start": 411.1,
+     "end": 427.356,
+     "cap": "**Idiom:** Past weather: **nevaba y hacía frío** vs **llovió todo el día e hizo mal tiempo** (**y → e** before **hi-**!). Add **llover a cántaros**, **el clima**, and **Si hace buen tiempo, iremos a la playa**!",
+     "who": "idiom"
+    }
+   ]
+  },
+  {
+   "id": "festivals",
+   "title": "Festivals, passive se & Grade 9",
+   "short": "Festivals & Grade 9",
+   "card": true,
+   "start": 428.256,
+   "end": 521.928,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 430.056,
+     "end": 440.445,
+     "cap": "**Profe Vega:** Compare two facts about **Las Fallas** in Valencia: **La fiesta se celebra en marzo** (singular) vs **se queman enormes monumentos** (plural). Why did the verb jump?",
+     "who": "vega"
+    },
+    {
+     "id": "passivese",
+     "start": 440.745,
+     "end": 455.209,
+     "cap": "**Tiempo:** **Passive se** (**pasiva refleja**) beats heavy **son quemados**! The noun is the subject: singular → **se celebra**; plural → **se queman monumentos, se lanzan tomates**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "fivefest",
+     "start": 455.509,
+     "end": 474.688,
+     "cap": "**Idiom:** Five Hispanic festivals! **Las Fallas** (Valencia, Mar), **La Tomatina** (Buñol, Aug), **Sanfermines** (Pamplona, Jul), **Semana Santa**, and **El Día de los Muertos** (Mexico, Nov)!",
+     "who": "idiom"
+    },
+    {
+     "id": "worked",
+     "start": 474.988,
+     "end": 492.865,
+     "cap": "**Acento:** Q8 worked example: **En Buñol se lanzan miles de tomates.** Watch three false friends: **asistir a** = attend (needs **a**!), **la costumbre** = custom (NOT **el disfraz**!), **largo** = long!",
+     "who": "acento"
+    },
+    {
+     "id": "upgrade",
+     "start": 493.165,
+     "end": 506.584,
+     "cap": "**Profe Vega:** Grade-9 3-time-frame upgrade! Past: **Asistí a Las Fallas; el ambiente era inolvidable… ¡Valió la pena!** Present: **genera empleo, sin embargo produce basura y ruido.**",
+     "who": "vega"
+    },
+    {
+     "id": "siclause",
+     "start": 506.884,
+     "end": 521.028,
+     "cap": "**Idiom:** Crown it with **imperfect subjunctive (-ra) + conditional**: **Si tuviera más tiempo y dinero, viajaría por Sudamérica y me alojaría en un parador.** Never conditional after **si**!",
+     "who": "idiom"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 521.928,
+   "end": 607.56,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 523.728,
+     "end": 529.168,
+     "cap": "**Profe Vega:** Before the bell — three official Area A memory hooks and six Edexcel 4SP1 exam traps that protect Grade-9 marks!",
+     "who": "vega"
+    },
+    {
+     "id": "hooks",
+     "start": 529.468,
+     "end": 540.156,
+     "cap": "**Idiom:** Three hooks! 1) **EL VIAJE DEL MAPA Y DEL CLIMA** (masc. **-aje / -ma** nouns!). 2) **YO → DROP -O → FLIP THE VOWEL** (**siga, cruce, gire**!). 3) **H-E-H-V** (four weather pillars!).",
+     "who": "idiom"
+    },
+    {
+     "id": "t1",
+     "start": 540.456,
+     "end": 552.445,
+     "cap": "**Tiempo:** Trap 1: Location & prepositions! **está en el sur**, **ir de vacaciones**, **visité Madrid** (no personal **a**!), **busqué un hotel** (no **para**!), **por la mañana**, **en avión**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t2",
+     "start": 552.745,
+     "end": 565.609,
+     "cap": "**Profe Vega:** Trap 2: Paper 1 platform switches (**andén seis → nueve**) and false friends: **asistir a** (attend), **la costumbre** vs **el disfraz**, **largo** (long), **el guía** vs **la guía**!",
+     "who": "vega"
+    },
+    {
+     "id": "t3",
+     "start": 565.909,
+     "end": 574.613,
+     "cap": "**Acento:** Trap 3: Q8 preterite accents (**viajo** vs **viajó**!), **-car/-gar/-zar** shifts (**busqué, llegué, empecé**), and frozen singular **había** (NEVER **habían**)!",
+     "who": "acento"
+    },
+    {
+     "id": "t4",
+     "start": 574.913,
+     "end": 585.217,
+     "cap": "**Tiempo:** Trap 4: Q7 time frames & register! Include past (Preterite + Imperfect!), present, AND future/conditional — and keep formal hotel or tourist-office speaking in **usted**, not **tú**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "t5",
+     "start": 585.517,
+     "end": 593.944,
+     "cap": "**Idiom:** Trap 5: Weather & passive **se**! Write **hace mucho calor**, irregular future **hará / habrá**, **llovió e hizo**, and plural passive **se** (**se lanzan, se queman**)!",
+     "who": "idiom"
+    },
+    {
+     "id": "t6",
+     "start": 594.244,
+     "end": 606.66,
+     "cap": "**Leo:** Trap 6: Masculine nouns (**el mapa, el clima, el problema, el idioma, el viaje, el equipaje**) and ordinal dropping: **el primer día, el tercer cruce**, keeping **la primera calle**!",
+     "who": "leo"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 607.56,
+   "end": 738.844,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 609.36,
+     "end": 616.699,
+     "cap": "**Leo:** Five rapid-fire Edexcel 4SP1 questions! Say each Spanish answer out loud before the countdown ring finishes.",
+     "who": "leo"
+    },
+    {
+     "id": "q1",
+     "start": 616.999,
+     "end": 623.143,
+     "cap": "**Profe Vega:** Question 1: Fix **Sevilla es en el sur y visité a Madrid** — then say 'as modern as Tokyo'!",
+     "who": "vega"
+    },
+    {
+     "id": "a1",
+     "start": 627.443,
+     "end": 635.699,
+     "cap": "**Profe Vega:** **Sevilla está en el sur y visité Madrid.** (Location → **está**; no personal **a**!) And **tan moderno como Tokio**!",
+     "who": "vega"
+    },
+    {
+     "id": "q2",
+     "start": 635.999,
+     "end": 643.081,
+     "cap": "**Tiempo:** Question 2: Translate 'I looked for a cheap hotel, but there were no towels' — watch **buscar** and **haber**!",
+     "who": "tiempo"
+    },
+    {
+     "id": "a2",
+     "start": 647.381,
+     "end": 654.699,
+     "cap": "**Tiempo:** **Busqué un hotel barato, pero no había toallas.** (**-car → -qué**, zero **para**, singular **había**!)",
+     "who": "tiempo"
+    },
+    {
+     "id": "q3",
+     "start": 654.999,
+     "end": 663.404,
+     "cap": "**Acento:** Question 3: Polite **usted** commands for 'Go straight on and cross the square', plus what **El vuelo acaba de aterrizar** means!",
+     "who": "acento"
+    },
+    {
+     "id": "a3",
+     "start": 667.704,
+     "end": 672.355,
+     "cap": "**Acento:** **Siga todo recto y cruce la plaza.** (Flip the vowel!) And 'The flight **has just landed**' (**acabar de** + infinitive)!",
+     "who": "acento"
+    },
+    {
+     "id": "q4",
+     "start": 672.655,
+     "end": 679.609,
+     "cap": "**Idiom:** Question 4: Fix **hace muy calor**, and say 'Tomorrow it will be sunny and there will be storms' in the Simple Future!",
+     "who": "idiom"
+    },
+    {
+     "id": "a4",
+     "start": 683.909,
+     "end": 689.328,
+     "cap": "**Idiom:** **Hace mucho calor.** And **Mañana hará sol y habrá tormentas.** (Stems **har- / habr-**, accented **-á**, singular **habrá**!)",
+     "who": "idiom"
+    },
+    {
+     "id": "q5",
+     "start": 689.628,
+     "end": 697.223,
+     "cap": "**Profe Vega:** Question 5: Complete passive **se**: **En Valencia se (quemar) ___ monumentos** — and fix **Si tendría dinero, viajaría a México**!",
+     "who": "vega"
+    },
+    {
+     "id": "a5",
+     "start": 701.523,
+     "end": 708.819,
+     "cap": "**Profe Vega:** **se queman monumentos** (plural!) and **Si tuviera dinero, viajaría a México** (imperfect subjunctive after **si**, NEVER conditional!)",
+     "who": "vega"
+    },
+    {
+     "id": "outro",
+     "start": 709.119,
+     "end": 715.028,
+     "cap": "**Profe Vega:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Area A drills to lock in Grade 9.",
+     "who": "vega"
+    },
+    {
+     "id": "sting1",
+     "start": 715.328,
+     "end": 730.624,
+     "cap": "**Leo:** Draft 2! **Sevilla está en el sur. Fui de vacaciones y visité Madrid. Busqué un hotel, no había toallas, hacía mucho calor, se lanzan tomates — ¡si tuviera dinero, iría a un parador!**",
+     "who": "leo"
+    },
+    {
+     "id": "sting2",
+     "start": 730.924,
+     "end": 737.644,
+     "cap": "**Profe Vega:** **¡Sobresaliente, Leo!** Every trap crushed, three time frames unlocked, and a spotless **si** clause — straight to **Grade 9**!",
+     "who": "vega"
+    }
+   ]
+  }
+ ],
+ "total": 738.844
+}
