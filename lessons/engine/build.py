@@ -116,9 +116,11 @@ def build(topic, variant, out=None, timeline=None, fonts=None, audio=None, mp3=N
     if variant == "artifact":
         doc = head + body
     else:
+        cp_slug = topic[7:] if topic.startswith("sitcom-") else topic
+        cp_tag = f'\n<script src="checkpoints-{cp_slug}.js"></script>' if variant == "app" and os.path.exists(os.path.join(REPO, "public", "lessons", f"checkpoints-{cp_slug}.js")) else ""
         doc = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
                '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-               + head + "\n</head>\n<body>\n" + body + "\n</body>\n</html>\n")
+               + head + "\n</head>\n<body>\n" + body + cp_tag + "\n</body>\n</html>\n")
     out = out or (os.path.join(REPO, "public", "lessons") if variant == "app" else None)
     assert out, "--out is required for this variant"
     os.makedirs(out, exist_ok=True)
