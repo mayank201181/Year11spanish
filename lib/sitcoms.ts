@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Area A — Home & Abroad",
     "dek": "Leo tries to hand in a chaotic Area A travel essay packed with classic Edexcel traps, so Profe Vega, Acento, Tiempo, and Idiom rebuild regions, holiday past tenses, polite directions, weather, and Hispanic festivals to Grade 9 — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "-Uckv2OMKYA"
   },
   "education-and-employment": {
     "href": "/lessons/sitcom-education-and-employment.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Area B — Education & Employment",
     "dek": "Leo submits a chaotic Area B school-and-careers essay packed with Edexcel traps, so Profe Vega, Acento, Tiempo, and Idiom rebuild subjects, school rules, post-16 subjunctive clauses, work experience, and zero-article professions to Grade 9 — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "dW7Nf7GWjiU"
   },
   "personal-life-relationships": {
     "href": "/lessons/sitcom-personal-life-relationships.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Area C — Personal Life & Relationships",
     "dek": "Leo tries to submit a chaotic Area C family and role-model essay packed with classic Edexcel traps, so Profe Vega, Acento, Tiempo, and Idiom rebuild reciprocal verbs, modern partnerships, ideal-friend subjunctives, childhood Imperfect, and personal a to Grade 9 — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "47X1CQIdFF4"
   },
   "world-around-us": {
     "href": "/lessons/sitcom-world-around-us.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Area D — The World Around Us",
     "dek": "Leo tries to save the planet in one chaotic present-tense essay packed with gender traps and clashing verbs, so Profe Vega, Acento, Tiempo, and Idiom rebuild climate threats, eco-action subjunctives, global inequality, volunteering, and digital media to Grade 9 — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "pktY3jizxhA"
   },
   "social-fitness-health": {
     "href": "/lessons/sitcom-social-fitness-health.html",
