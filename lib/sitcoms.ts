@@ -54,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Area E — Social Activities, Fitness & Health",
     "dek": "Leo submits a wild Area E healthy-living and leisure draft packed with English-interference traps, so Profe Vega, Acento, Tiempo, and Idiom rebuild infinitive habits, doler, sports duration idioms, film reviews, and restaurant complaints to Grade 9 — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "OXrWRYFuKBE"
   },
   "past-future-tenses": {
     "href": "/lessons/sitcom-past-future-tenses.html",
@@ -62,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "IGCSE Tense Mastery",
     "dek": "Leo hands in a time-warped Edexcel 4SP1 mock draft packed with missing accents, regularised stems, and split compound tenses, so Tiempo leads Profe Vega, Acento, and Idiom to master all six indicative tenses and Grade-9 verbal idioms — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "NKHBcAdvh8M"
   },
   "subjunctive-grade9": {
     "href": "/lessons/sitcom-subjunctive-grade9.html",
@@ -70,6 +72,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Grade-9 Structures",
     "dek": "For the Room S6 season finale, Leo retires his all-present-tense drafts with a Grade-9 Edexcel 4SP1 mock essay, so Acento, Idiom, Profe Vega, and Tiempo master the Present Subjunctive, WEIRDO and future cuando, hypothetical si clauses, por vs para, and se lo pronouns — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "f6meLSs6dvE"
   }
 };
